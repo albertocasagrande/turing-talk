@@ -1,0 +1,74 @@
+ALAN TURING - CREDITI E FONTI, REVISIONE 2026
+================================================
+La presentazione usa le immagini locali nella cartella assets. I crediti disponibili
+compaiono anche nelle didascalie del sorgente Markdown.
+
+NUOVE IMMAGINI
+church.png: Foto autentica di Alonzo Church alla lavagna, Stanford Encyclopedia
+  of Philosophy, https://plato.stanford.edu/entries/church/
+  La pagina segnala un permesso di riproduzione; i diritti restano agli aventi titolo.
+martin_davis.jpg: Martin Davis, foto di George Mark Bergman, Wikimedia Commons:
+  https://commons.wikimedia.org/wiki/File:Martin_Davis.jpg
+  Licenza indicata sulla scheda: GFDL, con attribuzione.
+articolo_1936.jpg: Foto della prima pagina dell'articolo di Turing ricevuto nel
+  1936 e pubblicato nel 1937. The National Museum of Computing:
+  https://www.tnmoc.org/computable90
+  https://images.squarespace-cdn.com/content/v1/5bf28ad6b98a7888bf3cdce5/def173fa-90ba-4e65-ad71-05e20c2585c8/turing-paper.jpg?format=1000w
+articolo_1950.jpg: Foto di un esemplare di MIND del 1950 aperto sulla pagina
+  iniziale di Computing Machinery and Intelligence, Manhattan Rare Books:
+  https://www.manhattanrarebooks.com/pages/books/1842/alan-turing/computing-machinery-and-intelligence-in-mind
+articolo_1952.jpg: Foto ravvicinata della prima pagina di The Chemical Basis
+  of Morphogenesis, 1952, Kuenzig Books:
+  https://www.kuenzigbooks.com/pages/books/27239/a-m-turing-alan/the-chemical-basis-of-morphogenesis
+
+ALTRI RIFERIMENTI PRINCIPALI
+Turing, On Computable Numbers, Proc. LMS, s2-42 (1937), pp. 230-265.
+  https://doi.org/10.1112/plms/s2-42.1.230
+Turing, Computing Machinery and Intelligence, Mind 59 (1950), 433-460.
+  https://doi.org/10.1093/mind/LIX.236.433
+Turing, The Chemical Basis of Morphogenesis, Phil. Trans. R. Soc. B 237
+  (1952), 37-72. https://doi.org/10.1098/rstb.1952.0012
+Searle, Minds, Brains, and Programs, Behavioral and Brain Sciences 3 (1980).
+  https://doi.org/10.1017/S0140525X00005756
+Davis, Turing's Vision and Deep Learning (2018), LNCS 10936, pp. 146-155.
+  https://doi.org/10.1007/978-3-319-94418-0_15
+Andrew Hodges, Alan Turing: The Enigma (1983). https://www.turing.org.uk/book/
+Wadham College, materiale su Hodges, teatro e film:
+  https://www.wadham.ox.ac.uk/news/alan-turing
+Princeton e Turing: https://universityarchives.princeton.edu/
+
+AVVERTENZE
+- Le riproduzioni delle riviste, di fotografie editoriali, del libro di Hodges
+  e il ritratto di Church possono essere sottoposti a diritti di terzi. Usali
+  in conferenza solo nel rispetto delle condizioni applicabili; per distribuzione
+  pubblica o riuso editoriale verifica le autorizzazioni.
+- I motivi naturali illustrano fenomeni compatibili con classi di modelli
+  reazione-diffusione: non dimostrano quel meccanismo per ogni specie.
+- I diagrammi TikZ nel Beamer sono schemi didattici originali, non fotografie.
+- Le fotografie precedenti sono elencate nello script e nell'indice originale;
+  verifica le rispettive schede di Wikimedia Commons.
+
+IMMAGINI ESTRATTE DALLA PRESENTAZIONE MACCHINE, MENTI E FORME
+pesce_zebra_approfondimento.png: Azul, Zebrafisch.jpg, Wikimedia Commons,
+  come accreditato nella presentazione fornita.
+ghepardo_approfondimento.png: AfricanConservation, Male cheetah facing left
+  in South Africa.jpg, Wikimedia Commons, CC BY-SA 4.0.
+girasole_approfondimento.png: L. Shyamal, Helianthus whorl.jpg, Wikimedia
+  Commons, CC BY-SA 2.5.
+reazione_diffusione_fotogramma.png: fotogramma della simulazione Gray-Scott
+  presente nel PDF fornito. Riferimento scientifico: Pearson (1993),
+  Complex Patterns in a Simple System, Science 261, 189-192.
+
+TEST RECENTE DEL GIOCO DELL'IMITAZIONE
+Jones, C. R., Bergen, B. K. (2026). Large language models pass a standard
+  three-party Turing test. PNAS, 123(21), e2524472123.
+  https://doi.org/10.1073/pnas.2524472123
+  I risultati dei due LLM riportati riguardano la condizione PERSONA.
+
+
+Enigma M4 di Mick Jagger (lucido 23)
+Asset: assets/enigma_mick_jagger.jpg
+Fonte della fotografia e identificazione esplicita: Science Museum Group, Annual Review 2012–13, pagina stampata 9 (settima pagina del PDF), didascalia “Mick Jagger’s Enigma machine”. Immagine originale incorporata estratta senza ricampionamento: 221 × 366 pixel. Nessuna licenza Creative Commons verificata; credito Science Museum Group.
+https://www.sciencemuseumgroup.org.uk/sites/default/files/2023-11/smg-annual-review-2012-2013.pdf
+Conferma del prestito alla mostra Codebreaker:
+https://blog.sciencemuseum.org.uk/codebreaker-wins-great-exhibition-award/
