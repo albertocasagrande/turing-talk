@@ -55,9 +55,6 @@ ghepardo_approfondimento.png: AfricanConservation, Male cheetah facing left
   in South Africa.jpg, Wikimedia Commons, CC BY-SA 4.0.
 girasole_approfondimento.png: L. Shyamal, Helianthus whorl.jpg, Wikimedia
   Commons, CC BY-SA 2.5.
-reazione_diffusione_fotogramma.png: fotogramma della simulazione Gray-Scott
-  presente nel PDF fornito. Riferimento scientifico: Pearson (1993),
-  Complex Patterns in a Simple System, Science 261, 189-192.
 
 TEST RECENTE DEL GIOCO DELL'IMITAZIONE
 Jones, C. R., Bergen, B. K. (2026). Large language models pass a standard
