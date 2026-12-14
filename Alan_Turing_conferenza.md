@@ -37,31 +37,38 @@ Testi, formule, tabelle e schemi sono modificabili in questo file.
 [[rectangle: #s00-sfondo at=center:(12,6.75) width=24 height=13.5 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 ]]
 
 ## ALAN TURING {x=1.5 y=1.85 width=13 font-size=60 color=#102B36 anchor=top-left  font="Baskerville Old Face"}
+## (1912-1954) {x=1.5 y=3 width=13 font-size=40 color=#102B36 anchor=top-left  font="Baskerville Old Face"}
 
-## Che cosa si può calcolare? Le macchine possono pensare? Come nascono le forme? {x=1.5 y=2.75 width=13 font-size=25 color=#102B36 anchor=top-left  font="Baskerville Old Face"}
 
-Una vita, tre domande {x=1.5 y=3.55 width=12.5 font-size=31 color=#102B36 anchor=top-left }
 
-Alberto Casagrande {x=1.5 y=5.85 width=12 font-size=27 color=#087D78 anchor=top-left }
+## Che cosa si può calcolare? Le macchine possono pensare? Come nascono le forme? \\ \\ Una vita, tre domande. {x=1.5 y=4 width=13 font-size=30 color=#102B36 anchor=top-left  font="Baskerville Old Face"}
 
-Alberto Policriti {x=1.5 y=6.7 width=12 font-size=27 color=#087D78 anchor=top-left }
+*“… a life seeking fresh answers to fundamental questions.”* {#s00-hodges x=1.5 y=6.45 width=12.8 font-size=22 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-![young.jpg](assets/young.jpg){#s00-ritratto at=center:(19.1,6.6) width=7.5 height=10.21}
+— A. Hodges, *Oxford Dictionary of National Biography* (2004) {#s00-hodges-autore x=14.3 y=7.0 font-size=14 color=#087D78 anchor=top-right font="Baskerville Old Face"}
+
+[[line: (1.5,7.65) -> (14,7.65) color=#087D78 stroke-width=2]]
+
+Alberto Casagrande {x=1.5 y=8.0 width=12 font-size=27 color=#087D78 anchor=top-left }
+
+Alberto Policriti {x=1.5 y=8.5 width=12 font-size=27 color=#087D78 anchor=top-left }
+
+*“Sara Turing, a woman in her seventies mourning the death of Alan, her younger son, a man that she failed to understand on so many levels, wrote this remarkable biographical essay.”* {#s00-citazione x=1.5 y=9.25 width=12.8 font-size=23 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
+
+— M. Davis, prefazione a Sara Turing, *Alan M. Turing* (2012), p. vii {#s00-citazione-autore x=14.3 y=10.85 font-size=14 color=#087D78 anchor=top-right font="Baskerville Old Face" step=1}
+
+![00turing.webp](assets/00turing.webp){#s00-ritratto at=center:(19.1,6.6) width=8.1 height=6.075}
 
 [[include: #s01 at=center:(52,10.65) width=5.4 preview=false skip-return transition=zoom]]
 
-[[rectangle: #s00-link-s01 at=center:(8,10.45) width=13 height=3.8 color=#087D78 fill-color=#E8F5EC fill-opacity=1 stroke-width=1 href=#slide=s01]]
 
-Prima della leggenda {x=2.2 y=8.9 width=11.6 font-size=23 color=#102B36 anchor=top-left href=#slide=s01}
 
-La guerra {x=2.2 y=9.7 width=11.6 font-size=23 color=#102B36 anchor=top-left href=#slide=s01}
 
-Idee che restano {x=2.2 y=10.5 width=11.6 font-size=23 color=#102B36 anchor=top-left href=#slide=s01}
-
-Un finale tragico {x=2.2 y=11.3 width=11.6 font-size=23 color=#102B36 anchor=top-left href=#slide=s01}
 
 ::: notes
-Alberto Casagrande e Alberto Policriti. Copertina della conferenza. Il passo successivo entra con uno zoom nella mappa delle quattro sezioni.
+Alberto Casagrande e Alberto Policriti. Copertina della conferenza. Al primo clic compare anche la citazione di Davis, mentre quella di Hodges resta visibile; al successivo si entra nella mappa.
+
+Fonti: Andrew Hodges, «Turing, Alan Mathison (1912–1954)», Oxford Dictionary of National Biography, 2004 (versione 2017), https://doi.org/10.1093/ref:odnb/36578. Martin Davis, «Foreword to the Centenary Edition», in Sara Turing, Alan M. Turing, Cambridge University Press, 2012, p. vii, https://doi.org/10.1017/CBO9781139105736.001.
 :::
 
 :::
@@ -174,23 +181,33 @@ Le macchine di Turing {x=41 y=19.575 width=16 font-size=40 color=#E5A279 anchor=
 
 Londra, Cambridge, Princeton, Bletchley Park {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
-::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Nel 1939 Alan Turing ha 27 anni. Ha già proposto un modello teorico di calcolo, ma non può immaginare la notorietà che un giorno gli verrà attribuita. {width=12 font-size=24 color=#102B36}
+• **1912–1935:** formazione, amicizie, Cambridge. {x=1.3 y=3.5 width=13.8 font-size=23 color=#102B36 anchor=top-left}
 
-- **1912–1935:** formazione, amicizie, Cambridge. {width=12 font-size=24 color=#102B36}
-- **1936–1938:** logica matematica e Princeton. {width=12 font-size=24 color=#102B36}
-- **1939–1945:** il lavoro segreto di Bletchley Park. {width=12 font-size=24 color=#102B36}
+• **1936–1938:** logica matematica e Princeton. {x=1.3 y=4.18 width=13.8 font-size=23 color=#102B36 anchor=top-left}
 
-Il racconto parte dalla persona, prima che dall’icona. {width=12 font-size=24 color=#102B36}
-:::
+• **1939–1945:** il lavoro segreto di Bletchley Park. {x=1.3 y=4.86 width=13.8 font-size=23 color=#102B36 anchor=top-left}
 
-![sherborne.jpg](assets/sherborne.jpg){#s03-photo-1 at=center:(19.65,5.9) width=6.300 height=5.049}
+Nel 1939 Alan Turing ha 27 anni. Ha già proposto un modello teorico di calcolo, ma non può immaginare la notorietà che un giorno gli verrà attribuita. {x=1.3 y=5.75 width=13.8 font-size=22 color=#102B36 anchor=top-left}
 
-Sherborne. Wikimedia Commons. {x=16.5 y=8.65 width=6.3 font-size=12 color=#657B82 anchor=top-left}
+Il racconto parte dalla persona, prima che dall’icona. {x=1.3 y=7.65 width=13.8 font-size=22 color=#102B36 anchor=top-left}
 
-![bletchley2.jpg](assets/bletchley2.jpg){#s03-photo-2 at=center:(19.65,10.85) width=6.300 height=3.396}
+**Alan era omosessuale, in un paese in cui i rapporti tra uomini erano puniti dalla legge.** {x=1.3 y=8.55 width=13.8 font-size=21 color=#087D78 anchor=top-left}
 
-Bletchley Park, 2005. Matt Crypto, pubblico dominio. {x=16.5 y=12.79 width=6.3 font-size=12 color=#657B82 anchor=top-left}
+*“… he did not wish to be accepted or respected as the person he was not.”* {x=1.3 y=10.05 width=13.8 font-size=22 color=#102B36 anchor=top-left font="Baskerville Old Face"}
+
+— A. Hodges, *Alan Turing: The Enigma* (2014), p. 582 {x=15.1 y=10.95 font-size=15 color=#087D78 anchor=top-right}
+
+![kings.jpg](assets/kings.jpg){#s03-photo-1 at=center:(19.5,4.5) width=2.875 height=2.8}
+
+King’s College, Cambridge. Richie / Robert Merkel, pubblico dominio. {x=16.3 y=5.98 width=6.4 font-size=11 color=#657B82 anchor=top-left}
+
+![Princeton_NassauHall.webp](assets/Princeton_NassauHall.webp){#s03-photo-3 at=center:(19.5,7.77) width=4.22 height=2.8}
+
+Princeton · Nassau Hall. {x=16.3 y=9.25 width=6.4 font-size=11 color=#657B82 anchor=top-left}
+
+![bletchley2.jpg](assets/bletchley2.jpg){#s03-photo-2 at=center:(19.5,11.03) width=5.19 height=2.8}
+
+Bletchley Park, 2005. Matt Crypto, pubblico dominio. {x=16.3 y=12.51 width=6.4 font-size=11 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=12 font-size=12 color=#657B82 anchor=top-left}
 
@@ -200,7 +217,11 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=12 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s02}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 3. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Prima di raccontarne l’infanzia, ricordiamo il contesto in cui Alan sarebbe cresciuto e vissuto. In Inghilterra, la legge del 1885 puniva gli atti sessuali tra uomini anche in privato. Alla sanzione penale si aggiungevano lo stigma sociale e il rischio di ricatto. Hodges osserva che Turing non voleva essere stimato per un’identità che non era la sua: «… he did not wish to be accepted or respected as the person he was not.» Il biografo spiega che, per avere un rapporto di amicizia con Alan, era necessario accettarne anche l’omosessualità. Non era la sua omosessualità a costituire un problema, ma il modo in cui la società e lo Stato la trattavano. Solo nel 1967, tredici anni dopo la sua morte, in Inghilterra e Galles si giunse a una depenalizzazione parziale dei rapporti consensuali tra uomini adulti. Torneremo sulle conseguenze personali di questa legislazione nell’ultima parte della conferenza.
+
+Fonti: A. Hodges, Alan Turing: The Enigma, Princeton University Press, 2014, cap. 8, «On the Beach», p. 582 (citazione e parafrasi); A. Hodges, Alan Turing: an introductory biography, https://www.turing.org.uk/publications/lausannebio.html; UK Parliament, Sexual Offences Act 1967, https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/relationships/collections1/sexual-offences-act-1967/sexual-offences-act-1967/.
+
+Provenienza: presentazione biografica, pagina 3. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -217,25 +238,28 @@ Provenienza: presentazione biografica, pagina 3. Crediti fotografici mantenuti s
 
 1912–1930 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
-::: group {x=1.3 y=3.5 width=21.4 anchor=top-left}
-Nato a Londra il 23 giugno 1912, studia a Sherborne. Ama la chimica e i problemi scientifici. {width=21.4 font-size=18 color=#102B36}
-
-- Una passione precoce per la ricerca. {width=21.4 font-size=18 color=#102B36}
+::: group {#s04-elenco x=1.3 y=3.05 width=21.4 anchor=top-left}
+- Una passione precoce per la ricerca: esperimenti di chimica, curiosità per i fenomeni naturali e interesse per i problemi scientifici. {width=21.4 font-size=18 color=#102B36}
 - L’amicizia con Christopher Morcom e la sua perdita, nel 1930. {width=21.4 font-size=18 color=#102B36}
-- La fotografia di gruppo del 1930 restituisce il ragazzo oltre il mito. {width=21.4 font-size=18 color=#102B36}
 :::
 
-![young.jpg](assets/young.jpg){#s04-photo-1 at=center:(3.77,8.92) width=4.600 height=6.263}
+Nato a Londra il 23 giugno 1912, studia a Sherborne. {#s04-biografia x=1.3 y=5.0 width=21.4 font-size=18 color=#102B36 anchor=top-left}
 
-Turing a 16 anni. King’s College / Wikimedia Commons. {x=1.47 y=12.3 width=4.9 font-size=10 color=#657B82 anchor=top-left}
+![young.jpg](assets/young.jpg){#s04-photo-1 at=center:(3.15,8.85) width=3.45 height=4.697}
 
-![group.jpg](assets/group.jpg){#s04-photo-3 at=center:(12.15,8.92) width=8.700 height=6.474}
+Turing a 16 anni. King’s College / Wikimedia Commons. {x=1.3 y=11.4 width=3.8 font-size=10 color=#657B82 anchor=top-left}
 
-Compagni di scuola in Cornovaglia, aprile 1930. Wikimedia Commons. {x=7.8 y=12.33 width=8.7 font-size=11 color=#657B82 anchor=top-left}
+![sherborne.jpg](assets/sherborne.jpg){#s04-photo-4 at=center:(8.4,8.85) width=5.2 height=4.167}
 
-![morcom.jpg](assets/morcom.jpg){#s04-photo-2 at=center:(20.42,8.92) width=3.700 height=6.013}
+Sherborne. Wikimedia Commons. {x=5.8 y=11.4 width=5.2 font-size=11 color=#657B82 anchor=top-left}
 
-Christopher Morcom. Fotografia storica, Wikimedia Commons. {x=18.57 y=12.27 width=4.1 font-size=10 color=#657B82 anchor=top-left}
+![group.jpg](assets/group.jpg){#s04-photo-3 at=center:(15.1,8.85) width=6.7 height=4.986}
+
+Compagni di scuola in Cornovaglia, aprile 1930. Wikimedia Commons. {x=11.75 y=11.5 width=6.7 font-size=11 color=#657B82 anchor=top-left}
+
+![morcom.jpg](assets/morcom.jpg){#s04-photo-2 at=center:(20.75,8.85) width=2.9 height=4.712}
+
+Christopher Morcom. Fotografia storica, Wikimedia Commons. {x=19.15 y=11.4 width=3.6 font-size=10 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -245,7 +269,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s02}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 4. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 4. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -260,19 +284,33 @@ Provenienza: presentazione biografica, pagina 4. Crediti fotografici mantenuti s
 
 ## Cambridge: la matematica come vocazione {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-1931–1935 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+1931–1936 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
-::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-King’s College, Cambridge: studi, risultati eccellenti e una fellowship. {width=12 font-size=24 color=#102B36}
+::: group {x=1.3 y=3.15 width=12 anchor=top-left}
+King’s College: dalla formazione alla ricerca autonoma. {width=12 font-size=17 color=#102B36}
 
-- **1931:** inizia gli studi al King’s College. {width=12 font-size=24 color=#102B36}
-- **1934:** si laurea con eccellenti risultati. {width=12 font-size=24 color=#102B36}
-- **1935:** ottiene una fellowship al King’s College. {width=12 font-size=24 color=#102B36}
+- **1931:** inizia gli studi di matematica. {width=12 font-size=17 color=#102B36}
+- **1934:** si laurea come *B-star Wrangler*: prima classe con distinzione nelle prove avanzate. Ottiene una borsa di ricerca di 200 sterline annue. {width=12 font-size=17 color=#102B36}
+- **1935:** a 22 anni è eletto Fellow per una ricerca in probabilità, in cui riscopre indipendentemente il teorema del limite centrale. {width=12 font-size=17 color=#102B36}
+- **1935:** segue le lezioni di Max Newman sui fondamenti della matematica. {width=12 font-size=17 color=#102B36}
+- **1936:** riceve lo Smith’s Prize, prestigioso premio di Cambridge per la ricerca matematica, per il lavoro in probabilità. {width=12 font-size=17 color=#102B36}
 :::
 
-![kings.jpg](assets/kings.jpg){#s05-photo-1 at=center:(18.15,7.7) width=9.100 height=8.864}
+![Cambridge.webp](assets/Cambridge.webp){#s05-photo-1 at=center:(18.15,7.1) width=9.1 height=6.02}
 
-King’s College. Richie / Robert Merkel, pubblico dominio. {x=13.6 y=12.37 width=9.1 font-size=12 color=#657B82 anchor=top-left}
+Cambridge · sala del college. {x=13.6 y=10.3 width=9.1 font-size=12 color=#657B82 anchor=top-left}
+
+[[rectangle: #s05-citazioni-sfondo at=center:(7.3,10.45) width=12 height=4.05 color=#F4F1E8 fill-color=#F4F1E8 fill-opacity=1 stroke-width=0 step=1]]
+
+*“… strong interest in all kinds of practical experiment …”* {#s05-newman x=1.6 y=8.65 width=11.4 font-size=19 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
+
+— M. H. A. Newman, *Alan Mathison Turing, 1912–1954* (1955). {#s05-newman-fonte x=1.6 y=9.25 width=11.4 font-size=12 color=#087D78 anchor=top-left step=1}
+
+[[line: (1.6,9.85) -> (13,9.85) color=#087D78 stroke-width=1 step=1]]
+
+*“… an interest very different from anything expected of a Cambridge pure mathematician.”* {#s05-hodges x=1.6 y=10.05 width=11.4 font-size=19 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
+
+— A. Hodges, *Alan Turing and the Turing Test*, con rinvio a *Alan Turing: The Enigma* (1983), p. 139. {#s05-hodges-fonte x=1.6 y=11.15 width=11.4 font-size=12 color=#087D78 anchor=top-left step=1}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -282,7 +320,13 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s02}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 5. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Al primo click compaiono le due citazioni sotto il testo a sinistra; la fotografia rimane visibile. Newman: Biographical Memoirs of Fellows of the Royal Society, vol. 1 (1955), Alan Mathison Turing, 1912–1954. Hodges: Alan Turing and the Turing Test, con rinvio a Alan Turing: The Enigma (1983), p. 139. I due frammenti sottolineano l’interesse di Turing per la sperimentazione pratica, senza implicare che nel 1936 avesse già un progetto di calcolatore elettronico.
+
+Fonti per la carriera accademica: King’s College Cambridge, https://www.kings.cam.ac.uk/alan-mathison-turing-1912-54; MacTutor, https://mathshistory.st-andrews.ac.uk/Biographies/Turing/; Stanford Encyclopedia of Philosophy, https://plato.stanford.edu/entries/turing/. La fellowship fu assegnata per la dissertazione On the Gaussian Error Function.
+
+In Hodges, Alan Turing: The Enigma, il risultato del Tripos del 1934 è seguito dalla borsa di ricerca del King’s College di 200 sterline annue. La distinzione B* riguarda le prove supplementari Schedule B. Lo Smith’s Prize, istituito nel 1768, premiava lavori di matematica e filosofia naturale; l’assegnazione a Turing nel 1936 è documentata nel Turing Digital Archive, AMT/A/27 (https://turingarchive.kings.cam.ac.uk/biographical-and-personal-documents-amta/amt-26to30).
+
+Provenienza: presentazione biografica, pagina 5. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -307,17 +351,17 @@ Turing raggiunge Princeton dopo il lavoro del 1936. Studia con Alonzo Church e c
 - Le due caratterizzazioni convergono. La tesi di Church–Turing riguarda il calcolo effettivo, non è un teorema sulla natura fisica. {width=21.4 font-size=24 color=#102B36}
 :::
 
-![princeton.jpg](assets/princeton.jpg){#s06-photo-1 at=center:(4.3,9.3) width=5.117 height=5.2}
+![church.png](assets/church.png){#s06-photo-2 at=center:(9.712,9.3) width=7.734 height=5.2}
 
-Turing a Princeton, 1936. Princeton University Archives. {x=1.741 y=12.1 width=5.117 font-size=11 color=#657B82 anchor=top-left}
+Alonzo Church. Stanford Encyclopedia of Philosophy. {x=5.845 y=12.1 width=7.734 font-size=11 color=#657B82 anchor=top-left}
 
-![max_newman.jpg](https://upload.wikimedia.org/wikipedia/commons/f/f7/Max_Newman.jpg){#s06-photo-3 at=center:(10.5,9.3) width=3.630 height=5.2}
+![max_newman.jpg](https://upload.wikimedia.org/wikipedia/commons/f/f7/Max_Newman.jpg){#s06-photo-3 at=center:(3.556,9.3) width=3.630 height=5.2}
 
-Max Newman, ca. 1945. GCHQ / Wikimedia Commons (OGL v1.0). {x=8.685 y=12.1 width=3.63 font-size=11 color=#657B82 anchor=top-left}
+Max Newman, ca. 1945. GCHQ / Wikimedia Commons (OGL v1.0). {x=1.741 y=12.1 width=3.63 font-size=11 color=#657B82 anchor=top-left}
 
-![church.png](assets/church.png){#s06-photo-2 at=center:(18.4,9.3) width=7.734 height=5.2}
+![princeton.jpg](assets/princeton.jpg){#s06-photo-1 at=center:(19.709,9.3) width=5.117 height=5.2}
 
-Alonzo Church. Stanford Encyclopedia of Philosophy. {x=14.533 y=12.1 width=7.734 font-size=11 color=#657B82 anchor=top-left}
+Turing a Princeton, 1936. Princeton University Archives. {x=17.150 y=12.1 width=5.117 font-size=11 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -327,7 +371,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s02}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 6. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 6. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -345,17 +389,23 @@ Provenienza: presentazione biografica, pagina 6. Crediti fotografici mantenuti s
 Il problema del calcolo {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-A Cambridge e poi a Princeton, Turing si domanda quali procedimenti possano essere eseguiti con regole rigorose. Nel 1936 presenta la macchina universale come modello astratto. {width=12 font-size=24 color=#102B36}
+A Cambridge e poi a Princeton, Turing si domanda quali procedimenti possano essere eseguiti con regole rigorose. Nel 1936 presenta la macchina universale come modello astratto. {width=12 font-size=21 color=#102B36}
 
-- Una domanda di logica, prima del progetto di un computer elettronico. {width=12 font-size=24 color=#102B36}
-- La guerra trasformerà il rapporto fra matematica, macchine e segreti in una sfida concreta. {width=12 font-size=24 color=#102B36}
+- Una domanda di logica, prima del progetto di un computer elettronico. {width=12 font-size=21 color=#102B36}
+- La guerra trasformerà il rapporto fra matematica, macchine e segreti in una sfida concreta. {width=12 font-size=21 color=#102B36}
 
-Entriamo ora nel modello della macchina di Turing, prima di passare agli anni di guerra. {width=12 font-size=24 color=#102B36}
+Entriamo ora nel modello della macchina di Turing, prima di passare agli anni di guerra. {width=12 font-size=21 color=#102B36}
 :::
 
-![articolo_1936.jpg](assets/articolo_1936.jpg){#s07-photo-1 at=center:(18.6,6.3) width=7.200 height=6.200}
+![articolo_1936.jpg](assets/articolo_1936.jpg){#s07-photo-1 at=center:(18.6,5.75) width=6.4 height=5.511}
 
-Prima pagina dell’articolo. Foto: The National Museum of Computing. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
+Prima pagina dell’articolo. Foto: The National Museum of Computing. {x=14.7 y=8.65 width=7.8 font-size=13 color=#657B82 anchor=top-left}
+
+[[rectangle: #s07-hardy-sfondo at=center:(12,10.95) width=21.4 height=3.0 color=#F4F1E8 fill-color=#F4F1E8 fill-opacity=1 stroke-width=0 step=1]]
+
+*«Ovviamente non esiste un tale [algoritmo], ed è una grande fortuna poiché se esistesse avremmo un insieme di regole meccaniche per la soluzione di tutti i problemi matematici e la nostra attività di matematici si esaurirebbe.»* {#s07-hardy x=1.65 y=9.65 width=20.7 font-size=23 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
+
+— G. H. Hardy, citato da M. Davis nella prefazione a Sara Turing, *Alan M. Turing*, ed. italiana, p. 9. {#s07-hardy-autore x=22.3 y=11.25 font-size=14 color=#087D78 anchor=top-right step=1}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -365,7 +415,9 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s02}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 7. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Al primo click compare la citazione di Hardy sull’Entscheidungsproblem, riportata da Martin Davis nella prefazione al libro di Sara Turing, p. 9 dell’edizione italiana (estratto Hardy.pdf).
+
+Provenienza: presentazione biografica, pagina 7. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -447,7 +499,7 @@ Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#
 ::: notes
 Raccordo: «Prima di passare alla guerra, entriamo nel modello del 1936: quali operazioni bastano per calcolare, e quali limiti incontrano?» Il capitolo sul calcolo chiude la sezione I.
 
-Provenienza: presentazione biografica, pagina 17. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 17. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -483,7 +535,7 @@ Fonte: Turing (1936–1937) {x=1.3 y=12.1 width=21 font-size=12 color=#657B82 an
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 5. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 5. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -590,7 +642,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 6. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 6. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -681,7 +733,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 7. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 7. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -733,7 +785,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 8. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 8. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1022,7 +1074,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 9. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 9. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1049,7 +1101,7 @@ Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#FFFFFF anchor=top-left href=#
 ::: notes
 La tesi di Church–Turing collega una nozione intuitiva a una formalizzazione. L’equivalenza tra modelli formali è un risultato matematico distinto.
 
-Provenienza: Macchine, menti e forme, pagina 10. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 10. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1106,7 +1158,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 11. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 11. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1165,7 +1217,7 @@ Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#
 ::: notes
 H(M,x) dovrebbe decidere per ogni macchina M e input x se M(x) termina. La dimostrazione seguente usa la descrizione della macchina come dato.
 
-Provenienza: Macchine, menti e forme, pagina 12. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 12. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1250,7 +1302,7 @@ Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#
 ::: notes
 La prova è la formulazione didattica moderna del problema dell’arresto. https://doi.org/10.1112/plms/s2-42.1.230
 
-Provenienza: Macchine, menti e forme, pagina 13. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 13. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1287,7 +1339,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 14. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 14. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1323,7 +1375,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 18. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 18. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1397,19 +1449,31 @@ La mente {x=31.1 y=20.475 width=12.8 font-size=40 color=#E5A279 anchor=top-left 
 
 ## Enigma: la sfida dei messaggi cifrati {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-1939 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+1932–1939 · Il contributo polacco {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
-::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-I messaggi militari tedeschi vengono cifrati con macchine elettromeccaniche a rotori. {width=12 font-size=24 color=#102B36}
+::: group {x=1.3 y=3.5 width=12.4 anchor=top-left}
+Enigma cifra i messaggi militari tedeschi con rotori e impostazioni variabili. {width=12.4 font-size=19 color=#102B36}
 
-- Un sistema complesso con impostazioni variabili. {width=12 font-size=24 color=#102B36}
-- I contributi dei crittanalisti polacchi precedono il lavoro britannico. {width=12 font-size=24 color=#102B36}
-- L’obiettivo è ricostruire le impostazioni dei messaggi intercettati. {width=12 font-size=24 color=#102B36}
+- **1932:** Marian Rejewski (1905–1980), matematico polacco, ricostruisce le connessioni di Enigma usando la teoria delle permutazioni e informazioni dell’intelligence francese. {width=12.4 font-size=19 color=#102B36}
+- **1938:** progetta la *bomba kryptologiczna*, dispositivo elettromeccanico per accelerare la ricerca delle impostazioni. {width=12.4 font-size=19 color=#102B36}
+- **Luglio 1939:** con Jerzy Różycki e Henryk Zygalski, il gruppo polacco trasmette i risultati a francesi e britannici. {width=12.4 font-size=19 color=#102B36}
 :::
 
-![Enigma M4 di Mick Jagger](assets/enigma_mick_jagger.jpg){#s08-photo-1 at=center:(18.6,6.3) width=3.744 height=6.200}
+![Rejewski, Różycki e Zygalski](assets/Rejewski_Rozycki_Zygalski.webp){#s08-gruppo-polacco at=center:(7.5,10.55) width=9.0 height=3.813}
 
-Enigma M4 di Mick Jagger, esposta al Science Museum. Foto: Science Museum Group. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
+Da sinistra: Marian Rejewski, Jerzy Różycki, Henryk Zygalski. {x=3.0 y=12.48 width=9.6 font-size=12 color=#657B82 anchor=top-left}
+
+![Marian Rejewski](assets/Marian_Rejewski.webp){#s08-rejewski at=center:(16.1,5.25) width=2.93 height=3.7}
+
+Marian Rejewski (1905–1980). {x=14.15 y=7.18 width=3.9 font-size=11 color=#657B82 anchor=top-left}
+
+![Bomba kryptologiczna](assets/Cryptology_Bomb.webp){#s08-bomba at=center:(16.1,9.85) width=2.75 height=4.0}
+
+Bomba kryptologiczna (1938), ricostruzione. {x=14.05 y=11.97 width=4.1 font-size=11 color=#657B82 anchor=top-left}
+
+![Enigma M4 di Mick Jagger](assets/enigma_mick_jagger.jpg){#s08-photo-1 at=center:(20.65,7.75) width=4.1 height=6.79}
+
+Enigma M4 (1942), di Mick Jagger, cantante dei Rolling Stones. Esposta al Science Museum. Foto: Science Museum Group. {x=18.45 y=11.28 width=4.45 font-size=11 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -1419,7 +1483,9 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 8. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+La bomba polacca sfruttava la procedura tedesca di cifratura della chiave di messaggio; la successiva Bombe britannica di Turing e Welchman adottò un metodo differente, basato su ipotesi di testo in chiaro. Fonti: https://mathshistory.st-andrews.ac.uk/Biographies/Rejewski/ ; https://ipn.gov.pl/pl/historia-z-ipn/157145,Giganci-nauki-infografiki-historyczne-Marian-Rejewski.html . Le tre immagini del contributo polacco sono fornite dal relatore, crediti da verificare.
+
+Provenienza: presentazione biografica, pagina 8. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1436,21 +1502,21 @@ Provenienza: presentazione biografica, pagina 8. Crediti fotografici mantenuti s
 
 1939–1945 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
-::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Turing lavora con matematici, linguisti, ingegneri e operatrici. {width=12 font-size=24 color=#102B36}
+::: group {x=1.3 y=3.5 width=21.4 anchor=top-left}
+Turing lavora con matematici, linguisti, ingegneri e operatrici. {width=21.4 font-size=22 color=#102B36}
 
-- Dal 1939 fa parte della **Government Code and Cypher School**. {width=12 font-size=24 color=#102B36}
-- Guida ricerche sulla cifratura navale nella **Hut 8**. {width=12 font-size=24 color=#102B36}
-- Collaborano figure come Joan Clarke e Gordon Welchman. {width=12 font-size=24 color=#102B36}
+- Dal 1939 fa parte della **Government Code and Cypher School**. {width=21.4 font-size=22 color=#102B36}
+- Guida ricerche sulla cifratura navale nella **Hut 8**. {width=21.4 font-size=22 color=#102B36}
+- Collaborano figure come Joan Clarke e Gordon Welchman. {width=21.4 font-size=22 color=#102B36}
 :::
 
-![bletchley.jpg](assets/bletchley.jpg){#s09-photo-1 at=center:(15.8,6.3) width=4.350 height=2.562}
+![bletchley.jpg](assets/bletchley.jpg){#s09-photo-1 at=center:(6.35,9.5) width=9.0 height=5.301}
 
-Bletchley Park, 2017. DeFacto, CC BY-SA 4.0. {x=13.5 y=9.85 width=4.6 font-size=13 color=#657B82 anchor=top-left}
+Bletchley Park, 2017. DeFacto, CC BY-SA 4.0. {x=1.85 y=12.32 width=9.0 font-size=13 color=#657B82 anchor=top-left}
 
-![office.jpg](assets/office.jpg){#s09-photo-2 at=center:(20.7,6.3) width=4.350 height=3.262}
+![office.jpg](assets/office.jpg){#s09-photo-2 at=center:(17.5,9.5) width=7.1 height=5.324}
 
-Ufficio di Turing nella Hut 8. Steve Elliott, CC BY 2.0. {x=18.4 y=9.85 width=4.6 font-size=13 color=#657B82 anchor=top-left}
+Ufficio di Turing nella Hut 8. Steve Elliott, CC BY 2.0. {x=13.95 y=12.32 width=8.7 font-size=13 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -1460,7 +1526,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 9. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 9. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1478,12 +1544,17 @@ Provenienza: presentazione biografica, pagina 9. Crediti fotografici mantenuti s
 1940–1945 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-La macchina elettromeccanica restringe rapidamente le possibili configurazioni di Enigma. {width=12 font-size=24 color=#102B36}
+La macchina elettromeccanica restringe rapidamente le possibili configurazioni di Enigma. {width=12 font-size=18 color=#102B36}
 
-- Turing contribuisce al progetto della **Bombe britannica**. {width=12 font-size=24 color=#102B36}
-- Gordon Welchman introduce un importante perfezionamento. {width=12 font-size=24 color=#102B36}
-- È una macchina per la crittanalisi, non un computer moderno a programma memorizzato. {width=12 font-size=24 color=#102B36}
+- Turing contribuisce al progetto della **Bombe britannica**. {width=12 font-size=18 color=#102B36}
+- Gordon Welchman introduce un importante perfezionamento. {width=12 font-size=18 color=#102B36}
+- **14 marzo 1940:** entra in funzione *Victory*, la prima Bombe britannica. Segue *Agnus Dei* l’8 agosto 1940. {width=12 font-size=18 color=#102B36}
+- È una macchina per la crittanalisi, non un computer moderno a programma memorizzato. {width=12 font-size=18 color=#102B36}
 :::
+
+![Bombe-rebuild.webp](assets/Bombe-rebuild.webp){#s10-photo-3 at=center:(7.3,10.05) width=6.15 height=4.5}
+
+Ricostruzione della Bombe: meccanismi e cablaggi interni. {x=1.3 y=12.4 width=12 font-size=12 color=#657B82 anchor=top-left}
 
 ![bombe.jpg](assets/bombe.jpg){#s10-photo-1 at=center:(15.8,6.3) width=4.350 height=3.262}
 
@@ -1501,7 +1572,9 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 10. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Cronologia delle prime Bombes: The National Museum of Computing, The Turing-Welchman Bombe; The Turing Bombe, Historical Background (https://bombe.org.uk/historical-background/), rapporto HW3/146.
+
+Provenienza: presentazione biografica, pagina 10. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1546,9 +1619,19 @@ Hugh Alexander {x=14.975 y=11.48 width=3.15 font-size=15 color=#102B36 anchor=to
 
 Gordon Welchman {x=18.925 y=11.48 width=3.15 font-size=15 color=#102B36 anchor=top-left}
 
-![polish.jpg](assets/polish.jpg){#s11-photo-1 at=center:(5.6,10.78) width=5.55 height=2.51}
+![polish.jpg](assets/polish.jpg){#s11-photo-1 at=center:(5.6,10.78) width=5.55 height=2.51 hide=1}
 
-Memoriale ai crittanalisti polacchi. Wikimedia Commons. {x=2.825 y=12.23 width=6.5 font-size=11 color=#657B82 anchor=top-left}
+Memoriale ai crittanalisti polacchi. Wikimedia Commons. {x=2.825 y=12.23 width=6.5 font-size=11 color=#657B82 anchor=top-left hide=1}
+
+[[rectangle: #s11-clarke-box at=center:(7.3,10.55) width=12 height=3.85 color=#087D78 fill-color=#F4F1E8 fill-opacity=1 stroke-width=1 step=1]]
+
+**Joan Clarke: matematica e crittografa** {x=1.65 y=8.85 width=11.3 font-size=21 color=#087D78 anchor=top-left step=1}
+
+Alan si fidanza con Joan, che conosce il suo orientamento sessuale. Il fidanzamento si interrompe, ma i due restano legati. {x=1.65 y=9.45 width=11.3 font-size=18 color=#102B36 anchor=top-left step=1}
+
+Pur lavorando come crittografa, Joan è inquadrata come «linguista»: per le donne non era previsto il ruolo di crittografa. {x=1.65 y=10.6 width=11.3 font-size=18 color=#102B36 anchor=top-left step=1}
+
+M. Davis, prefazione a Sara Turing, *Alan Turing. Un ritratto privato* (2019), pp. 13–14. {x=1.65 y=11.65 width=11.3 font-size=12 color=#657B82 anchor=top-left step=1}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -1558,6 +1641,8 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
 ::: notes
+Martin Davis, «Il fidanzamento», prefazione all’edizione del centenario, in Sara Turing, Alan Turing. Un ritratto privato, FrancoAngeli, 2019, pp. 13–14. Clarke era una matematica reclutata per la crittografia; la qualifica ufficiale era linguista. Turing le aveva parlato del proprio orientamento sessuale; dopo un viaggio in bicicletta nel Galles decise di rompere il fidanzamento. Rimasero legati.
+
 Provenienza: presentazione biografica, pagina 11. Memoriale ai crittanalisti polacchi: Wikimedia Commons. I cinque ritratti di Joan Clarke, Jack Good, Peter Twinn, Hugh Alexander e Gordon Welchman sono stati forniti dall’autore della presentazione e si trovano nella cartella assets.
 :::
 
@@ -1575,17 +1660,87 @@ Provenienza: presentazione biografica, pagina 11. Memoriale ai crittanalisti pol
 
 1945–1948 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
-::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Dopo la guerra, Turing lavora al National Physical Laboratory. {width=12 font-size=24 color=#102B36}
+Dopo la guerra, Turing lavora al National Physical Laboratory. {x=1.3 y=3.5 width=12 font-size=24 color=#102B36 anchor=top-left hide=1}
 
-- **1945–1946:** progetta l’Automatic Computing Engine, **ACE**. {width=12 font-size=24 color=#102B36}
-- Il **Pilot ACE** sarà realizzato e avviato nel 1950. {width=12 font-size=24 color=#102B36}
-- Il progetto mostra il passaggio dai principi teorici alle macchine reali. {width=12 font-size=24 color=#102B36}
-:::
+• **1945–1946:** progetta l’Automatic Computing Engine, ACE. {x=1.3 y=4.7 width=12 font-size=24 color=#102B36 anchor=top-left hide=1}
 
-![ace.jpg](assets/ace.jpg){#s30-photo-1 at=center:(18.6,6.3) width=7.800 height=4.663}
+• Il **Pilot ACE** sarà realizzato e avviato nel 1950. {x=1.3 y=6.1 width=12 font-size=24 color=#102B36 anchor=top-left hide=1}
 
-Pilot ACE, Science Museum. Philafrenzy, CC BY 2.0. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
+• Il progetto mostra il passaggio dai principi teorici alle macchine reali. {x=1.3 y=7.5 width=12 font-size=24 color=#102B36 anchor=top-left hide=1}
+
+![ace.jpg](assets/ace.jpg){#s30-photo-1 at=center:(18.6,6.3) width=7.800 height=4.663 hide=1}
+
+Pilot ACE, Science Museum. Philafrenzy, CC BY 2.0. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left hide=1}
+
+*“The first relatively complete specification of an electronic stored-program general-purpose digital computer.”* {x=1.3 y=3.0 width=21.4 font-size=20 color=#102B36 anchor=top-left step=1 font="Baskerville Old Face"}
+
+— B. J. Copeland, The Modern History of Computing, Stanford Encyclopedia of Philosophy. {x=1.3 y=3.62 width=21.4 font-size=13 color=#102B36 anchor=top-left step=1}
+
+Dalla macchina astratta alle macchine reali {x=1.3 y=4.2 width=21.4 font-size=22 color=#102B36 anchor=top-left step=1}
+
+**1936 · Macchina universale** {x=1.3 y=5 width=5.1 font-size=17 color=#102B36 anchor=top-left step=1}
+
+Modello astratto; articolo del 1936. {x=1.3 y=5.55 width=5.1 font-size=15 color=#102B36 anchor=top-left step=1}
+
+![articolo_1936.jpg](assets/articolo_1936.jpg){#s30-timeline-0 at=center:(3.8499999999999996,7.13) width=1.7997097242380258 height=1.55 step=1}
+
+**1937–38 · Princeton** {x=6.75 y=5 width=5.1 font-size=17 color=#102B36 anchor=top-left step=1}
+
+Moltiplicatore binario a relè. {x=6.75 y=5.55 width=5.1 font-size=15 color=#102B36 anchor=top-left step=1}
+
+[[rectangle: #s30-relay-box at=center:(9.3,6.98) width=4.65 height=1.12 color=#087D78 fill-color=#E9F3F9 fill-opacity=1 stroke-width=1 step=1]]
+
+Bit → AND (relè) → somme {x=9.3 y=6.53 width=4.4 font-size=15 color=#102B36 anchor=top step=1}
+
+Prodotti parziali e scorrimenti {x=9.3 y=7 width=4.4 font-size=12 color=#102B36 anchor=top step=1}
+
+Schema didattico, non originale. {x=9.3 y=7.63 width=4.8 font-size=12 color=#657B82 anchor=top step=1}
+
+**1938–39 · Funzione zeta** {x=12.200000000000001 y=5 width=5.1 font-size=17 color=#102B36 anchor=top-left step=1}
+
+Progetto incompiuto; riproduzione del disegno. {x=12.200000000000001 y=5.55 width=5.1 font-size=15 color=#102B36 anchor=top-left step=1}
+
+![zeta](assets/zeta.jpg){#s30-timeline-zeta at=center:(14.75,7.13) width=1.550 height=1.55 step=1}
+
+**1940 · Bombe** {x=17.650000000000002 y=5 width=5.1 font-size=17 color=#102B36 anchor=top-left step=1}
+
+Crittanalisi di Enigma. {x=17.650000000000002 y=5.55 width=5.1 font-size=15 color=#102B36 anchor=top-left step=1}
+
+![bombe.jpg](assets/bombe.jpg){#s30-timeline-3 at=center:(20.200000000000003,7.13) width=2.066666666666667 height=1.55 step=1}
+
+**1943–45 · Delilah** {x=1.3 y=8.35 width=5.1 font-size=17 color=#102B36 anchor=top-left step=1}
+
+Cifratura della voce; con Donald Bayley. {x=1.3 y=8.9 width=5.1 font-size=15 color=#102B36 anchor=top-left step=1}
+
+![delilah](assets/delilah.jpg){#s30-timeline-delilah at=center:(3.85,10.48) width=2.067 height=1.55 step=1}
+
+**1945–48 · ACE** {x=6.75 y=8.35 width=5.1 font-size=17 color=#102B36 anchor=top-left step=1}
+
+Progetto; Pilot ACE (1950). {x=6.75 y=8.9 width=5.1 font-size=15 color=#102B36 anchor=top-left step=1}
+
+![ace.jpg](assets/ace.jpg){#s30-timeline-5 at=center:(9.3,10.48) width=2.5932122370936903 height=1.55 step=1}
+
+**1948–49 · Manchester** {x=12.200000000000001 y=8.35 width=5.1 font-size=17 color=#102B36 anchor=top-left step=1}
+
+Mark I: programmazione; foto storica. {x=12.200000000000001 y=8.9 width=5.1 font-size=15 color=#102B36 anchor=top-left step=1}
+
+![Manchester Mark I](assets/manchester_mark1.jpg){#s30-timeline-6 at=center:(14.75,10.48) width=1.904 height=1.55 step=1}
+
+**1951–54 · Ferranti Mark I** {x=17.650000000000002 y=8.35 width=5.1 font-size=17 color=#102B36 anchor=top-left step=1}
+
+Programmazione e ricerca sulla morfogenesi. {x=17.650000000000002 y=8.9 width=5.1 font-size=15 color=#102B36 anchor=top-left step=1}
+
+![ferranti](assets/ferranti_mark1.jpg){#s30-timeline-ferranti at=center:(20.2,10.48) width=2.035 height=1.55 step=1}
+
+
+
+[[rectangle: #s30-quote-box at=center:(12,7.5) width=16.8 height=3.6 color=#087D78 fill-color=#E9F3F9 fill-opacity=1 stroke-width=1 step=2]]
+
+ACE privilegia il software rispetto ai circuiti dedicati di EDVAC ed EDSAC. Commentando il progetto EDSAC di Maurice Wilkes, Turing scrive: {x=4.05 y=6.0 width=15.9 font-size=15 color=#102B36 anchor=top-left step=2}
+
+*“… the American tradition of solving one’s difficulties by means of much equipment rather than thought.”* {x=4.05 y=7.12 width=15.9 font-size=23 color=#102B36 anchor=top-left step=2 font="Baskerville Old Face"}
+
+— A. M. Turing, memorandum a J. Womersley, ca. dicembre 1946 (cit. in B. J. Copeland, The Essential Turing, 2004). {x=4.05 y=8.42 width=15.9 font-size=12 color=#102B36 anchor=top-left step=2}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -1595,7 +1750,9 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 19. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Primo click: citazione di Copeland sopra il percorso cronologico illustrato. Secondo click: il riquadro centrale opaco con la citazione di Turing si sovrappone alle immagini; Copeland rimane visibile. Copeland: https://plato.stanford.edu/entries/computing-history/ . Turing: https://museum.cs.auckland.ac.nz/rutherfordjournal/article040101.html ; memorandum a Womersley, ca. dicembre 1946, citato in The Essential Turing, nota 13. La citazione riguarda il confronto con le proposte di Maurice Wilkes: preferire la programmazione a circuiti dedicati. Per le immagini non disponibili: https://www.turing.org.uk/sources/zetamachine.html ; https://www.turing.org.uk/sources/delilah.html ; https://curation.cs.manchester.ac.uk/computer50/www.computer50.org/mark1/photogallery.html . Immagini: schema didattico del principio generale della moltiplicazione binaria mediante prodotti parziali e somme, non ricostruzione del circuito di Turing. Hodges, Alan Turing: The Enigma (1983), pp. 138–140, riferisce la costruzione e il funzionamento dei primi stadi del prototipo a Princeton; nessuno schema originale è stato individuato; disegno della macchina zeta riprodotto da Curating Cambridge, originale AMT/C/2 del 17 luglio 1939 (King’s College e famiglia MacPhail); Delilah: The National Archives via IEEE Spectrum; Manchester Mark I: University of Manchester, Edwards e Thomas; Ferranti Mark I: Computer History Museum, Turing alla console nel 1951. Le quattro immagini fornite sono incorporate nell’HTML e disponibili negli assets locali. Crediti delle altre fotografie come nelle slide di provenienza.
+
+Provenienza: presentazione biografica, pagina 19. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1613,16 +1770,27 @@ Provenienza: presentazione biografica, pagina 19. Crediti fotografici mantenuti 
 1948–1950 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-All’Università di Manchester partecipa alla stagione dei primi computer a programma memorizzato. {width=12 font-size=24 color=#102B36}
+All’Università di Manchester partecipa alla stagione dei primi computer a programma memorizzato. {width=12 font-size=19 color=#102B36}
 
-- Lavora su programmazione e progettazione di calcolatori. {width=12 font-size=24 color=#102B36}
-- Sviluppa idee sui sistemi di apprendimento. {width=12 font-size=24 color=#102B36}
-- Il suo interesse si estende al comportamento delle macchine. {width=12 font-size=24 color=#102B36}
+- Lavora su programmazione e progettazione di calcolatori. {width=12 font-size=19 color=#102B36}
+- Sviluppa idee sui sistemi di apprendimento. {width=12 font-size=19 color=#102B36}
+- Il suo interesse si estende al comportamento delle macchine. {width=12 font-size=19 color=#102B36}
 :::
 
 ![manchester.jpg](assets/manchester.jpg){#s31-photo-1 at=center:(18.6,6.3) width=7.800 height=5.198}
 
 Replica del Manchester Baby. Parrot of Doom / Wikimedia Commons. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
+
+[[rectangle: #s31-citazione-sfondo at=center:(7.3,10.05) width=12 height=5.1 color=#F4F1E8 fill-color=#F4F1E8 fill-opacity=1 stroke-width=0 step=1]]
+
+New York, Bell Laboratories, 1943. Durante una missione scientifica e crittografica negli Stati Uniti, Turing osserva ironicamente: {#s31-contesto x=1.65 y=7.78 width=11.3 font-size=15 color=#087D78 anchor=top-left step=1}
+
+*“No, I’m not interested in developing a powerful brain. All I’m after is just a mediocre brain, something like the President of the American Telephone and Telegraph Company.”* {#s31-citazione x=1.65 y=8.65 width=11.3 font-size=20 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
+
+— A. M. Turing, citato in A. Hodges, *Alan Turing: The Enigma* (1983), p. 251. {#s31-citazione-fonte x=1.65 y=10.65 width=11.3 font-size=12 color=#087D78 anchor=top-left step=1}
+
+… durante quel viaggio Turing incontrò Claude Shannon. {#s31-shannon x=1.65 y=11.65 width=11.3 font-size=17 color=#102B36 anchor=top-left step=2}
+
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -1632,7 +1800,9 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 20. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Al primo click compare in basso a sinistra la battuta, mentre la fotografia resta visibile di Turing, pronunciata durante una conversazione ai Bell Labs nel 1943, non a Manchester. Fonte: Andrew Hodges, Alan Turing: The Enigma (1983), p. 251; https://mathshistory.st-andrews.ac.uk/Biographies/Turing/quotations/; https://www.turing.ac.uk/blog/alan-turing-quotes-separating-fact-fiction. La battuta ironizza sulla possibilità di riprodurre le capacità intellettuali umane mediante una macchina. Turing arrivò a New York il 12 novembre 1942 per una missione di collegamento crittografico anglo-americano: collaborò con la Marina statunitense sulla Enigma navale e sulle Bombes americane, quindi studiò ai Bell Labs la cifratura della voce per le comunicazioni transatlantiche (SIGSALY). Incontrò Claude Shannon e rientrò in Gran Bretagna nel marzo 1943. Fonti: A. Hodges, https://www.turing.org.uk/turing/scrapbook/ukusa.html ; B. J. Copeland, Delilah—encrypting speech, The Turing Guide (2017), https://doi.org/10.1093/oso/9780198747826.003.0026.
+
+Provenienza: presentazione biografica, pagina 20. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1706,7 +1876,7 @@ Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#
 ::: notes
 Raccordo: «Con ACE e Manchester l’idea astratta diventa una macchina reale. Turing si chiede allora se possa anche imparare e sostenere una conversazione.» Il capitolo sulla mente chiude la sezione II.
 
-Provenienza: presentazione biografica, pagina 21. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 21. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1751,7 +1921,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 17. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 17. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1767,14 +1937,14 @@ Provenienza: Macchine, menti e forme, pagina 17. Crediti fotografici mantenuti s
 
 *«Propongo di considerare la domanda: “Le macchine possono pensare?”»* {x=2.5 y=5.1 width=19 font-size=43 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-A. M. Turing, Computing Machinery and Intelligence, Mind, 1950. Prima frase, traduzione italiana. {x=2.5 y=8.85 width=19 font-size=17 color=#1C2231 anchor=top-left }
+A. M. Turing, Computing Machinery and Intelligence, Mind, 1950. Prima frase, traduzione italiana. {x=2.5 y=7.65 width=19 font-size=17 color=#1C2231 anchor=top-left }
 
 32 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 18. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 18. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1823,7 +1993,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 20. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 20. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1863,7 +2033,7 @@ Fonte: Turing (1948, 1950) {x=1.3 y=12.1 width=21 font-size=12 color=#657B82 anc
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 19. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 19. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1908,7 +2078,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 21. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 21. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1963,7 +2133,7 @@ Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#
 ::: notes
 I risultati riportati riguardano il protocollo descritto da Jones e Bergen e, per i due LLM, il prompt PERSONA. Le percentuali sono il complemento dei tassi di scelta come umano. https://doi.org/10.1073/pnas.2524472123
 
-Provenienza: Macchine, menti e forme, pagina 22. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 22. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -1993,7 +2163,7 @@ Oggi · L’apprendimento automatico {x=12.85 y=5.75 width=9.3 font-size=18 colo
 
 Molti sistemi di IA si addestrano su grandi quantità di esempi, invece di scrivere una regola per ogni comportamento. {x=12.85 y=6.65 width=9.3 font-size=25 color=#1C2231 anchor=top-left }
 
-Fonte: Turing (1950), traduzione italiana {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
+Fonte: Turing (1950), traduzione italiana {x=1.5 y=4.65 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
@@ -2002,7 +2172,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 23. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 23. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2038,7 +2208,7 @@ Fonte: Turing (1948, 1950) {x=1.3 y=12.1 width=21 font-size=12 color=#657B82 anc
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 24. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 24. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2078,11 +2248,11 @@ Tre posizioni {x=3 y=19.575 width=16 font-size=40 color=#102B36 anchor=top-left 
 
 [[rectangle: #s16-link-s45 at=center:(11,25.075) width=16 height=9 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s45]]
 
-Le forme dei viventi {x=22 y=19.575 width=16 font-size=40 color=#E5A279 anchor=top-left href=#slide=s47}
+Le forme dei viventi {x=41 y=19.575 width=16 font-size=40 color=#E5A279 anchor=top-left href=#slide=s47}
 
-[[include: #s47 at=center:(30,25.075) width=16 preview=true skip-return=true transition=zoom]]
+[[include: #s47 at=center:(49,25.075) width=16 preview=true skip-return=true transition=zoom]]
 
-[[rectangle: #s16-link-s47 at=center:(30,25.075) width=16 height=9 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s47]]
+[[rectangle: #s16-link-s47 at=center:(49,25.075) width=16 height=9 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s47]]
 
 ::: notes
 Intelligenza, comprensione e forme della vita.
@@ -2105,9 +2275,9 @@ Prestazioni osservabili e teorie della mente {x=1.3 y=2.5 width=21.4 font-size=1
 ::: group {x=1.3 y=3.5 width=21.2 anchor=top-left}
 La mossa di Turing è metodologica: riformulare la domanda sulle macchine pensanti in termini di prestazioni osservabili. {width=21.2 font-size=27 color=#102B36}
 
-- **Operativismo:** cerchiamo indizi pubblici di intelligenza nel dialogo. {width=21.2 font-size=27 color=#102B36}
-- **Funzionalismo:** una teoria successiva caratterizza gli stati mentali attraverso i loro ruoli causali. {width=21.2 font-size=27 color=#102B36}
-- Il test non prova da solo la coscienza e non coincide con l’intera filosofia funzionalista. {width=21.2 font-size=27 color=#102B36}
+- **Approccio operativo (Bridgman, 1927):** sostituire una domanda astratta con una procedura di verifica. {width=21.2 font-size=25 color=#102B36}
+- **Funzionalismo (Putnam, anni Sessanta):** caratterizzare gli stati mentali attraverso il loro ruolo causale, indipendentemente dal substrato fisico. {width=21.2 font-size=25 color=#102B36}
+- **Turing (1950):** propone un criterio operativo e anticipa alcuni temi del funzionalismo, senza formulare una teoria generale della mente. {width=21.2 font-size=25 color=#102B36}
 :::
 
 
@@ -2119,7 +2289,9 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s16}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 23. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Riferimenti: P. W. Bridgman, The Logic of Modern Physics (1927); H. Putnam, Minds and Machines (1960) e Psychological Predicates (1967); A. M. Turing, Computing Machinery and Intelligence (1950). L’approccio operativo indica un’affinità metodologica, non un’adesione dichiarata di Turing all’operativismo. Il test non dimostra da solo la coscienza.
+
+Provenienza: presentazione biografica, pagina 23. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2136,12 +2308,55 @@ Provenienza: presentazione biografica, pagina 23. Crediti fotografici mantenuti 
 
 Sintassi e significato {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
-::: group {x=1.3 y=3.5 width=21.2 anchor=top-left}
-Una persona che non sa il cinese segue regole minuziose per rispondere a messaggi in cinese. Dall’esterno sembra competente, ma non comprende la lingua. {width=21.2 font-size=27 color=#102B36}
+Una persona che non sa il cinese segue regole minuziose per rispondere a messaggi in cinese. Dall’esterno sembra competente, ma non comprende la lingua. {x=1.3 y=3.25 width=21.4 font-size=23 color=#102B36 anchor=top-left}
 
-- Per Searle, manipolare correttamente simboli non garantisce **comprensione**. {width=21.2 font-size=27 color=#102B36}
-- La critica riguarda l’**IA forte**: il programma, da solo, non basterebbe a creare stati mentali. {width=21.2 font-size=27 color=#102B36}
-- L’argomento non esclude che una macchina possa pensare. {width=21.2 font-size=27 color=#102B36}
+<!-- Schema didattico della stanza cinese, costruito con forme native ZoomDown. -->
+[[rectangle: #s43-room at=center:(12,7.0) width=10.4 height=4.0 color=#657B82 fill-color=#E9F3F9 fill-opacity=1 stroke-width=1.8 corner-radius=0.15]]
+
+STANZA CINESE {x=7.1 y=5.14 width=9.8 font-size=17 color=#087D78 anchor=top-left}
+
+[[rectangle: #s43-input at=center:(3.9,7.05) width=4.0 height=1.65 color=#657B82 fill-color=#FAF8F2 fill-opacity=1 stroke-width=1.3]]
+
+Domanda in cinese {x=2.15 y=6.35 width=3.5 font-size=16 color=#102B36 anchor=top-left}
+
+你好吗？ {x=2.15 y=7.0 width=3.5 font-size=23 color=#102B36 anchor=top-left}
+
+[[line: (5.95,7.05) -> (7.55,7.05) color=#087D78 stroke-width=2.4]]
+
+[[polygon: #s43-in-tip points="(7.55,6.83) (7.98,7.05) (7.55,7.27)" color=#087D78 fill-color=#087D78 fill-opacity=1 stroke-width=0]]
+
+[[rectangle: #s43-rulebook at=center:(9.65,7.15) width=2.85 height=2.05 color=#657B82 fill-color=#F9F7F1 fill-opacity=1 stroke-width=1.3]]
+
+**Regole** {x=8.4 y=6.3 width=2.5 font-size=19 color=#102B36 anchor=top-left}
+
+Se A, allora B {x=8.4 y=7.08 width=2.5 font-size=15 color=#657B82 anchor=top-left}
+
+[[line: (11.15,7.15) -> (12.0,7.15) color=#087D78 stroke-width=2]]
+
+[[polygon: #s43-rule-tip points="(11.9,6.97) (12.25,7.15) (11.9,7.33)" color=#087D78 fill-color=#087D78 fill-opacity=1 stroke-width=0]]
+
+[[rectangle: #s43-operator at=center:(14.25,7.15) width=3.7 height=2.05 color=#657B82 fill-color=#F9F7F1 fill-opacity=1 stroke-width=1.3]]
+
+**Esecutore** {x=12.65 y=6.28 width=3.2 font-size=19 color=#102B36 anchor=top-left}
+
+Non conosce il cinese {x=12.65 y=7.0 width=3.2 font-size=16 color=#102B36 anchor=top-left}
+
+[[line: (16.15,7.05) -> (17.95,7.05) color=#087D78 stroke-width=2.4]]
+
+[[polygon: #s43-out-tip points="(17.85,6.83) (18.28,7.05) (17.85,7.27)" color=#087D78 fill-color=#087D78 fill-opacity=1 stroke-width=0]]
+
+[[rectangle: #s43-output at=center:(20.2,7.05) width=4.0 height=1.65 color=#657B82 fill-color=#FAF8F2 fill-opacity=1 stroke-width=1.3]]
+
+Risposta in cinese {x=18.45 y=6.35 width=3.5 font-size=16 color=#102B36 anchor=top-left}
+
+我很好。 {x=18.45 y=7.0 width=3.5 font-size=23 color=#102B36 anchor=top-left}
+
+Manipolazione sintattica dei simboli {x=7.25 y=8.43 width=9.5 font-size=16 color=#087D78 anchor=top-left}
+
+::: group {x=1.3 y=9.45 width=21.2 anchor=top-left}
+- Per Searle, manipolare correttamente simboli non garantisce **comprensione**. {width=21.2 font-size=21 color=#102B36}
+- La critica riguarda l’**IA forte**: il programma, da solo, non basterebbe a creare stati mentali. {width=21.2 font-size=21 color=#102B36}
+- L’argomento non esclude che una macchina possa pensare. {width=21.2 font-size=21 color=#102B36}
 :::
 
 
@@ -2153,7 +2368,9 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s16}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 24. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Schema didattico originale, basato sull’esperimento mentale di J. R. Searle, Minds, Brains, and Programs (1980), Behavioral and Brain Sciences 3, 417–457. Non riproduce un’illustrazione storica.
+
+Provenienza: presentazione biografica, pagina 24. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2178,9 +2395,9 @@ Davis contesta una conclusione tratta dalla stanza cinese: il fatto che l’esec
 - Searle può replicare che nell’esempio è presente una persona che comprende. Il problema resta aperto. {width=12 font-size=24 color=#102B36}
 :::
 
-![martin_davis.jpg](assets/martin_davis.jpg){#s44-photo-1 at=center:(18.6,6.3) width=7.800 height=5.558}
+![Martin_Davis.webp](assets/Martin_Davis.webp){#s44-photo-1 at=center:(18.6,6.6) width=8.000 height=6.000}
 
-Martin Davis. George M. Bergman / Wikimedia Commons, GFDL. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
+Martin Davis. Fotografia fornita per la conferenza. {x=14.6 y=9.85 width=8 font-size=13 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -2190,7 +2407,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s16}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 25. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 25. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2214,9 +2431,16 @@ Turing, Searle, Davis {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=
 
 **Davis (2018)** chiede quale sia il soggetto delle capacità: l’esecutore o il sistema complessivo. {width=21.2 font-size=27 color=#102B36}
 
-Nessuno di questi passaggi, da solo, decide il problema della coscienza. {width=21.2 font-size=27 color=#102B36}
 :::
 
+
+[[rectangle: #s45-raccordo at=center:(12,8.85) width=21.4 height=6.1 color=#087D78 fill-color=#E8F5EC fill-opacity=1 stroke-width=1 step=1]]
+
+Nessuno di questi passaggi, da solo, risolve il problema della coscienza. {x=12 y=7.1 width=19.5 font-size=30 color=#102B36 anchor=center step=1}
+
+Una domanda sorge però spontanea: {x=12 y=8.65 width=19.5 font-size=27 color=#102B36 anchor=center step=1}
+
+## Come “programma” la Natura? {x=12 y=10.05 width=19.5 font-size=42 color=#087D78 anchor=center font="Baskerville Old Face" step=1}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -2226,7 +2450,11 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s16}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 26. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Raccordo orale: «Ma forse la domanda più profonda è un’altra. Come possono meccanismi elementari, nessuno dei quali possiede individualmente una certa proprietà, dare origine a un sistema che la possiede? Nessun neurone comprende una frase. Nessuna molecola conosce la forma dell’organismo a cui appartiene. La domanda sulla comprensione rimane aperta; sappiamo invece che interazioni locali possono dare origine a strutture organizzate. È proprio al problema della formazione delle strutture biologiche che Turing dedica gli ultimi anni della sua esistenza.»
+
+Il parallelismo è metodologico: la morfogenesi non risolve l’obiezione semantica di Searle. Il primo click introduce la questione dell’emergenza; il successivo conduce al blocco «Come nascono le forme?». Riferimenti: J. R. Searle, Minds, Brains, and Programs (1980); A. M. Turing, The Chemical Basis of Morphogenesis (1952), Philosophical Transactions of the Royal Society B, 237, 37–72.
+
+Provenienza: presentazione biografica, pagina 26. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2300,7 +2528,7 @@ Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#
 ::: notes
 Raccordo: «Nel 1952 Turing applica la costruzione di modelli a un problema diverso: la nascita delle forme nei viventi.» Il capitolo sulla morfogenesi chiude la sezione III.
 
-Provenienza: presentazione biografica, pagina 27. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 27. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2341,7 +2569,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 26. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 26. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2380,7 +2608,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 27. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 27. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2476,7 +2704,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 28. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 28. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2568,7 +2796,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 30. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 30. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2611,7 +2839,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 30. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 30. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2650,7 +2878,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 31. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 31. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2758,7 +2986,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 33. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 33. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2793,7 +3021,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 34. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 34. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2820,7 +3048,7 @@ Il lavoro di Bletchley Park rimane a lungo protetto dal segreto. Archivi e testi
 
 ![obe.jpg](assets/obe.jpg){#s12-photo-1 at=center:(18.6,6.3) width=6.053 height=6.200}
 
-Medaglia OBE di Turing. Elektrik Fanne, Sherborne School. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
+Medaglia OBE di Turing (Officer of the Order of the British Empire – Ufficiale dell’Ordine dell’Impero britannico), conferita nel 1946 per il contributo allo sforzo bellico. Foto: Elektrik Fanne, Sherborne School. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -2830,7 +3058,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 12. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 12. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2857,13 +3085,17 @@ Provenienza: presentazione biografica, pagina 12. Crediti fotografici mantenuti 
 Prima edizione nel 1983, poi ripubblicata e tradotta. {width=12 font-size=24 color=#102B36}
 :::
 
-![hodges.jpg](assets/hodges.jpg){#s14-photo-1 at=center:(15.8,6.3) width=4.350 height=4.350}
+![hodges.jpg](assets/hodges.jpg){#s14-photo-1 at=center:(18.1,4.7) width=3.6 height=3.6}
 
-Andrew Hodges. Wadham College, Oxford. {x=13.5 y=9.85 width=4.6 font-size=13 color=#657B82 anchor=top-left}
+Andrew Hodges. Wadham College, Oxford. {x=14.1 y=6.65 width=8 font-size=12 color=#657B82 anchor=top-left}
 
-![hodges_book.jpg](assets/hodges_book.jpg){#s14-photo-2 at=center:(20.7,6.3) width=3.833 height=5.600}
+![hodges_book.jpg](assets/hodges_book.jpg){#s14-photo-2 at=center:(15.8,9.5) width=3.08 height=4.5}
 
-Edizione italiana. Bollati Boringhieri. {x=18.4 y=9.85 width=4.6 font-size=13 color=#657B82 anchor=top-left}
+Edizione italiana. Bollati Boringhieri. {x=13.65 y=11.95 width=4.3 font-size=12 color=#657B82 anchor=top-left}
+
+![Hodges-Book.webp](assets/Hodges-Book.webp){#s14-photo-3 at=center:(20.4,9.5) width=2.98 height=4.5}
+
+Edizione in lingua inglese. {x=18.3 y=11.95 width=4.3 font-size=12 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -2873,7 +3105,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 14. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 14. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2898,9 +3130,17 @@ Teatro, cinema e musica {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 ancho
 La biografia di Hodges è il principale ponte fra storia e rappresentazioni artistiche. {width=12 font-size=24 color=#102B36}
 :::
 
-![film.jpg](assets/film.jpg){#s15-photo-1 at=center:(18.6,6.3) width=7.800 height=5.576}
+![breakingthecode.webp](assets/breakingthecode.webp){#s15-breaking at=center:(15.8,5.75) width=4.5 height=4.5}
 
-Prima di The Imitation Game, 2014. Tony Shek / Wikimedia Commons. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
+Breaking the Code · adattamento televisivo. {x=13.55 y=8.2 width=4.5 font-size=12 color=#657B82 anchor=top-left}
+
+![The_imitation_game.webp](assets/The_imitation_game.webp){#s15-imitation at=center:(20.45,5.75) width=3.22 height=4.5}
+
+The Imitation Game (2014). {x=18.35 y=8.2 width=4.2 font-size=12 color=#657B82 anchor=top-left}
+
+![A_Man_from_the_Future.webp](assets/A_Man_from_the_Future.webp){#s15-photo-1 at=center:(18.2,10.35) width=3.5 height=3.5}
+
+A Man from the Future · Pet Shop Boys (2014). {x=14.2 y=12.25 width=8 font-size=11 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -2910,40 +3150,40 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 15. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 15. Le immagini originali sono nella cartella assets.
 :::
 
 :::
 
 <!-- LUCIDO 59 · s58 -->
-::: slide {#s58 title="Un uomo riservato, tante immagini di Turing" width=24 height=13.5}
+::: slide {#s58 title="Da Turing alla Turing Law" width=24 height=13.5}
 
 [[rectangle: #s58-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
 
 [[rectangle: #s58-sfondo at=center:(12,6.75) width=24 height=13.5 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 ]]
 
 
-## Un uomo riservato, tante immagini di Turing {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
+## Da Turing alla Turing Law {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-Il paradosso della memoria {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+2009–2017 · Una lunga battaglia per la giustizia {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
-::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Turing fu indipendente e riservato, ma ebbe amici e collaboratori. Il lavoro a Bletchley Park fu un impegno collettivo. {width=12 font-size=24 color=#102B36}
-
-- La **scienza** riconosce uno dei fondatori dell’informatica. {width=12 font-size=24 color=#102B36}
-- **Artisti, scrittori e cinema** ne reinventano la figura. {width=12 font-size=24 color=#102B36}
-- La **memoria civile** ne fa un simbolo contro la discriminazione. {width=12 font-size=24 color=#102B36}
-
-Nessuna di queste immagini esaurisce la persona. {width=12 font-size=24 color=#102B36}
+::: group {x=1.3 y=3.5 width=21.4 anchor=top-left}
+- **2009:** John Graham-Cumming promuove una petizione che raccoglie oltre 30.000 firme. Il primo ministro Gordon Brown presenta le scuse ufficiali del governo britannico. {width=21.4 font-size=23 color=#102B36}
+- **2011–2012:** William Jones promuove una petizione per la grazia postuma. Il governo Cameron la nega il 2 febbraio 2012: la condanna era conforme alla legge dell’epoca. {width=21.4 font-size=21 color=#102B36}
+- **2013:** dopo ulteriori pressioni pubbliche e parlamentari, sostenute anche da Stephen Hawking, il governo cambia posizione. Il 24 dicembre Elisabetta II concede la grazia postuma. {width=21.4 font-size=21 color=#102B36}
+- **2015:** una petizione con oltre 600.000 firme chiede di estendere il provvedimento agli altri uomini condannati per rapporti omosessuali consensuali. {width=21.4 font-size=23 color=#102B36}
+- **2017:** la cosiddetta *Alan Turing Law* estende la grazia a migliaia di persone condannate in base alle precedenti leggi discriminatorie. {width=21.4 font-size=23 color=#102B36}
 :::
 
-![banknote.jpg](assets/banknote.jpg){#s58-photo-1 at=center:(15.8,6.3) width=4.350 height=3.262}
+[[rectangle: #s58-brown-box at=center:(12,7.0) width=19 height=4.2 color=#087D78 fill-color=#E9F3F9 fill-opacity=1 stroke-width=1 step=1]]
 
-Banconota da £50. Vintage Fan 5678, CC BY 4.0. {x=13.5 y=9.85 width=4.6 font-size=13 color=#657B82 anchor=top-left}
+*«[...] Così, per conto del governo britannico, e di tutti coloro che vivono liberi grazie al lavoro di Alan, sono orgoglioso di dire: ci dispiace, avresti meritato di meglio.»* {#s58-brown x=12 y=5.35 width=17.2 font-size=29 color=#102B36 anchor=top font="Baskerville Old Face" step=1}
 
-![statue.jpg](assets/statue.jpg){#s58-photo-2 at=center:(20.7,6.3) width=4.350 height=3.439}
+— Gordon Brown, 10 settembre 2009. {x=20.7 y=8.05 width=17.8 font-size=15 color=#657B82 anchor=top-right step=1}
 
-Sackville Gardens. Stephen Richards, CC BY-SA 2.0. {x=18.4 y=9.85 width=4.6 font-size=13 color=#657B82 anchor=top-left}
+[[rectangle: #s58-conclusione-box at=center:(12,10.65) width=21.4 height=2.5 color=#087D78 fill-color=#F9F7F1 fill-opacity=1 stroke-width=1 step=2]]
+
+**La battaglia per rendere giustizia ad Alan Turing ha contribuito a rendere giustizia a migliaia di altre persone.** {x=12 y=9.85 width=19.8 font-size=26 color=#102B36 anchor=top step=2}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
@@ -2953,7 +3193,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 35. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Il 2 febbraio 2012 Lord McNally, ministro della Giustizia, respinse la richiesta di grazia: «Alan Turing was properly convicted of what at the time was a criminal offence.» (House of Lords, risposta scritta, 2 febbraio 2012). Il 25 luglio 2012 Lord Sharkey presentò un disegno di legge per la grazia. Nel dicembre 2013 la regina concesse la grazia su richiesta del ministro della Giustizia Chris Grayling. La decisione del 2012 era del governo, non un rifiuto personale della sovrana. La grazia del 2013 non equivaleva all’annullamento della condanna. La legge del 2017 (Policing and Crime Act 2017, sections 164–166), per le persone ancora in vita, prevede una specifica procedura di cancellazione delle condanne ammissibili. Fonti: dichiarazione ufficiale di Gordon Brown del 10 settembre 2009; Ministero della Giustizia britannico, annuncio della grazia reale del 24 dicembre 2013; Policing and Crime Act 2017, https://www.legislation.gov.uk/ukpga/2017/3/contents . Raccordo con la citazione di Hodges all’inizio della conferenza: «… he did not wish to be accepted or respected as the person he was not.»
 :::
 
 :::
@@ -3009,7 +3249,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 31. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 31. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -3040,7 +3280,7 @@ Sick et al. (2006). *WNT and DKK Determine Hair Follicle Spacing Through a React
 Sheth et al. (2012). *Hox Genes Regulate Digit Patterning by Controlling the Wavelength of a Turing-Type Mechanism*. Science, 338, 1476–1480. {width=10.3 font-size=17 color=#102B36}
 :::
 
-**Per approfondire e fonti delle immagini** {x=12.4 y=3.65 width=10.3 font-size=22 color=#087D78 anchor=top-left}
+**Per approfondire** {x=12.4 y=3.65 width=10.3 font-size=22 color=#087D78 anchor=top-left}
 
 ::: group {x=12.4 y=4.5 width=10.3 anchor=top-left}
 Hodges (1983). *Alan Turing: The Enigma*. Burnett Books. Traduzione italiana: Bollati Boringhieri. {width=10.3 font-size=17 color=#102B36}
@@ -3051,7 +3291,6 @@ Murray (2003). *Mathematical Biology II*, 3ª edizione. Springer. {width=10.3 fo
 
 Davis (2018). *Turing’s Vision and Deep Learning*. LNCS 10936, 146–155. {width=10.3 font-size=17 color=#102B36}
 
-I crediti delle fotografie compaiono nelle didascalie. Fonti e collegamenti completi sono conservati in **CREDITI_E_FONTI.txt**, nella cartella della presentazione. {width=10.3 font-size=17 color=#102B36}
 :::
 
 
@@ -3063,7 +3302,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
 ::: notes
-Provenienza: Macchine, menti e forme, pagina 32. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 32. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -3080,11 +3319,11 @@ Provenienza: Macchine, menti e forme, pagina 32. Crediti fotografici mantenuti s
 
 7 giugno 1954 {x=1.4 y=6.9 width=12 font-size=32 color=#D2A962 anchor=top-left}
 
-*«[...] Così, per conto del governo britannico, e di tutti coloro che vivono liberi grazie al lavoro di Alan, sono orgoglioso di dire: ci dispiace, avresti meritato di meglio.»* {x=1.4 y=8.3 width=12 font-size=25 color=#FFFFFF anchor=top-left}
+*«Ci dispiace, meritavi molto di più.»* {x=1.4 y=8.3 width=12 font-size=32 color=#FFFFFF anchor=top-left font="Baskerville Old Face"}
 
-Gordon Brown · 10 settembre 2009 · Scuse ufficiali del governo britannico per la persecuzione di Alan Turing. {x=1.4 y=11.65 width=12 font-size=16 color=#D2A962 anchor=top-left}
+Gordon Brown · 10 settembre 2009 · Scuse ufficiali del governo britannico per la persecuzione di Alan Turing. {x=1.4 y=9.45 width=12 font-size=16 color=#D2A962 anchor=top-left}
 
-![portrait.jpg](assets/portrait.jpg){#s59-ritratto at=center:(19.2,6.55) width=7.348 height=9.800}
+![turing-race.webp](assets/turing-race.webp){#s59-ritratto at=center:(18.3,6.75) width=10.4 height=5.848}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#FFFFFF anchor=top-left}
 
@@ -3098,7 +3337,7 @@ Conclusione del racconto. I riferimenti precedono questo congedo finale.
 
 Citazione finale della dichiarazione di Gordon Brown del 10 settembre 2009, in traduzione italiana: “we’re sorry, you deserved so much better”. Fonte: https://en.wikipedia.org/wiki/Alan_Turing#Government_apology_and_pardon
 
-Provenienza: presentazione biografica, pagina 36. Crediti fotografici mantenuti sulle slide e in CREDITI_E_FONTI.txt. Le immagini originali sono nella cartella assets.
+Provenienza: presentazione biografica, pagina 36. Le immagini originali sono nella cartella assets.
 :::
 
 :::
