@@ -10,17 +10,17 @@ fire; --team 0 sends the whole crew to every fire): a team takes places around i
 firefighter wets an equal arc of the ring. What is left: separate burnt patches, each inside its wet ring,
 on green grass.
 Frames are drawn at 2x and downsampled; piped into ffmpeg as raw RGB.
-Run with --help for the options; the defaults reproduce assets/fuoco_pompieri.mp4.
+Run with --help for the options; the defaults reproduce assets/fuoco_pompieri.webm.
 """
 import argparse, math, random, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 ap = argparse.ArgumentParser(
-    description='Render the fire-and-firefighters animation as an MP4 video '
+    description='Render the fire-and-firefighters animation as a WebM (or MP4) video '
                 '(or as PNG previews with --preview).',
     formatter_class=argparse.ArgumentDefaultsHelpFormatter)
-ap.add_argument('output', help='output video file (.mp4); with --preview, the prefix of the PNG files')
+ap.add_argument('output', help='output video file (.webm for VP9, .mp4 for H.264); with --preview, the prefix of the PNG files')
 ap.add_argument('--preview', type=float, nargs='+', metavar='T',
                 help='instead of a video, save PNG frames at these times in seconds (PREFIX_T.png)')
 ap.add_argument('--fps', type=int, default=30, help='video frame rate')
@@ -277,11 +277,17 @@ def draw_hydrant(d, x, y):
     d.pieslice([(x - 8) * s, (y - 22) * s, (x + 8) * s, (y - 6) * s], 180, 360, fill=(200, 40, 30), outline=(120, 20, 15), width=s * 2)
     d.rectangle([(x - 13) * s, (y - 6) * s, (x + 13) * s, (y - 1) * s], fill=(170, 30, 22))
 
+def codec_args(out):
+    """ffmpeg encoder options chosen by the output extension: VP9 for .webm, H.264 otherwise."""
+    if out.lower().endswith('.webm'):
+        return ['-c:v', 'libvpx-vp9', '-b:v', '0', '-crf', '30', '-deadline', 'good', '-cpu-used', '2', '-row-mt', '1', '-pix_fmt', 'yuv420p']
+    return ['-c:v', 'libx264', '-preset', 'slow', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart']
+
 # ---------------- frames ----------------
 ff = None
 if not PREVIEW:
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-c:v', 'libx264', '-preset', 'slow', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', OUT], stdin=subprocess.PIPE)
+                           *codec_args(OUT), OUT], stdin=subprocess.PIPE)
 times = list(PREVIEW) if PREVIEW else [k / FPS for k in range(int(DUR * FPS) + 1)]
 BOX = R_RING + RING_W
 for t in times:

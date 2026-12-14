@@ -2,17 +2,17 @@
 
 A nearly uniform state with a few small perturbations; spots appear, grow and divide until
 they fill the domain. Colours match slide 50: dark #1C2231 background, spots #E5A279.
-Run with --help for the options; the defaults reproduce assets/gray_scott.mp4.
+Run with --help for the options; the defaults reproduce assets/gray_scott.webm.
 """
 import argparse, subprocess, sys
 import numpy as np
 from PIL import Image
 
 ap = argparse.ArgumentParser(
-    description='Simulate the Gray–Scott model and render the v concentration as an MP4 video '
+    description='Simulate the Gray–Scott model and render the v concentration as a WebM (or MP4) video '
                 '(or as PNG snapshots with --snapshots).',
     formatter_class=argparse.ArgumentDefaultsHelpFormatter)
-ap.add_argument('output', help='output video file (.mp4); with --snapshots, the prefix of the PNG files')
+ap.add_argument('output', help='output video file (.webm for VP9, .mp4 for H.264); with --snapshots, the prefix of the PNG files')
 ap.add_argument('--snapshots', type=int, nargs='+', metavar='STEP',
                 help='instead of a video, save PNG snapshots after these simulation steps (PREFIX_STEP.png)')
 ap.add_argument('--grid', type=int, nargs=2, default=[168, 147], metavar=('NX', 'NY'),
@@ -67,6 +67,12 @@ def frame():
     a = (a * a * (3 - 2 * a))[..., None]
     return (BG * (1 - a) + FG * a).astype(np.uint8)
 
+def codec_args(out):
+    """ffmpeg encoder options chosen by the output extension: VP9 for .webm, H.264 otherwise."""
+    if out.lower().endswith('.webm'):
+        return ['-c:v', 'libvpx-vp9', '-b:v', '0', '-crf', '30', '-deadline', 'good', '-cpu-used', '2', '-row-mt', '1', '-pix_fmt', 'yuv420p']
+    return ['-c:v', 'libx264', '-preset', 'slow', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart']
+
 if SNAPS:
     n = 0
     for target in sorted(SNAPS):
@@ -76,7 +82,7 @@ if SNAPS:
     sys.exit()
 
 ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                       '-c:v', 'libx264', '-preset', 'slow', '-crf', '20', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', OUT], stdin=subprocess.PIPE)
+                       *codec_args(OUT), OUT], stdin=subprocess.PIPE)
 frames = int(FPS * SECONDS)
 # steps grow gently over the clip so the first spots are seen forming, then the filling speeds up
 cum = (np.linspace(0, 1, frames + 1) ** 1.6 * STEPS).astype(int)

@@ -1814,7 +1814,7 @@ Provenienza: presentazione biografica, pagina 20. Le immagini originali sono nel
 
 ## Le macchine possono pensare? {x=30 y=16.875 width=54 font-size=100 color=#FFFFFF anchor=center font="Baskerville Old Face" }
 
-[[include: #s32 at=center:(11,10.875) width=12.8 preview=false skip-return transition=zoom]]
+<!-- [[include: #s32 at=center:(11,10.875) width=12.8 preview=false skip-return transition=zoom]] -->
 
 [[include: #s34 at=center:(30,10.875) width=12.8 preview=false skip-return transition=zoom]]
 
@@ -1828,9 +1828,9 @@ Provenienza: presentazione biografica, pagina 20. Le immagini originali sono nel
 
 [[include: #s39 at=center:(11,30.075) width=12.8 preview=false skip-return transition=zoom]]
 
-[[include: #s40 at=center:(30,30.075) width=12.8 preview=false skip-return transition=zoom]]
+[[include: #s40 at=center:(30,30.075) width=12.8 preview=false skip-return=true transition=zoom]]
 
-[[include: #s41 at=center:(49,30.075) width=12.8 preview=false skip-return=true transition=zoom]]
+<!-- [[include: #s41 at=center:(49,30.075) width=12.8 preview=false skip-return=true transition=zoom]] -->
 
 ::: notes
 La mente
@@ -1839,6 +1839,7 @@ La mente
 :::
 
 <!-- LUCIDO 30 · s32 -->
+<!-- LUCIDO COMMENTATO: tutto il lucido s32 è disattivato.
 ::: slide {#s32 title="«Possono pensare le macchine?»" width=24 height=13.5}
 
 [[rectangle: #s32-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
@@ -1865,7 +1866,7 @@ Mind, 1950. Fotografia dell’esemplare: Manhattan Rare Books. {x=14.7 y=9.85 wi
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-<!-- I figli sono visitati in ordine e poi si riprende il filo principale. -->
+I figli sono visitati in ordine e poi si riprende il filo principale.
 
 30 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
@@ -1878,6 +1879,7 @@ Provenienza: presentazione biografica, pagina 21. Le immagini originali sono nel
 :::
 
 :::
+-->
 
 <!-- LUCIDO 31 · s34 -->
 ::: slide {#s34 title="1948: le macchine possono imparare" width=24 height=13.5}
@@ -2176,6 +2178,7 @@ Provenienza: Macchine, menti e forme, pagina 23. Le immagini originali sono nell
 :::
 
 <!-- LUCIDO 38 · s41 -->
+<!-- LUCIDO COMMENTATO: tutto il lucido s41 è disattivato.
 ::: slide {#s41 title="Il test di Turing oggi" width=24 height=13.5}
 
 [[rectangle: #s41-margini at=center:(12,6.75) width=36 height=20.25 color=#F4F1E8 fill-color=#F4F1E8 fill-opacity=1 stroke-width=0 focus-only=true]]
@@ -2210,6 +2213,7 @@ Provenienza: Macchine, menti e forme, pagina 24. Le immagini originali sono nell
 :::
 
 :::
+-->
 
 <!-- LUCIDO 39 · s16 -->
 ::: slide {#s16 title="Idee che restano" width=60 height=33.75}
@@ -2628,7 +2632,7 @@ Provenienza: Macchine, menti e forme, pagina 27. Le immagini originali sono nell
 
 ## Fuoco e pompieri {x=1.5 y=1.7 width=21 font-size=39 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-![Fuoco e pompieri in un prato](assets/fuoco_pompieri.mp4){#s62-video at=center:(7.5,7.6) width=12 height=7.5 play=once}
+![Fuoco e pompieri in un prato](assets/fuoco_pompieri.webm){#s62-video at=center:(7.5,7.6) width=12 height=7.5 play=once}
 
 [[polyline: #s62-r0 points="(14.3,4.3) (22.5,4.3)" color=#AA4429 stroke-width=3]]
 
@@ -2728,7 +2732,7 @@ Due sostanze, regole locali semplici, una partenza quasi uniforme con piccole pe
 
 Una simulazione del modello Gray–Scott: le macchie nascono, si dividono e riempiono lo spazio. Cambiando i parametri possono emergere strisce o macchie. {x=1.5 y=8.75 width=8.5 font-size=21 color=#FFFFFF anchor=top-left }
 
-![Simulazione del modello Gray–Scott](assets/gray_scott.mp4){#s51-video at=center:(17.6,6.75) width=11.09 height=9.7 play=once}
+![Simulazione del modello Gray–Scott](assets/gray_scott.webm){#s51-video at=center:(17.6,6.75) width=11.09 height=9.7 play=once}
 
 [[next: step=0]]
 
