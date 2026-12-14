@@ -884,9 +884,9 @@ SE… (INPUT) {x=1.8 y=6.027 width=5.4 font-size=19 color=#FFFFFF anchor=left-ba
 
 [[rectangle: #s23-punta at=center:(9.825,3.34) width=0.16 height=0.48 color=#AA4429 fill-color=#AA4429 fill-opacity=1 stroke-width=0 ]]
 
-<!-- Riga evidenziata = prossima mossa, disegnata sotto la tabella. Righe alte 0.54 da y=6.25 (intestazione 0.545) -->
+<!-- Riga evidenziata = prossima mossa, disegnata sotto la tabella. Righe alte 0.55 da y=6.25 (intestazione inclusa): centri a 6.80 + 0.55·(k−1) + 0.275 -->
 
-[[rectangle: #s23-regola-attiva at=center:(12,7.606) width=21 height=0.54 color=#F4D7C7 fill-color=#F4D7C7 fill-opacity=1 stroke-width=0 hide=8 ]]
+[[rectangle: #s23-regola-attiva at=center:(12,7.625) width=21 height=0.55 color=#F4D7C7 fill-color=#F4D7C7 fill-opacity=1 stroke-width=0 hide=8 ]]
 
 <!-- Una copia della tabella per ogni riga in grassetto; si scambiano all'istante (run-time=0.05) -->
 
@@ -1011,7 +1011,7 @@ $$ {#s23-et-fine step=8 lag=0.05 run-time=0.2 at=center:(11.275,2.705) color=#AA
 [[animate: #s23-punta, step=1, at=center:(11.275,3.34)]]
 [[animate: #s23-testina-box, step=1, at=center:(11.275,2.705)]]
 [[animate: #s23-et-a, step=1, at=center:(11.275,2.705)]]
-[[animate: #s23-regola-attiva, step=1, at=center:(12,7.065)]]
+[[animate: #s23-regola-attiva, step=1, at=center:(12,7.075)]]
 
 [[animate: #s23-lettura, step=2, at=center:(12.725,4.5)]]
 [[animate: #s23-punta-rombo, step=2, at=center:(12.725,3.57)]]
@@ -1019,7 +1019,7 @@ $$ {#s23-et-fine step=8 lag=0.05 run-time=0.2 at=center:(11.275,2.705) color=#AA
 [[animate: #s23-punta, step=2, at=center:(12.725,3.34)]]
 [[animate: #s23-testina-box, step=2, at=center:(12.725,2.705)]]
 [[animate: #s23-et-a, step=2, at=center:(12.725,2.705)]]
-[[animate: #s23-regola-attiva, step=2, at=center:(12,7.606)]]
+[[animate: #s23-regola-attiva, step=2, at=center:(12,7.625)]]
 
 [[animate: #s23-lettura, step=3, at=center:(14.175,4.5)]]
 [[animate: #s23-punta-rombo, step=3, at=center:(14.175,3.57)]]
@@ -1034,7 +1034,7 @@ $$ {#s23-et-fine step=8 lag=0.05 run-time=0.2 at=center:(11.275,2.705) color=#AA
 [[animate: #s23-punta, step=4, at=center:(15.625,3.34)]]
 [[animate: #s23-testina-box, step=4, at=center:(15.625,2.705)]]
 [[animate: #s23-et-a, step=4, at=center:(15.625,2.705)]]
-[[animate: #s23-regola-attiva, step=4, at=center:(12,8.1465)]]
+[[animate: #s23-regola-attiva, step=4, at=center:(12,8.175)]]
 
 [[animate: #s23-lettura, step=5, at=center:(14.175,4.5)]]
 [[animate: #s23-punta-rombo, step=5, at=center:(14.175,3.57)]]
@@ -1042,7 +1042,7 @@ $$ {#s23-et-fine step=8 lag=0.05 run-time=0.2 at=center:(11.275,2.705) color=#AA
 [[animate: #s23-punta, step=5, at=center:(14.175,3.34)]]
 [[animate: #s23-testina-box, step=5, at=center:(14.175,2.705)]]
 [[animate: #s23-et-a, step=5, at=center:(14.175,2.705), opacity=0]]
-[[animate: #s23-regola-attiva, step=5, at=center:(12,8.6875)]]
+[[animate: #s23-regola-attiva, step=5, at=center:(12,8.725)]]
 
 [[animate: #s23-lettura, step=6, at=center:(12.725,4.5)]]
 [[animate: #s23-punta-rombo, step=6, at=center:(12.725,3.57)]]
@@ -1057,7 +1057,7 @@ $$ {#s23-et-fine step=8 lag=0.05 run-time=0.2 at=center:(11.275,2.705) color=#AA
 [[animate: #s23-punta, step=7, at=center:(11.275,3.34)]]
 [[animate: #s23-testina-box, step=7, at=center:(11.275,2.705)]]
 [[animate: #s23-et-b, step=7, at=center:(11.275,2.705)]]
-[[animate: #s23-regola-attiva, step=7, at=center:(12,9.228)]]
+[[animate: #s23-regola-attiva, step=7, at=center:(12,9.275)]]
 
 [[hide: #s23-et-b, step=8, run-time=0.05]]
 
