@@ -431,9 +431,9 @@ Provenienza: presentazione biografica, pagina 7. Le immagini originali sono nell
 
 ## Che cosa si può calcolare? {x=30 y=16.875 width=54 font-size=100 color=#FFFFFF anchor=center font="Baskerville Old Face" }
 
-[[include: #s17 at=center:(7.5,10.875) width=12.8 preview=false skip-return transition=zoom]]
+[[include: #s19 at=center:(7.5,10.875) width=12.8 preview=false skip-return transition=zoom]]
 
-[[include: #s19 at=center:(22.5,10.875) width=12.8 preview=false skip-return transition=zoom]]
+[[include: #s17 at=center:(22.5,10.875) width=12.8 preview=false skip-return transition=zoom]]
 
 [[include: #s20 at=center:(37.5,10.875) width=12.8 preview=false skip-return transition=zoom]]
 
@@ -461,50 +461,7 @@ Le macchine di Turing
 
 :::
 
-<!-- LUCIDO 10 · s17 -->
-::: slide {#s17 title="Che cosa significa «calcolare»?" width=24 height=13.5}
-
-[[rectangle: #s17-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
-
-[[rectangle: #s17-sfondo at=center:(12,6.75) width=24 height=13.5 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 ]]
-
-
-## Che cosa significa «calcolare»? {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
-
-1936 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
-
-::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Una domanda teorica destinata a cambiare la storia della tecnologia. {width=12 font-size=24 color=#102B36}
-
-- Nel 1936 Turing redige il lavoro sulla computabilità, pubblicato nel 1937. {width=12 font-size=24 color=#102B36}
-- Definisce un modello astratto: **nastro, simboli e istruzioni**. {width=12 font-size=24 color=#102B36}
-- Una **macchina universale** può simulare altre macchine. {width=12 font-size=24 color=#102B36}
-
-Questa parte mostra il modello e i suoi limiti. {width=12 font-size=24 color=#102B36}
-:::
-
-![articolo_1936.jpg](assets/articolo_1936.jpg){#s17-photo-1 at=center:(18.6,6.3) width=7.200 height=6.200}
-
-Articolo ricevuto nel 1936, pubblicato nel 1937. Foto: TNMOC. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
-
-ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
-
-
-<!-- I figli sono visitati in ordine e poi si riprende il filo principale. -->
-
-10 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
-
-Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
-
-::: notes
-Raccordo: «Prima di passare alla guerra, entriamo nel modello del 1936: quali operazioni bastano per calcolare, e quali limiti incontrano?» Il capitolo sul calcolo chiude la sezione I.
-
-Provenienza: presentazione biografica, pagina 17. Le immagini originali sono nella cartella assets.
-:::
-
-:::
-
-<!-- LUCIDO 11 · s19 -->
+<!-- LUCIDO 10 · s19 -->
 ::: slide {#s19 title="Il sogno di Hilbert" width=24 height=13.5}
 
 [[rectangle: #s19-margini at=center:(12,6.75) width=36 height=20.25 color=#F4F1E8 fill-color=#F4F1E8 fill-opacity=1 stroke-width=0 focus-only=true]]
@@ -519,9 +476,9 @@ Provenienza: presentazione biografica, pagina 17. Le immagini originali sono nel
 ::: group {x=1.3 y=3.5 width=21.2 anchor=top-left}
 Esiste un metodo meccanico che, data una formula della logica del primo ordine, stabilisca in un numero finito di passi se è dimostrabile? {width=21.2 font-size=27 color=#102B36}
 
-**Entscheidungsproblem** significa «problema della decisione». Hilbert e Ackermann lo formulano nel 1928. {width=21.2 font-size=27 color=#102B36}
+**Entscheidungsproblem** significa «problema della decisione». Hilbert e Ackermann lo formulano nel 1928. {width=21.2 buff=0.6 font-size=27 color=#102B36}
 
-Il primo passo consiste nel definire con precisione che cosa sia un **metodo meccanico**. {width=21.2 font-size=27 color=#102B36}
+Il primo passo consiste nel definire con precisione che cosa sia un **metodo meccanico**. {width=21.2 buff=0.6 font-size=27 color=#102B36}
 :::
 
 
@@ -530,12 +487,53 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 
 Fonte: Turing (1936–1937) {x=1.3 y=12.1 width=21 font-size=12 color=#657B82 anchor=top-left}
 
-11 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+10 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
 ::: notes
 Provenienza: Macchine, menti e forme, pagina 5. Le immagini originali sono nella cartella assets.
+:::
+
+:::
+
+<!-- LUCIDO 11 · s17 -->
+::: slide {#s17 title="Che cosa significa «calcolare»?" width=24 height=13.5}
+
+[[rectangle: #s17-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
+
+[[rectangle: #s17-sfondo at=center:(12,6.75) width=24 height=13.5 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 ]]
+
+
+## Che cosa significa «calcolare»? {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
+
+1936 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+
+::: group {x=1.3 y=3.5 width=12 anchor=top-left}
+Una domanda teorica destinata a cambiare la storia della tecnologia. {width=12 font-size=24 color=#102B36}
+
+Nel 1936 Turing redige il lavoro sulla computabilità, pubblicato nel 1937. {width=12 buff=0.6 font-size=24 color=#102B36}
+
+Questo lavoro mostra un **modello di calcolo** e i suoi limiti. {width=12 buff=0.6 font-size=24 color=#102B36}
+:::
+
+![articolo_1936.jpg](assets/articolo_1936.jpg){#s17-photo-1 at=center:(18.6,6.3) width=7.200 height=6.200}
+
+Articolo ricevuto nel 1936, pubblicato nel 1937. Foto: TNMOC. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
+
+ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
+
+
+<!-- I figli sono visitati in ordine e poi si riprende il filo principale. -->
+
+11 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+
+Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
+
+::: notes
+Raccordo: «Prima di passare alla guerra, entriamo nel modello del 1936: quali operazioni bastano per calcolare, e quali limiti incontrano?» Il capitolo sul calcolo chiude la sezione I.
+
+Provenienza: presentazione biografica, pagina 17. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2248,11 +2246,17 @@ Tre posizioni {x=3 y=19.575 width=16 font-size=40 color=#102B36 anchor=top-left 
 
 [[rectangle: #s16-link-s45 at=center:(11,25.075) width=16 height=9 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s45]]
 
-Le forme dei viventi {x=41 y=19.575 width=16 font-size=40 color=#E5A279 anchor=top-left href=#slide=s47}
+Le forme dei viventi {x=22 y=19.575 width=16 font-size=40 color=#E5A279 anchor=top-left href=#slide=s47}
 
-[[include: #s47 at=center:(49,25.075) width=16 preview=true skip-return=true transition=zoom]]
+[[include: #s47 at=center:(30,25.075) width=16 preview=true skip-return transition=zoom]]
 
-[[rectangle: #s16-link-s47 at=center:(49,25.075) width=16 height=9 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s47]]
+[[rectangle: #s16-link-s47 at=center:(30,25.075) width=16 height=9 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s47]]
+
+Un pensiero aperto {x=41 y=19.575 width=16 font-size=40 color=#102B36 anchor=top-left href=#slide=s54}
+
+[[include: #s54 at=center:(49,25.075) width=16 preview=true skip-return=true transition=zoom]]
+
+[[rectangle: #s16-link-s54 at=center:(49,25.075) width=16 height=9 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s54]]
 
 ::: notes
 Intelligenza, comprensione e forme della vita.
@@ -2468,7 +2472,7 @@ Provenienza: presentazione biografica, pagina 26. Le immagini originali sono nel
 
 ## Come nascono le forme? {x=30 y=16.875 width=54 font-size=100 color=#FFFFFF anchor=center font="Baskerville Old Face" }
 
-[[include: #s46 at=center:(7,12.075) width=10.8 preview=false skip-return transition=zoom]]
+<!-- [[include: #s46 at=center:(7,12.075) width=10.8 preview=false skip-return transition=zoom]] -->
 
 [[include: #s48 at=center:(18.5,12.075) width=10.8 preview=false skip-return transition=zoom]]
 
@@ -2480,11 +2484,9 @@ Provenienza: presentazione biografica, pagina 26. Le immagini originali sono nel
 
 [[include: #s51 at=center:(7.5,25.075) width=12.8 preview=false skip-return transition=zoom]]
 
-[[include: #s52 at=center:(22.5,25.075) width=12.8 preview=false skip-return transition=zoom]]
+[[include: #s53 at=center:(22.5,25.075) width=12.8 preview=false skip-return transition=zoom]]
 
-[[include: #s53 at=center:(37.5,25.075) width=12.8 preview=false skip-return transition=zoom]]
-
-[[include: #s54 at=center:(52.5,25.075) width=12.8 preview=false skip-return=true transition=zoom]]
+[[include: #s52 at=center:(37.5,25.075) width=12.8 preview=false skip-return=true transition=zoom]]
 
 ::: notes
 La morfogenesi
@@ -2493,6 +2495,7 @@ La morfogenesi
 :::
 
 <!-- LUCIDO 45 · s46 -->
+<!-- LUCIDO COMMENTATO: tutto il lucido s46 è disattivato.
 ::: slide {#s46 title="1952: la base chimica della morfogenesi" width=24 height=13.5}
 
 [[rectangle: #s46-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
@@ -2519,7 +2522,7 @@ Articolo del 1952. Fotografia: Kuenzig Books. {x=14.7 y=9.85 width=7.8 font-size
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-<!-- I figli sono visitati in ordine e poi si riprende il filo principale. -->
+I figli sono visitati in ordine e poi si riprende il filo principale.
 
 45 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
@@ -2532,6 +2535,7 @@ Provenienza: presentazione biografica, pagina 27. Le immagini originali sono nel
 :::
 
 :::
+-->
 
 <!-- LUCIDO 46 · s48 -->
 ::: slide {#s48 title="Il mistero della forma" width=24 height=13.5}
@@ -2742,7 +2746,50 @@ Fonte: Pearson (1993).
 
 :::
 
-<!-- LUCIDO 50 · s52 -->
+<!-- LUCIDO 50 · s53 -->
+::: slide {#s53 title="Dalla logica alla natura" width=24 height=13.5}
+
+[[rectangle: #s53-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
+
+[[rectangle: #s53-sfondo at=center:(12,6.75) width=24 height=13.5 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 ]]
+
+
+## Dalla logica alla natura {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
+
+1952 · Modelli e osservazione {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+
+::: group {x=1.3 y=3.5 width=12 anchor=top-left}
+Le geometrie naturali si possono confrontare con i modelli di Turing. {width=12 font-size=24 color=#102B36}
+
+- Strisce e motivi sono esempi di ordine biologico. {width=12 font-size=24 color=#102B36}
+- Le equazioni possono produrre motivi simili. {width=12 font-size=24 color=#102B36}
+- La verifica del meccanismo richiede dati sperimentali. {width=12 font-size=24 color=#102B36}
+
+Le fotografie illustrano i fenomeni. Da sole non dimostrano che quel modello spieghi il meccanismo di una particolare specie. {width=12 font-size=24 color=#102B36}
+:::
+
+![angelfish.jpg](assets/angelfish.jpg){#s53-photo-1 at=center:(15.8,6.3) width=4.350 height=2.893}
+
+Pesce angelo. F. Libert, CC BY-SA 2.0. {x=13.5 y=9.85 width=4.6 font-size=13 color=#657B82 anchor=top-left}
+
+![conus.jpg](assets/conus.jpg){#s53-photo-2 at=center:(20.7,6.3) width=4.350 height=2.831}
+
+Conchiglia. MerlinCharon, pubblico dominio. {x=18.4 y=9.85 width=4.6 font-size=13 color=#657B82 anchor=top-left}
+
+ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
+
+
+51 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+
+Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
+
+::: notes
+Provenienza: presentazione biografica, pagina 30. Le immagini originali sono nella cartella assets.
+:::
+
+:::
+
+<!-- LUCIDO 51 · s52 -->
 ::: slide {#s52 title="Dalla teoria alle prove" width=24 height=13.5}
 
 [[rectangle: #s52-margini at=center:(12,6.75) width=36 height=20.25 color=#F4F1E8 fill-color=#F4F1E8 fill-opacity=1 stroke-width=0 focus-only=true]]
@@ -2791,55 +2838,12 @@ Fonte: Gierer e Meinhardt (1972); Kondo e Asai (1995); Sick et al. (2006); Sheth
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-51 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
-
-Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
-
-::: notes
-Provenienza: Macchine, menti e forme, pagina 30. Le immagini originali sono nella cartella assets.
-:::
-
-:::
-
-<!-- LUCIDO 51 · s53 -->
-::: slide {#s53 title="Dalla logica alla natura" width=24 height=13.5}
-
-[[rectangle: #s53-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
-
-[[rectangle: #s53-sfondo at=center:(12,6.75) width=24 height=13.5 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 ]]
-
-
-## Dalla logica alla natura {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
-
-1952 · Modelli e osservazione {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
-
-::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Le geometrie naturali si possono confrontare con i modelli di Turing. {width=12 font-size=24 color=#102B36}
-
-- Strisce e motivi sono esempi di ordine biologico. {width=12 font-size=24 color=#102B36}
-- Le equazioni possono produrre motivi simili. {width=12 font-size=24 color=#102B36}
-- La verifica del meccanismo richiede dati sperimentali. {width=12 font-size=24 color=#102B36}
-
-Le fotografie illustrano i fenomeni. Da sole non dimostrano che quel modello spieghi il meccanismo di una particolare specie. {width=12 font-size=24 color=#102B36}
-:::
-
-![angelfish.jpg](assets/angelfish.jpg){#s53-photo-1 at=center:(15.8,6.3) width=4.350 height=2.893}
-
-Pesce angelo. F. Libert, CC BY-SA 2.0. {x=13.5 y=9.85 width=4.6 font-size=13 color=#657B82 anchor=top-left}
-
-![conus.jpg](assets/conus.jpg){#s53-photo-2 at=center:(20.7,6.3) width=4.350 height=2.831}
-
-Conchiglia. MerlinCharon, pubblico dominio. {x=18.4 y=9.85 width=4.6 font-size=13 color=#657B82 anchor=top-left}
-
-ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
-
-
 52 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 30. Le immagini originali sono nella cartella assets.
+Provenienza: Macchine, menti e forme, pagina 30. Le immagini originali sono nella cartella assets.
 :::
 
 :::
@@ -2875,7 +2879,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 
 53 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
-Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
+Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s16}
 
 ::: notes
 Provenienza: presentazione biografica, pagina 31. Le immagini originali sono nella cartella assets.
@@ -3125,7 +3129,7 @@ Teatro, cinema e musica {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 ancho
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
 - **1986, teatro:** *Breaking the Code* di Hugh Whitemore intreccia il segreto militare e quello personale. {width=12 font-size=24 color=#102B36}
 - **2014, cinema:** *The Imitation Game* dà grande diffusione alla vicenda, con semplificazioni storiche. {width=12 font-size=24 color=#102B36}
-- **2014, musica:** *A Man from the Future* dei Pet Shop Boys cambia il linguaggio del racconto biografico. {width=12 font-size=24 color=#102B36}
+- **2026, musica:** *A Man from the Future* dei Pet Shop Boys cambia il linguaggio del racconto biografico. {width=12 font-size=24 color=#102B36}
 
 La biografia di Hodges è il principale ponte fra storia e rappresentazioni artistiche. {width=12 font-size=24 color=#102B36}
 :::
@@ -3140,7 +3144,7 @@ The Imitation Game (2014). {x=18.35 y=8.2 width=4.2 font-size=12 color=#657B82 a
 
 ![A_Man_from_the_Future.webp](assets/A_Man_from_the_Future.webp){#s15-photo-1 at=center:(18.2,10.35) width=3.5 height=3.5}
 
-A Man from the Future · Pet Shop Boys (2014). {x=14.2 y=12.25 width=8 font-size=11 color=#657B82 anchor=top-left}
+A Man from the Future · Pet Shop Boys (2026). {x=14.2 y=12.25 width=8 font-size=11 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 

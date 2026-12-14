@@ -2,9 +2,12 @@
 
 A rectangular grass field. Fires light up at random places and spread slowly outward; every
 fire after the first is lit by an ember flying from the nearest fire already burning. Once its
-flames are visible, the nearest free firefighter dashes there (hose trailing from a hydrant on
+flames are visible, the firefighters dash there (hose trailing from a hydrant on
 the right) and sprays a ring of wet grass around it, faster than the fire grows: the fire
-reaches the ring and dies out. What is left: separate burnt patches, each inside its wet ring,
+reaches the ring and dies out.
+The crew works in teams of --team firefighters (two teams of three by default, each on its own
+fire; --team 0 sends the whole crew to every fire): a team takes places around its fire and each
+firefighter wets an equal arc of the ring. What is left: separate burnt patches, each inside its wet ring,
 on green grass.
 Frames are drawn at 2x and downsampled; piped into ffmpeg as raw RGB.
 Run with --help for the options; the defaults reproduce assets/fuoco_pompieri.mp4.
@@ -21,19 +24,20 @@ ap.add_argument('output', help='output video file (.mp4); with --preview, the pr
 ap.add_argument('--preview', type=float, nargs='+', metavar='T',
                 help='instead of a video, save PNG frames at these times in seconds (PREFIX_T.png)')
 ap.add_argument('--fps', type=int, default=30, help='video frame rate')
-ap.add_argument('--every', type=float, default=0.5, help='seconds between ignitions, from the second fire on')
+ap.add_argument('--every', type=float, default=0.8, help='seconds between ignitions, from the second fire on')
 ap.add_argument('--max-fires', type=int, default=14, help='maximum number of fires; fewer are used if they do not fit apart on the field')
 ap.add_argument('--first', type=float, default=0.5, help='time of the first (spontaneous) ignition, in seconds')
 ap.add_argument('--second', type=float, default=1.3, help='time of the second ignition, in seconds')
 ap.add_argument('--flight', type=float, default=0.6, help='seconds an ember flies from a burning fire to the next spot')
 ap.add_argument('--fire-speed', type=float, default=20.0, help='radial growth speed of a fire, in pixels per second')
 ap.add_argument('--man-speed', type=float, default=1200.0, help='running speed of the firefighters, in pixels per second')
-ap.add_argument('--react', type=float, default=0.7, help='seconds after an ignition before a firefighter leaves (flames visible first)')
-ap.add_argument('--spray', type=float, default=1.0, help='seconds a firefighter takes to wet the whole ring')
+ap.add_argument('--react', type=float, default=0.5, help='seconds after an ignition before a firefighter leaves (flames visible first)')
+ap.add_argument('--spray', type=float, default=0.6, help='seconds a firefighter takes to wet his arc of the ring')
 ap.add_argument('--ring-radius', type=float, default=80.0, help='radius of the wet ring around each fire, in pixels')
 ap.add_argument('--ring-width', type=float, default=16.0, help='width of the wet ring, in pixels')
 ap.add_argument('--fade', type=float, default=1.0, help='seconds the flames take to die once they meet the ring')
-ap.add_argument('--min-firefighters', type=int, default=4, help='smallest crew; more are added until every fire is ringed in time')
+ap.add_argument('--team', type=int, default=3, help='firefighters sent to each fire, each wetting an equal arc of the ring; 0 sends the whole crew')
+ap.add_argument('--min-firefighters', type=int, default=6, help='smallest crew; more are added until every fire is ringed in time')
 args = ap.parse_args()
 
 OUT = args.output
@@ -96,42 +100,54 @@ def schedule(n_men):
     hyd = hydrants(n_men)
     men = [{'pos': (h[0] - 30, h[1] + 12), 'free': 0.0, 'legs': [], 'home': (h[0] - 30, h[1] + 12), 'hyd': h} for h in hyd]
     jobs = {}
+    team = n_men if TEAM == 0 else min(TEAM, n_men)
+    span = 2 * math.pi / team
     for i, f in enumerate(fires):
         go = f['t'] + REACT
-        best = None
-        for m in men:
-            if m['free'] > go:
-                continue
-            ang = math.atan2(m['pos'][1] - f['c'][1], m['pos'][0] - f['c'][0])
-            sp = (f['c'][0] + (R_RING + 26) * math.cos(ang), f['c'][1] + (R_RING + 26) * math.sin(ang) + 12)
-            dd = math.dist(m['pos'], sp)
-            arr = go + dd / V_MAN
-            if arr + SPRAY < f['t'] + T_CAP - 0.2 and (best is None or dd < best[0]):
-                best = (dd, m, sp, ang, arr)
-        if best is None:
+        # fixed teams take the fires in turn: team 0 the first fire, team 1 the second, ...
+        n_teams = n_men // team
+        crew = men[(i % n_teams) * team:(i % n_teams + 1) * team]
+        if any(m['free'] > go for m in crew):
             return None
-        dd, m, sp, ang, arr = best
-        m['legs'].append(('run', go, arr, m['pos'], sp))
-        m['legs'].append(('spray', arr, arr + SPRAY, sp, sp, i))
-        jobs[i] = ((arr, arr + SPRAY), ang)
-        m['pos'], m['free'] = sp, arr + SPRAY
+        crew = sorted(crew, key=lambda m: math.dist(m['pos'], f['c']))
+        # arcs of the ring: the first one faces the nearest firefighter, the others follow around
+        base = math.atan2(crew[0]['pos'][1] - f['c'][1], crew[0]['pos'][0] - f['c'][0]) - span / 2
+        arcs = [base + span * k for k in range(team)]
+        # give each firefighter the arc whose middle is closest to the side he comes from
+        segs = []
+        left = list(range(team))
+        for m in crew:
+            ang = math.atan2(m['pos'][1] - f['c'][1], m['pos'][0] - f['c'][0])
+            k = min(left, key=lambda k: abs(math.remainder(ang - (arcs[k] + span / 2), 2 * math.pi)))
+            left.remove(k)
+            mid = arcs[k] + span / 2
+            sp = (f['c'][0] + (R_RING + 26) * math.cos(mid), f['c'][1] + (R_RING + 26) * math.sin(mid) + 12)
+            arr = go + math.dist(m['pos'], sp) / V_MAN
+            if arr + SPRAY >= f['t'] + T_CAP - 0.2:
+                return None
+            m['legs'].append(('run', go, arr, m['pos'], sp))
+            m['legs'].append(('spray', arr, arr + SPRAY, sp, sp, i, arcs[k], span))
+            segs.append((arr, arr + SPRAY, arcs[k], span))
+            m['pos'], m['free'] = sp, arr + SPRAY
+        jobs[i] = segs
     return men, hyd, jobs
 
-for N_MEN in range(args.min_firefighters, args.min_firefighters + 9):                      # as few firefighters as can ring every fire in time
+TEAM = max(0, args.team)
+for N_MEN in range(max(args.min_firefighters, TEAM, 1), max(args.min_firefighters, TEAM, 1) + 30):                      # as few firefighters as can ring every fire in time
     if (res := schedule(N_MEN)):
         break
 if not res:
     sys.exit('no crew size can ring every fire in time; try a slower --fire-speed, a larger --ring-radius or a shorter --react')
 men, HYDRANTS, jobs = res
 for i, f in enumerate(fires):
-    f['spray'], f['ang0'] = jobs[i]
-K = 1.6 if N_MEN <= 5 else (1.4 if N_MEN <= 7 else 1.2)
+    f['segs'] = jobs[i]
+K = 1.6 if N_MEN <= 5 else (1.4 if N_MEN <= 7 else (1.2 if N_MEN <= 12 else 1.05))
 T_LAST_OUT = fires[-1]['t'] + T_CAP + FADE
 for m in men:
     if m['pos'] != m['home']:
         m['legs'].append(('run', T_LAST_OUT, T_LAST_OUT + math.dist(m['pos'], m['home']) / V_MAN, m['pos'], m['home']))
 DUR = T_LAST_OUT + 1.2 + 1.8
-print(f'{N_FIRES} fires every {EVERY}s, {N_MEN} firefighters, fire meets ring after {T_CAP:.2f}s, duration {DUR:.1f}s', file=sys.stderr)
+print(f'{N_FIRES} fires every {EVERY}s, {N_MEN} firefighters in teams of {N_MEN if TEAM == 0 else min(TEAM, N_MEN)}, fire meets ring after {T_CAP:.2f}s, duration {DUR:.1f}s', file=sys.stderr)
 
 # ---------------- static layers (2x) ----------------
 W2, H2 = W * S, H * S
@@ -173,7 +189,7 @@ ImageDraw.Draw(rim).rectangle([FX0 * S, FY0 * S, FX1 * S, FY1 * S], outline=(120
 
 # ---------------- helpers ----------------
 def man_state(m, t):
-    """(x, y, facing, running, fire index or None, spray progress)"""
+    """(x, y, facing, running, fire index or None, angle the jet hits on the ring)"""
     pos, facing = m['home'], -1
     for leg in m['legs']:
         kind, a, b, p, q = leg[:5]
@@ -186,7 +202,7 @@ def man_state(m, t):
                 f = -1 if q[0] < p[0] else 1
                 return (p[0] + (q[0] - p[0]) * u, p[1] + (q[1] - p[1]) * u, f, True, None, 0)
             c = fires[leg[5]]['c']
-            return (*p, -1 if c[0] < p[0] else 1, False, leg[5], (t - a) / (b - a))
+            return (*p, -1 if c[0] < p[0] else 1, False, leg[5], leg[6] + leg[7] * (t - a) / (b - a))
         pos = q
         if kind == 'spray':
             c = fires[leg[5]]['c']
@@ -288,12 +304,17 @@ for t in times:
         em = np.stack([255 - 90 * (1 - edge), 140 - 90 * (1 - edge), 40 - 15 * (1 - edge)], -1)
         sub[:] = sub * (1 - edge[..., None]) + em * edge[..., None]
         # wet ring, swept by the jet
-        if 'spray' in f and t >= f['spray'][0]:
-            a, b = f['spray']
-            p = min(1.0, (t - a) / (b - a))
-            rel = np.mod(th - f['ang0'], 2 * np.pi)
-            ring = (np.abs(dd - R_RING) < RING_W / 2) & ((rel <= 2 * np.pi * p) | (rel >= 2 * np.pi - 0.15))
+        started = [sg for sg in f.get('segs', []) if t >= sg[0]]
+        if started:
+            band = np.abs(dd - R_RING) < RING_W / 2
+            ring = np.zeros_like(band)
+            for a, b, a0, span in started:
+                p = min(1.0, (t - a) / (b - a))
+                rel = np.mod(th - a0, 2 * np.pi)
+                ring |= (rel <= span * p + 0.06) | (rel >= 2 * np.pi - 0.06)
+            ring &= band
             soft = np.clip(1 - np.abs(dd - R_RING) / (RING_W / 2), 0, 1) ** 0.5
+            b = max(sg[1] for sg in f['segs'])
             alpha = (0.45 if t < b else max(0.3, 0.45 - 0.1 * (t - b))) * soft * ring
             sub[:] = sub * (1 - alpha[..., None]) + np.array([80, 160, 215], np.float32) * alpha[..., None]
     frame = np.where(inside[..., None], img, bg_np)
@@ -329,11 +350,10 @@ for t in times:
         rr_ = (5 + 11 * age) * S
         d.ellipse([px * S - rr_, py * S - rr_, px * S + rr_, py * S + rr_], fill=(110, 110, 110, int(70 * (1 - age) * min(1, h / 40))))
     for m, st in zip(men, states):  # water jets
-        x, y, fc, run, fi, p = st
+        x, y, fc, run, fi, phi = st
         if fi is None:
             continue
         cx, cy = fires[fi]['c']
-        phi = fires[fi]['ang0'] + 2 * math.pi * p
         tx, ty = cx + R_RING * math.cos(phi), cy + R_RING * math.sin(phi)
         nx, ny = x + fc * 18 * K, y - 21 * K
         ctrl = ((nx + tx) / 2, min(ny, ty) - 40)
