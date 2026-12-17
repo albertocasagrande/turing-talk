@@ -43,7 +43,7 @@ Testi, formule, tabelle e schemi sono modificabili in questo file.
 
 ## Che cosa si può calcolare? Le macchine possono pensare? Come nascono le forme? \\ \\ Una vita, tre domande. {x=1.5 y=4 width=13 font-size=30 color=#102B36 anchor=top-left  font="Baskerville Old Face"}
 
-*“… a life seeking fresh answers to fundamental questions.”* {#s00-hodges x=1.5 y=6.45 width=12.8 font-size=22 color=#102B36 anchor=top-left font="Baskerville Old Face"}
+*“… a life seeking fresh answers to fundamental questions.”* {#s00-hodges x=1.5 y=6.45 width=12.8 font-size=24 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
 — A. Hodges, *Oxford Dictionary of National Biography* (2004) {#s00-hodges-autore x=14.3 y=7.0 font-size=14 color=#087D78 anchor=top-right font="Baskerville Old Face"}
 
@@ -52,10 +52,6 @@ Testi, formule, tabelle e schemi sono modificabili in questo file.
 Alberto Casagrande {x=1.5 y=8.0 width=12 font-size=27 color=#087D78 anchor=top-left }
 
 Alberto Policriti {x=1.5 y=8.5 width=12 font-size=27 color=#087D78 anchor=top-left }
-
-*“Sara Turing, a woman in her seventies mourning the death of Alan, her younger son, a man that she failed to understand on so many levels, wrote this remarkable biographical essay.”* {#s00-citazione x=1.5 y=9.25 width=12.8 font-size=23 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
-
-— M. Davis, prefazione a Sara Turing, *Alan M. Turing* (2012), p. vii {#s00-citazione-autore x=14.3 y=10.85 font-size=14 color=#087D78 anchor=top-right font="Baskerville Old Face" step=1}
 
 ![00turing.webp](assets/00turing.webp){#s00-ritratto at=center:(19.1,6.6) width=8.1 height=6.075}
 
@@ -66,9 +62,9 @@ Alberto Policriti {x=1.5 y=8.5 width=12 font-size=27 color=#087D78 anchor=top-le
 
 
 ::: notes
-Alberto Casagrande e Alberto Policriti. Copertina della conferenza. Al primo clic compare anche la citazione di Davis, mentre quella di Hodges resta visibile; al successivo si entra nella mappa.
+Alberto Casagrande e Alberto Policriti. Copertina della conferenza. Al primo clic si entra nella mappa.
 
-Fonti: Andrew Hodges, «Turing, Alan Mathison (1912–1954)», Oxford Dictionary of National Biography, 2004 (versione 2017), https://doi.org/10.1093/ref:odnb/36578. Martin Davis, «Foreword to the Centenary Edition», in Sara Turing, Alan M. Turing, Cambridge University Press, 2012, p. vii, https://doi.org/10.1017/CBO9781139105736.001.
+Fonti: Andrew Hodges, «Turing, Alan Mathison (1912–1954)», Oxford Dictionary of National Biography, 2004 (versione 2017), https://doi.org/10.1093/ref:odnb/36578.
 :::
 
 :::
@@ -179,23 +175,23 @@ Le macchine di Turing {x=41 y=19.575 width=16 font-size=40 color=#E5A279 anchor=
 
 ## Prima del mito: un percorso fino alla guerra {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-Londra, Cambridge, Princeton, Bletchley Park {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+Londra, Cambridge, Princeton, Bletchley Park {x=1.3 y=2.5 width=21.4 font-size=21 color=#087D78 anchor=top-left}
 
-• **1912–1935:** formazione, amicizie, Cambridge. {x=1.3 y=3.5 width=13.8 font-size=23 color=#102B36 anchor=top-left}
+• **1912–1935:** formazione, amicizie, Cambridge. {x=1.3 y=3.5 width=13.8 font-size=25 color=#102B36 anchor=top-left}
 
-• **1936–1938:** logica matematica e Princeton. {x=1.3 y=4.18 width=13.8 font-size=23 color=#102B36 anchor=top-left}
+• **1936–1938:** logica matematica e Princeton. {x=1.3 y=4.18 width=13.8 font-size=25 color=#102B36 anchor=top-left}
 
-• **1939–1945:** il lavoro segreto di Bletchley Park. {x=1.3 y=4.86 width=13.8 font-size=23 color=#102B36 anchor=top-left}
+• **1939–1945:** il lavoro segreto di Bletchley Park. {x=1.3 y=4.86 width=13.8 font-size=25 color=#102B36 anchor=top-left}
 
-Nel 1939 Alan Turing ha 27 anni. Ha già proposto un modello teorico di calcolo, ma non può immaginare la notorietà che un giorno gli verrà attribuita. {x=1.3 y=5.75 width=13.8 font-size=22 color=#102B36 anchor=top-left}
+Nel 1939 Alan Turing ha 27 anni. Ha già proposto un modello teorico di calcolo, ma non può immaginare la notorietà che un giorno gli verrà attribuita. {x=1.3 y=5.75 width=13.8 font-size=24 color=#102B36 anchor=top-left}
 
-Il racconto parte dalla persona, prima che dall’icona. {x=1.3 y=7.65 width=13.8 font-size=22 color=#102B36 anchor=top-left}
+Il racconto parte dalla persona, prima che dall’icona. {x=1.3 y=7.65 width=13.8 font-size=24 color=#102B36 anchor=top-left step=1}
 
-**Alan era omosessuale, in un paese in cui i rapporti tra uomini erano puniti dalla legge.** {x=1.3 y=8.55 width=13.8 font-size=21 color=#087D78 anchor=top-left}
+**Alan era omosessuale, in un paese in cui i rapporti tra uomini erano puniti dalla legge.** {x=1.3 y=8.55 width=13.8 font-size=23 color=#087D78 anchor=top-left step=1}
 
-*“… he did not wish to be accepted or respected as the person he was not.”* {x=1.3 y=10.05 width=13.8 font-size=22 color=#102B36 anchor=top-left font="Baskerville Old Face"}
+*“… he did not wish to be accepted or respected as the person he was not.”* {x=1.3 y=10.05 width=13.8 font-size=24 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
 
-— A. Hodges, *Alan Turing: The Enigma* (2014), p. 582 {x=15.1 y=10.95 font-size=15 color=#087D78 anchor=top-right}
+— A. Hodges, *Alan Turing: The Enigma* (2014), p. 582 {x=15.1 y=10.95 font-size=15 color=#087D78 anchor=top-right step=1}
 
 ![kings.jpg](assets/kings.jpg){#s03-photo-1 at=center:(19.5,4.5) width=2.875 height=2.8}
 
@@ -212,7 +208,7 @@ Bletchley Park, 2005. Matt Crypto, pubblico dominio. {x=16.3 y=12.51 width=6.4 f
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=12 font-size=12 color=#657B82 anchor=top-left}
 
 
-4 / 63 {x=21.2 y=2.1 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+4 / 61 {x=21.2 y=2.1 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s02}
 
@@ -239,11 +235,11 @@ Provenienza: presentazione biografica, pagina 3. Le immagini originali sono nell
 1912–1930 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {#s04-elenco x=1.3 y=3.05 width=21.4 anchor=top-left}
-- Una passione precoce per la ricerca: esperimenti di chimica, curiosità per i fenomeni naturali e interesse per i problemi scientifici. {width=21.4 font-size=18 color=#102B36}
-- L’amicizia con Christopher Morcom e la sua perdita, nel 1930. {width=21.4 font-size=18 color=#102B36}
+- Una passione precoce per la ricerca: esperimenti di chimica, curiosità per i fenomeni naturali e interesse per i problemi scientifici. {width=21.4 font-size=20 color=#102B36}
+- L’amicizia con Christopher Morcom e la sua perdita, nel 1930. {width=21.4 font-size=20 color=#102B36}
 :::
 
-Nato a Londra il 23 giugno 1912, studia a Sherborne. {#s04-biografia x=1.3 y=5.0 width=21.4 font-size=18 color=#102B36 anchor=top-left}
+Nato a Londra il 23 giugno 1912, studia a Sherborne. {#s04-biografia x=1.3 y=5.0 width=21.4 font-size=20 color=#102B36 anchor=top-left}
 
 ![young.jpg](assets/young.jpg){#s04-photo-1 at=center:(3.15,8.85) width=3.45 height=4.697}
 
@@ -264,7 +260,7 @@ Christopher Morcom. Fotografia storica, Wikimedia Commons. {x=19.15 y=11.4 width
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-5 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+5 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s02}
 
@@ -287,13 +283,13 @@ Provenienza: presentazione biografica, pagina 4. Le immagini originali sono nell
 1931–1936 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.15 width=12 anchor=top-left}
-King’s College: dalla formazione alla ricerca autonoma. {width=12 font-size=17 color=#102B36}
+King’s College: dalla formazione alla ricerca autonoma. {width=12 font-size=19 color=#102B36}
 
-- **1931:** inizia gli studi di matematica. {width=12 font-size=17 color=#102B36}
-- **1934:** si laurea come *B-star Wrangler*: prima classe con distinzione nelle prove avanzate. Ottiene una borsa di ricerca di 200 sterline annue. {width=12 font-size=17 color=#102B36}
-- **1935:** a 22 anni è eletto Fellow per una ricerca in probabilità, in cui riscopre indipendentemente il teorema del limite centrale. {width=12 font-size=17 color=#102B36}
-- **1935:** segue le lezioni di Max Newman sui fondamenti della matematica. {width=12 font-size=17 color=#102B36}
-- **1936:** riceve lo Smith’s Prize, prestigioso premio di Cambridge per la ricerca matematica, per il lavoro in probabilità. {width=12 font-size=17 color=#102B36}
+- **1931:** inizia gli studi di matematica. {width=12 font-size=19 color=#102B36}
+- **1934:** si laurea come *B-star Wrangler*: prima classe con distinzione nelle prove avanzate. Ottiene una borsa di ricerca di 200 sterline annue. {width=12 font-size=19 color=#102B36}
+- **1935:** a 22 anni è eletto Fellow per una ricerca in probabilità, in cui riscopre indipendentemente il teorema del limite centrale. {width=12 font-size=19 color=#102B36}
+- **1935:** segue le lezioni di Max Newman sui fondamenti della matematica. {width=12 font-size=19 color=#102B36}
+- **1936:** riceve lo Smith’s Prize, prestigioso premio di Cambridge per la ricerca matematica, per il lavoro in probabilità. {width=12 font-size=19 color=#102B36}
 :::
 
 ![Cambridge.webp](assets/Cambridge.webp){#s05-photo-1 at=center:(18.15,7.1) width=9.1 height=6.02}
@@ -302,20 +298,20 @@ Cambridge · sala del college. {x=13.6 y=10.3 width=9.1 font-size=12 color=#657B
 
 [[rectangle: #s05-citazioni-sfondo at=center:(7.3,10.45) width=12 height=4.05 color=#F4F1E8 fill-color=#F4F1E8 fill-opacity=1 stroke-width=0 step=1]]
 
-*“… strong interest in all kinds of practical experiment …”* {#s05-newman x=1.6 y=8.65 width=11.4 font-size=19 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
+*“… strong interest in all kinds of practical experiment …”* {#s05-newman x=1.6 y=8.65 width=11.4 font-size=21 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
 
 — M. H. A. Newman, *Alan Mathison Turing, 1912–1954* (1955). {#s05-newman-fonte x=1.6 y=9.25 width=11.4 font-size=12 color=#087D78 anchor=top-left step=1}
 
 [[line: (1.6,9.85) -> (13,9.85) color=#087D78 stroke-width=1 step=1]]
 
-*“… an interest very different from anything expected of a Cambridge pure mathematician.”* {#s05-hodges x=1.6 y=10.05 width=11.4 font-size=19 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
+*“… an interest very different from anything expected of a Cambridge pure mathematician.”* {#s05-hodges x=1.6 y=10.05 width=11.4 font-size=21 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
 
 — A. Hodges, *Alan Turing and the Turing Test*, con rinvio a *Alan Turing: The Enigma* (1983), p. 139. {#s05-hodges-fonte x=1.6 y=11.15 width=11.4 font-size=12 color=#087D78 anchor=top-left step=1}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-6 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+6 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s02}
 
@@ -341,32 +337,32 @@ Provenienza: presentazione biografica, pagina 5. Le immagini originali sono nell
 
 ## Princeton: un maestro, due concezioni del calcolo {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-1936–1938 · Alonzo Church e Alan Turing {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+1936–1938 · Alonzo Church e Alan Turing {x=1.3 y=2.5 width=21.4 font-size=24 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=21.4 anchor=top-left}
-Turing raggiunge Princeton dopo il lavoro del 1936. Studia con Alonzo Church e consegue il dottorato nel 1938. {width=21.4 font-size=24 color=#102B36}
+Turing raggiunge Princeton dopo il lavoro del 1936. Studia con Alonzo Church e consegue il dottorato nel 1938. {width=21.4 font-size=34 color=#102B36}
 
-- Church lavora sul **lambda-calcolo** e sulla procedura effettiva. {width=21.4 font-size=24 color=#102B36}
-- Turing descrive la computabilità attraverso una **macchina astratta**. {width=21.4 font-size=24 color=#102B36}
-- Le due caratterizzazioni convergono. La tesi di Church–Turing riguarda il calcolo effettivo, non è un teorema sulla natura fisica. {width=21.4 font-size=24 color=#102B36}
+- Church lavora sul **lambda-calcolo** e sulla procedura effettiva. {width=21.4 font-size=34 color=#102B36}
+- Turing descrive la computabilità attraverso una **macchina astratta**. {width=21.4 font-size=34 color=#102B36}
+- Le due caratterizzazioni convergono. La tesi di Church–Turing riguarda il calcolo effettivo, non è un teorema sulla natura fisica. {width=21.4 font-size=34 color=#102B36}
 :::
 
-![church.png](assets/church.png){#s06-photo-2 at=center:(9.712,9.3) width=7.734 height=5.2}
+![church.png](assets/church.png){#s06-photo-2 at=center:(12,10.65) width=4.462 height=3.0}
 
-Alonzo Church. Stanford Encyclopedia of Philosophy. {x=5.845 y=12.1 width=7.734 font-size=11 color=#657B82 anchor=top-left}
+Alonzo Church. Stanford Encyclopedia of Philosophy. {x=9.0 y=12.25 width=6 font-size=13 color=#657B82 anchor=top-left}
 
-![max_newman.jpg](https://upload.wikimedia.org/wikipedia/commons/f/f7/Max_Newman.jpg){#s06-photo-3 at=center:(3.556,9.3) width=3.630 height=5.2}
+![max_newman.jpg](https://upload.wikimedia.org/wikipedia/commons/f/f7/Max_Newman.jpg){#s06-photo-3 at=center:(4.3,10.65) width=2.094 height=3.0}
 
-Max Newman, ca. 1945. GCHQ / Wikimedia Commons (OGL v1.0). {x=1.741 y=12.1 width=3.63 font-size=11 color=#657B82 anchor=top-left}
+Max Newman, ca. 1945. GCHQ / Wikimedia Commons (OGL v1.0). {x=1.3 y=12.25 width=6 font-size=13 color=#657B82 anchor=top-left}
 
-![princeton.jpg](assets/princeton.jpg){#s06-photo-1 at=center:(19.709,9.3) width=5.117 height=5.2}
+![princeton.jpg](assets/princeton.jpg){#s06-photo-1 at=center:(19.7,10.65) width=2.952 height=3.0}
 
-Turing a Princeton, 1936. Princeton University Archives. {x=17.150 y=12.1 width=5.117 font-size=11 color=#657B82 anchor=top-left}
+Turing a Princeton, 1936. Princeton University Archives. {x=16.7 y=12.25 width=6 font-size=13 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-7 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+7 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s02}
 
@@ -389,12 +385,12 @@ Provenienza: presentazione biografica, pagina 6. Le immagini originali sono nell
 Il problema del calcolo {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-A Cambridge e poi a Princeton, Turing si domanda quali procedimenti possano essere eseguiti con regole rigorose. Nel 1936 presenta la macchina universale come modello astratto. {width=12 font-size=21 color=#102B36}
+A Cambridge e poi a Princeton, Turing si domanda quali procedimenti possano essere eseguiti con regole rigorose. Nel 1936 presenta la macchina universale come modello astratto. {width=12 font-size=23 color=#102B36}
 
-- Una domanda di logica, prima del progetto di un computer elettronico. {width=12 font-size=21 color=#102B36}
-- La guerra trasformerà il rapporto fra matematica, macchine e segreti in una sfida concreta. {width=12 font-size=21 color=#102B36}
+- Una domanda di logica, prima del progetto di un computer elettronico. {width=12 font-size=23 color=#102B36}
+- La guerra trasformerà il rapporto fra matematica, macchine e segreti in una sfida concreta. {width=12 font-size=23 color=#102B36}
 
-Entriamo ora nel modello della macchina di Turing, prima di passare agli anni di guerra. {width=12 font-size=21 color=#102B36}
+Entriamo ora nel modello della macchina di Turing, prima di passare agli anni di guerra. {width=12 font-size=23 color=#102B36}
 :::
 
 ![articolo_1936.jpg](assets/articolo_1936.jpg){#s07-photo-1 at=center:(18.6,5.75) width=6.4 height=5.511}
@@ -403,14 +399,14 @@ Prima pagina dell’articolo. Foto: The National Museum of Computing. {x=14.7 y=
 
 [[rectangle: #s07-hardy-sfondo at=center:(12,10.95) width=21.4 height=3.0 color=#F4F1E8 fill-color=#F4F1E8 fill-opacity=1 stroke-width=0 step=1]]
 
-*«Ovviamente non esiste un tale [algoritmo], ed è una grande fortuna poiché se esistesse avremmo un insieme di regole meccaniche per la soluzione di tutti i problemi matematici e la nostra attività di matematici si esaurirebbe.»* {#s07-hardy x=1.65 y=9.65 width=20.7 font-size=23 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
+*«Ovviamente non esiste un tale [algoritmo], ed è una grande fortuna poiché se esistesse avremmo un insieme di regole meccaniche per la soluzione di tutti i problemi matematici e la nostra attività di matematici si esaurirebbe.»* {#s07-hardy x=1.65 y=9.65 width=20.7 font-size=25 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
 
 — G. H. Hardy, citato da M. Davis nella prefazione a Sara Turing, *Alan M. Turing*, ed. italiana, p. 9. {#s07-hardy-autore x=22.3 y=11.25 font-size=14 color=#087D78 anchor=top-right step=1}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-8 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+8 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s02}
 
@@ -474,11 +470,11 @@ Le macchine di Turing
 1 · IL CALCOLO {x=1.5 y=0.8 width=21 font-size=14 color=#AA4429 anchor=top-left }
 
 ::: group {x=1.3 y=3.5 width=21.2 anchor=top-left}
-Esiste un metodo meccanico che, data una formula della logica del primo ordine, stabilisca in un numero finito di passi se è dimostrabile? {width=21.2 font-size=27 color=#102B36}
+Esiste un metodo meccanico che, data una formula della logica del primo ordine, stabilisca in un numero finito di passi se è dimostrabile? {width=21.2 font-size=28 color=#102B36}
 
-**Entscheidungsproblem** significa «problema della decisione». Hilbert e Ackermann lo formulano nel 1928. {width=21.2 buff=0.6 font-size=27 color=#102B36}
+**Entscheidungsproblem** significa «problema della decisione». Hilbert e Ackermann lo formulano nel 1928. {width=21.2 buff=0.6 font-size=28 color=#102B36}
 
-Il primo passo consiste nel definire con precisione che cosa sia un **metodo meccanico**. {width=21.2 buff=0.6 font-size=27 color=#102B36}
+Il primo passo consiste nel definire con precisione che cosa sia un **metodo meccanico**. {width=21.2 buff=0.6 font-size=28 color=#102B36}
 :::
 
 
@@ -487,7 +483,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 
 Fonte: Turing (1936–1937) {x=1.3 y=12.1 width=21 font-size=12 color=#657B82 anchor=top-left}
 
-10 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+10 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
@@ -510,11 +506,11 @@ Provenienza: Macchine, menti e forme, pagina 5. Le immagini originali sono nella
 1936 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Una domanda teorica destinata a cambiare la storia della tecnologia. {width=12 font-size=24 color=#102B36}
+Una domanda teorica destinata a cambiare la storia della tecnologia. {width=12 font-size=26 color=#102B36}
 
-Nel 1936 Turing redige il lavoro sulla computabilità, pubblicato nel 1937. {width=12 buff=0.6 font-size=24 color=#102B36}
+Nel 1936 Turing redige il lavoro sulla computabilità, pubblicato nel 1937. {width=12 buff=0.6 font-size=26 color=#102B36}
 
-Questo lavoro mostra un **modello di calcolo** e i suoi limiti. {width=12 buff=0.6 font-size=24 color=#102B36}
+Questo lavoro mostra un **modello di calcolo** e i suoi limiti. {width=12 buff=0.6 font-size=26 color=#102B36}
 :::
 
 ![articolo_1936.jpg](assets/articolo_1936.jpg){#s17-photo-1 at=center:(18.6,6.3) width=7.200 height=6.200}
@@ -526,7 +522,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 
 <!-- I figli sono visitati in ordine e poi si riprende il filo principale. -->
 
-11 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+11 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
@@ -611,31 +607,31 @@ Il nastro {x=5.2 y=10.15 font-size=18 color=#657B82 anchor=top }
 
 **Il foglio diventa un nastro** {x=10.4 y=3.5 width=12 font-size=23 color=#1C2231 anchor=top-left }
 
-Una striscia di caselle lunga quanto serve. {x=10.4 y=4.12 width=12 font-size=20 color=#495568 anchor=top-left }
+Una striscia di caselle lunga quanto serve. {x=10.4 y=4.12 width=12 font-size=22 color=#495568 anchor=top-left }
 
 [[polyline: #s20-rule1 points="(10.4,4.9) (22.5,4.9)" color=#1C2231 stroke-width=3]]
 
-**I simboli formano un alfabeto finito** {x=10.4 y=5.15 width=12 font-size=23 color=#1C2231 anchor=top-left }
+**I simboli formano un alfabeto finito** {x=10.4 y=5.15 width=12 font-size=25 color=#1C2231 anchor=top-left }
 
 Per esempio: 0, 1 e la casella vuota. {x=10.4 y=5.77 width=12 font-size=20 color=#495568 anchor=top-left }
 
 [[polyline: #s20-rule2 points="(10.4,6.55) (22.5,6.55)" color=#8C6B30 stroke-width=3]]
 
-**La memoria si riduce a pochi stati** {x=10.4 y=6.8 width=12 font-size=23 color=#1C2231 anchor=top-left }
+**La memoria si riduce a pochi stati** {x=10.4 y=6.8 width=12 font-size=25 color=#1C2231 anchor=top-left }
 
 «Sto riportando», «ho finito». {x=10.4 y=7.42 width=12 font-size=20 color=#495568 anchor=top-left }
 
 [[polyline: #s20-rule3 points="(10.4,8.2) (22.5,8.2)" color=#2F6C8B stroke-width=3]]
 
-**Il metodo diventa una tabella di regole** {x=10.4 y=8.45 width=12 font-size=23 color=#1C2231 anchor=top-left }
+**Il metodo diventa una tabella di regole** {x=10.4 y=8.45 width=12 font-size=25 color=#1C2231 anchor=top-left }
 
-Nello stato S, se leggo X, scrivo Y, mi sposto e passo a T. {x=10.4 y=9.07 width=12 font-size=20 color=#495568 anchor=top-left }
+Nello stato S, se leggo X, scrivo Y, mi sposto e passo a T. {x=10.4 y=9.07 width=12 font-size=22 color=#495568 anchor=top-left }
 
 Fonte: Turing (1936–1937) · vedi riferimenti {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-12 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+12 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
@@ -702,31 +698,31 @@ Testina · stato A {#s21-testina x=9.825 y=3.85 font-size=20 color=#AA4429 ancho
 
 **Nastro** {x=1.5 y=7.45 width=4.9 font-size=22 color=#1C2231 anchor=top-left }
 
-Memoria divisa in caselle, senza un limite prefissato. {x=1.5 y=8.2 width=4.9 font-size=20 color=#495568 anchor=top-left }
+Memoria divisa in caselle, senza un limite prefissato. {x=1.5 y=8.2 width=4.9 font-size=22 color=#495568 anchor=top-left }
 
 [[polyline: #s21-rule1 points="(7,7.15) (11.9,7.15)" color=#AA4429 stroke-width=3]]
 
 **Testina** {x=7 y=7.45 width=4.9 font-size=22 color=#1C2231 anchor=top-left }
 
-Legge, scrive e si sposta di una casella. {x=7 y=8.2 width=4.9 font-size=20 color=#495568 anchor=top-left }
+Legge, scrive e si sposta di una casella. {x=7 y=8.2 width=4.9 font-size=22 color=#495568 anchor=top-left }
 
 [[polyline: #s21-rule2 points="(12.5,7.15) (17.4,7.15)" color=#AA4429 stroke-width=3]]
 
 **Stato** {x=12.5 y=7.45 width=4.9 font-size=22 color=#1C2231 anchor=top-left }
 
-La memoria interna, scelta fra un numero finito di stati. {x=12.5 y=8.2 width=4.9 font-size=20 color=#495568 anchor=top-left }
+La memoria interna, scelta fra un numero finito di stati. {x=12.5 y=8.2 width=4.9 font-size=22 color=#495568 anchor=top-left }
 
 [[polyline: #s21-rule3 points="(18,7.15) (22.9,7.15)" color=#AA4429 stroke-width=3]]
 
 **Tabella di regole** {x=18 y=7.45 width=4.9 font-size=22 color=#1C2231 anchor=top-left }
 
-Il programma determina ogni operazione. {x=18 y=8.2 width=4.9 font-size=20 color=#495568 anchor=top-left }
+Il programma determina ogni operazione. {x=18 y=8.2 width=4.9 font-size=22 color=#495568 anchor=top-left }
 
 Fonte: Turing (1936–1937) · vedi riferimenti {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-13 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+13 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
@@ -747,7 +743,7 @@ Provenienza: Macchine, menti e forme, pagina 7. Le immagini originali sono nella
 
 ## Un esempio: aggiungere 1 a un numero {x=1.5 y=1.7 width=21 font-size=39 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-Si parte nello stato A. Si cerca il vuoto a destra, poi si esegue il riporto da **destra a sinistra**. Al primo 0 o al vuoto si scrive 1 e si termina. {x=1.5 y=3.25 width=21 font-size=22 color=#1C2231 anchor=top-left }
+Si parte nello stato A. Si cerca il vuoto a destra, poi si esegue il riporto da **destra a sinistra**. Al primo 0 o al vuoto si scrive 1 e si termina. {x=1.5 y=3.25 width=21 font-size=24 color=#1C2231 anchor=top-left }
 
 [[rectangle: #s22-input at=center:(4.5,4.7625) width=6 height=0.675 color=#AA4429 fill-color=#AA4429 fill-opacity=1 stroke-width=0 ]]
 
@@ -778,7 +774,7 @@ Fonte: Turing (1936–1937) · vedi riferimenti {x=1.5 y=12.4 width=21 font-size
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-14 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+14 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
@@ -967,23 +963,23 @@ SE… (INPUT) {x=1.8 y=6.027 width=5.4 font-size=19 color=#FFFFFF anchor=left-ba
 | B | vuoto | 1 | fermo | FINE |
 :::
 
-**Passo 1:** Stato A, Legge 1: scrive 1, destra, nuovo Stato A {#s23-passo0 hide=1 run-time=0.05 x=1.5 y=11.15 width=21 font-size=19 color=#1C2231 anchor=top-left }
+**Passo 1:** Stato A, Legge 1: scrive 1, destra, nuovo Stato A {#s23-passo0 hide=1 run-time=0.05 x=1.5 y=11.15 width=21 font-size=21 color=#1C2231 anchor=top-left }
 
-**Passo 2:** Stato A, Legge 0: scrive 0, destra, nuovo Stato A {#s23-passo1 step=1 hide=2 run-time=0.05 x=1.5 y=11.15 width=21 font-size=19 color=#1C2231 anchor=top-left }
+**Passo 2:** Stato A, Legge 0: scrive 0, destra, nuovo Stato A {#s23-passo1 step=1 hide=2 run-time=0.05 x=1.5 y=11.15 width=21 font-size=21 color=#1C2231 anchor=top-left }
 
-**Passo 3:** Stato A, Legge 1: scrive 1, destra, nuovo Stato A {#s23-passo2 step=2 hide=3 run-time=0.05 x=1.5 y=11.15 width=21 font-size=19 color=#1C2231 anchor=top-left }
+**Passo 3:** Stato A, Legge 1: scrive 1, destra, nuovo Stato A {#s23-passo2 step=2 hide=3 run-time=0.05 x=1.5 y=11.15 width=21 font-size=21 color=#1C2231 anchor=top-left }
 
-**Passo 4:** Stato A, Legge 1: scrive 1, destra, nuovo Stato A {#s23-passo3 step=3 hide=4 run-time=0.05 x=1.5 y=11.15 width=21 font-size=19 color=#1C2231 anchor=top-left }
+**Passo 4:** Stato A, Legge 1: scrive 1, destra, nuovo Stato A {#s23-passo3 step=3 hide=4 run-time=0.05 x=1.5 y=11.15 width=21 font-size=21 color=#1C2231 anchor=top-left }
 
-**Passo 5:** Stato A, Legge vuoto: scrive vuoto, sinistra, nuovo Stato B {#s23-passo4 step=4 hide=5 run-time=0.05 x=1.5 y=11.15 width=21 font-size=19 color=#1C2231 anchor=top-left }
+**Passo 5:** Stato A, Legge vuoto: scrive vuoto, sinistra, nuovo Stato B {#s23-passo4 step=4 hide=5 run-time=0.05 x=1.5 y=11.15 width=21 font-size=21 color=#1C2231 anchor=top-left }
 
-**Passo 6:** Stato B, Legge 1: scrive 0, sinistra, nuovo Stato B {#s23-passo5 step=5 hide=6 run-time=0.05 x=1.5 y=11.15 width=21 font-size=19 color=#1C2231 anchor=top-left }
+**Passo 6:** Stato B, Legge 1: scrive 0, sinistra, nuovo Stato B {#s23-passo5 step=5 hide=6 run-time=0.05 x=1.5 y=11.15 width=21 font-size=21 color=#1C2231 anchor=top-left }
 
-**Passo 7:** Stato B, Legge 1: scrive 0, sinistra, nuovo Stato B {#s23-passo6 step=6 hide=7 run-time=0.05 x=1.5 y=11.15 width=21 font-size=19 color=#1C2231 anchor=top-left }
+**Passo 7:** Stato B, Legge 1: scrive 0, sinistra, nuovo Stato B {#s23-passo6 step=6 hide=7 run-time=0.05 x=1.5 y=11.15 width=21 font-size=21 color=#1C2231 anchor=top-left }
 
-**Passo 8:** Stato B, Legge 0: scrive 1, fermo, nuovo Stato FINE {#s23-passo7 step=7 hide=8 run-time=0.05 x=1.5 y=11.15 width=21 font-size=19 color=#1C2231 anchor=top-left }
+**Passo 8:** Stato B, Legge 0: scrive 1, fermo, nuovo Stato FINE {#s23-passo7 step=7 hide=8 run-time=0.05 x=1.5 y=11.15 width=21 font-size=21 color=#1C2231 anchor=top-left }
 
-**Fine:** Stato FINE, la macchina si ferma. {#s23-passo8 step=8 run-time=0.05 x=1.5 y=11.15 width=21 font-size=19 color=#1C2231 anchor=top-left }
+**Fine:** Stato FINE, la macchina si ferma. {#s23-passo8 step=8 run-time=0.05 x=1.5 y=11.15 width=21 font-size=21 color=#1C2231 anchor=top-left }
 
 <!-- Riquadro della testina (rettangolo arrotondato) e sua etichetta come formula: nel player un testo o un'immagine
      in movimento spariscono, mentre le forme vettoriali (rettangoli, formule) si muovono regolarmente.
@@ -1061,13 +1057,13 @@ $$ {#s23-et-fine step=8 lag=0.05 run-time=0.2 at=center:(11.275,2.705) color=#AA
 
 [[hide: #s23-et-b, step=8, run-time=0.05]]
 
-L’intera esecuzione trasforma 1011 in 1100: 11 + 1 = 12. {x=1.5 y=11.8 width=21 font-size=16 color=#2F6C8B anchor=top-left }
+L’intera esecuzione trasforma 1011 in 1100: 11 + 1 = 12. {x=1.5 y=11.8 width=21 font-size=18 color=#2F6C8B anchor=top-left }
 
 Fonte: Turing (1936–1937) · vedi riferimenti {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-15 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+15 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
@@ -1088,11 +1084,11 @@ LA TESI DI CHURCH–TURING {x=1.5 y=3.95 width=21 font-size=16 color=#FFFFFF anc
 
 Ogni funzione calcolabile mediante un procedimento meccanico può essere calcolata da una macchina di Turing. {x=1.5 y=5.15 width=21 font-size=39 color=#FFFFFF anchor=top-left font="Baskerville Old Face" }
 
-È una tesi sulla nozione intuitiva di calcolo effettivo. L’equivalenza fra i diversi formalismi matematici è invece dimostrabile. {x=1.5 y=8.95 width=21 font-size=23 color=#FFFFFF anchor=top-left }
+È una tesi sulla nozione intuitiva di calcolo effettivo. L’equivalenza fra i diversi formalismi matematici è invece dimostrabile. {x=1.5 y=8.95 width=21 font-size=25 color=#FFFFFF anchor=top-left }
 
 Fonti: Turing (1936–1937); Church (1936) {x=1.5 y=12.4 width=21 font-size=12 color=#FFFFFF anchor=top-left }
 
-16 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#FFFFFF anchor=top-left }
+16 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#FFFFFF anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#FFFFFF anchor=top-left href=#slide=s18}
 
@@ -1115,7 +1111,7 @@ Provenienza: Macchine, menti e forme, pagina 10. Le immagini originali sono nell
 
 ## La macchina universale {x=1.5 y=1.7 width=21 font-size=39 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-Una sola macchina può simularle tutte. Sul nastro si scrivono le regole di M e i suoi dati. {x=1.5 y=3.25 width=21 font-size=24 color=#1C2231 anchor=top-left }
+Una sola macchina può simularle tutte. Sul nastro si scrivono le regole di M e i suoi dati. {x=1.5 y=3.25 width=21 font-size=26 color=#1C2231 anchor=top-left }
 
 [[rectangle: #s25-regole at=center:(4.6,5.75) width=6 height=1.65 color=#DED6C9 fill-color=#FAF8F2 fill-opacity=1 stroke-width=1 ]]
 
@@ -1133,7 +1129,7 @@ Per esempio il numero 1011. {x=1.9 y=7.85 width=5.5 font-size=18 color=#1C2231 a
 
 Macchina universale U {x=9.4 y=5.75 width=5.6 font-size=27 color=#FFFFFF anchor=top-left font="Baskerville Old Face" }
 
-Legge le regole di M e le esegue, un passo alla volta. {x=9.4 y=6.85 width=5.6 font-size=19 color=#FFFFFF anchor=top-left }
+Legge le regole di M e le esegue, un passo alla volta. {x=9.4 y=6.85 width=5.6 font-size=21 color=#FFFFFF anchor=top-left }
 
 [[rectangle: #s25-out at=center:(19.7,6.75) width=5.6 height=2.2 color=#DED6C9 fill-color=#FAF8F2 fill-opacity=1 stroke-width=1 ]]
 
@@ -1145,13 +1141,13 @@ che avrebbe dato M {x=17.2 y=6.85 width=5.1 font-size=20 color=#1C2231 anchor=to
 
 [[arrow: (15.5,6.75) -> (16.7,6.75), #s25-output, color=#AA4429, stroke-width=3 ]]
 
-**Il programma diventa un dato.** È l’idea del computer a programma memorizzato. {x=1.5 y=9.95 width=21 font-size=24 color=#1C2231 anchor=top-left }
+**Il programma diventa un dato.** È l’idea del computer a programma memorizzato. {x=1.5 y=9.95 width=21 font-size=26 color=#1C2231 anchor=top-left }
 
 Fonte: Turing (1936–1937) · vedi riferimenti {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-17 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+17 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
@@ -1200,15 +1196,15 @@ H(M, x) {#s26-h-firma x=8.2 y=6.632 font-size=22 color=#FFFFFF anchor=top }
 
 [[arrow: (12.8,7.65) -> (13.4,7.65), #s26-a2, color=#AA4429, stroke-width=3, tip-length=0.26, tip-width=0.0866 ]]
 
-Esiste un algoritmo H che decide correttamente, per ogni macchina M e input x, se M(x) termina? {x=1.5 y=9.75 width=21 font-size=24 color=#1C2231 anchor=top-left }
+Esiste un algoritmo H che decide correttamente, per ogni macchina M e input x, se M(x) termina? {x=1.5 y=9.75 width=21 font-size=26 color=#1C2231 anchor=top-left }
 
-H deve rispondere sempre e senza sbagliare. {x=1.5 y=11 width=21 font-size=21 color=#2F6C8B anchor=top-left }
+H deve rispondere sempre e senza sbagliare. {x=1.5 y=11 width=21 font-size=23 color=#2F6C8B anchor=top-left }
 
 Fonte: Turing (1936–1937) · vedi riferimenti {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-18 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+18 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
@@ -1265,9 +1261,9 @@ Se H dice «D si ferma con input D» {#s27-yes-1-d step=1 run-time=0.01 x=13.9 y
 
 **D non termina** {#s27-yes-2 x=13.9 y=4.945 width=7.7 font-size=25 color=#1C2231 anchor=top-left }
 
-Se H dice «M non si ferma con input M» {#s27-no-1 x=13.9 y=7.156 width=7.7 font-size=19 color=#AA4429 anchor=top-left }
+Se H dice «M non si ferma con input M» {#s27-no-1 x=13.9 y=7.156 width=7.7 font-size=21 color=#AA4429 anchor=top-left }
 
-Se H dice «D non si ferma con input D» {#s27-no-1-d step=1 run-time=0.01 x=13.9 y=7.156 width=7.7 font-size=19 color=#AA4429 anchor=top-left }
+Se H dice «D non si ferma con input D» {#s27-no-1-d step=1 run-time=0.01 x=13.9 y=7.156 width=7.7 font-size=21 color=#AA4429 anchor=top-left }
 
 [[hide: #s27-no-1, step=1, run-time=0.01]]
 
@@ -1285,15 +1281,15 @@ Se H dice «D non si ferma con input D» {#s27-no-1-d step=1 run-time=0.01 x=13.
 
 **E se a D chiediamo proprio di D?** {#s27-concl-1 step=1 run-time=1.5 x=1.95 y=9.7 width=20.1 font-size=25 color=#FFFFFF anchor=top-left font="Baskerville Old Face" }
 
-Se H(D, D) dice «si ferma», D(D) non termina. Se dice «non si ferma», D(D) termina. {#s27-concl-2 step=1 run-time=1.5 x=1.95 y=10.45 width=20.1 font-size=20 color=#FFFFFF anchor=top-left }
+Se H(D, D) dice «si ferma», D(D) non termina. Se dice «non si ferma», D(D) termina. {#s27-concl-2 step=1 run-time=1.5 x=1.95 y=10.45 width=20.1 font-size=22 color=#FFFFFF anchor=top-left }
 
-In entrambi i casi H sbaglia: l’algoritmo universale H non esiste. {#s27-concl-3 step=1 run-time=1.5 x=1.95 y=11.2 width=20.1 font-size=20 color=#E5A279 anchor=top-left }
+In entrambi i casi H sbaglia: l’algoritmo universale H non esiste. {#s27-concl-3 step=1 run-time=1.5 x=1.95 y=11.2 width=20.1 font-size=22 color=#E5A279 anchor=top-left }
 
 Fonte: Turing (1936–1937), formulazione didattica moderna del problema dell’arresto {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-19 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+19 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
@@ -1316,23 +1312,23 @@ Provenienza: Macchine, menti e forme, pagina 13. Le immagini originali sono nell
 
 ## La risposta a Hilbert è «no» {x=1.5 y=1.7 width=21 font-size=39 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-La risposta al problema della decisione è **no**. Church arriva alla stessa conclusione attraverso una diversa formalizzazione. {x=1.5 y=3.55 width=12 font-size=30 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
+La risposta al problema della decisione è **no**. Church arriva alla stessa conclusione attraverso una diversa formalizzazione. {x=1.5 y=3.55 width=12 font-size=31 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-La dimostrazione di Turing collega il problema logico ai limiti delle macchine astratte. {x=1.5 y=6.45 width=12 font-size=24 color=#1C2231 anchor=top-left }
+La dimostrazione di Turing collega il problema logico ai limiti delle macchine astratte. {x=1.5 y=6.45 width=12 font-size=26 color=#1C2231 anchor=top-left }
 
 [[rectangle: #s28-oggi at=center:(19.2,7) width=6.6 height=7 color=#DDD5C7 fill-color=#FAF8F2 fill-opacity=1 stroke-width=1 ]]
 
 E OGGI? {x=16.3 y=4.1 width=5.8 font-size=17 color=#AA4429 anchor=top-left }
 
-Nessun algoritmo decide correttamente, per ogni programma e input, se l’esecuzione terminerà. {x=16.3 y=5.2 width=5.8 font-size=23 color=#1C2231 anchor=top-left }
+Nessun algoritmo decide correttamente, per ogni programma e input, se l’esecuzione terminerà. {x=16.3 y=5.2 width=5.8 font-size=25 color=#1C2231 anchor=top-left }
 
-Gli strumenti di verifica operano con ipotesi, limiti o approssimazioni. {x=16.3 y=8.55 width=5.8 font-size=21 color=#495568 anchor=top-left }
+Gli strumenti di verifica operano con ipotesi, limiti o approssimazioni. {x=16.3 y=8.55 width=5.8 font-size=23 color=#495568 anchor=top-left }
 
 Fonte: Turing (1936–1937); Church (1936) {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-20 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+20 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
@@ -1352,23 +1348,23 @@ Provenienza: Macchine, menti e forme, pagina 14. Le immagini originali sono nell
 
 ## Una questione filosofica: i limiti del calcolo {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-Che cosa può essere deciso con regole? {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+Che cosa può essere deciso con regole? {x=1.3 y=2.5 width=21.4 font-size=21 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=21.2 anchor=top-left}
-La macchina è un esperimento concettuale. Rende precisa la nozione di procedura meccanica e ne mostra i limiti. {width=21.2 font-size=27 color=#102B36}
+La macchina è un esperimento concettuale. Rende precisa la nozione di procedura meccanica e ne mostra i limiti. {width=21.2 font-size=28 color=#102B36}
 
-- **Potenza:** una macchina universale svolge compiti diversi con istruzioni diverse. {width=21.2 font-size=27 color=#102B36}
-- **Limite:** alcuni problemi di decisione non ammettono un algoritmo generale. {width=21.2 font-size=27 color=#102B36}
-- **Domanda:** quale rapporto esiste fra regole, ragionamento e creatività? {width=21.2 font-size=27 color=#102B36}
+- **Potenza:** una macchina universale svolge compiti diversi con istruzioni diverse. {width=21.2 font-size=28 color=#102B36}
+- **Limite:** alcuni problemi di decisione non ammettono un algoritmo generale. {width=21.2 font-size=28 color=#102B36}
+- **Domanda:** quale rapporto esiste fra regole, ragionamento e creatività? {width=21.2 font-size=28 color=#102B36}
 
-Una macchina universale non è una macchina onnipotente. {width=21.2 font-size=27 color=#102B36}
+Una macchina universale non è una macchina onnipotente. {width=21.2 font-size=28 color=#102B36}
 :::
 
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-21 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+21 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s18}
 
@@ -1450,11 +1446,11 @@ La mente {x=31.1 y=20.475 width=12.8 font-size=40 color=#E5A279 anchor=top-left 
 1932–1939 · Il contributo polacco {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12.4 anchor=top-left}
-Enigma cifra i messaggi militari tedeschi con rotori e impostazioni variabili. {width=12.4 font-size=19 color=#102B36}
+Enigma cifra i messaggi militari tedeschi con rotori e impostazioni variabili. {width=12.4 font-size=21 color=#102B36}
 
-- **1932:** Marian Rejewski (1905–1980), matematico polacco, ricostruisce le connessioni di Enigma usando la teoria delle permutazioni e informazioni dell’intelligence francese. {width=12.4 font-size=19 color=#102B36}
-- **1938:** progetta la *bomba kryptologiczna*, dispositivo elettromeccanico per accelerare la ricerca delle impostazioni. {width=12.4 font-size=19 color=#102B36}
-- **Luglio 1939:** con Jerzy Różycki e Henryk Zygalski, il gruppo polacco trasmette i risultati a francesi e britannici. {width=12.4 font-size=19 color=#102B36}
+- **1932:** Marian Rejewski (1905–1980), matematico polacco, ricostruisce le connessioni di Enigma usando la teoria delle permutazioni e informazioni dell’intelligence francese. {width=12.4 font-size=21 color=#102B36}
+- **1938:** progetta la *bomba kryptologiczna*, dispositivo elettromeccanico per accelerare la ricerca delle impostazioni. {width=12.4 font-size=21 color=#102B36}
+- **Luglio 1939:** con Jerzy Różycki e Henryk Zygalski, il gruppo polacco trasmette i risultati a francesi e britannici. {width=12.4 font-size=21 color=#102B36}
 :::
 
 ![Rejewski, Różycki e Zygalski](assets/Rejewski_Rozycki_Zygalski.webp){#s08-gruppo-polacco at=center:(7.5,10.55) width=9.0 height=3.813}
@@ -1469,14 +1465,10 @@ Marian Rejewski (1905–1980). {x=14.15 y=7.18 width=3.9 font-size=11 color=#657
 
 Bomba kryptologiczna (1938), ricostruzione. {x=14.05 y=11.97 width=4.1 font-size=11 color=#657B82 anchor=top-left}
 
-![Enigma M4 di Mick Jagger](assets/enigma_mick_jagger.jpg){#s08-photo-1 at=center:(20.65,7.75) width=4.1 height=6.79}
-
-Enigma M4 (1942), di Mick Jagger, cantante dei Rolling Stones. Esposta al Science Museum. Foto: Science Museum Group. {x=18.45 y=11.28 width=4.45 font-size=11 color=#657B82 anchor=top-left}
-
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-23 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+23 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
@@ -1500,26 +1492,30 @@ Provenienza: presentazione biografica, pagina 8. Le immagini originali sono nell
 
 1939–1945 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
-::: group {x=1.3 y=3.5 width=21.4 anchor=top-left}
-Turing lavora con matematici, linguisti, ingegneri e operatrici. {width=21.4 font-size=22 color=#102B36}
+::: group {x=1.3 y=3.5 width=15.8 anchor=top-left}
+Turing lavora con matematici, linguisti, ingegneri e operatrici. {width=15.8 font-size=24 color=#102B36}
 
-- Dal 1939 fa parte della **Government Code and Cypher School**. {width=21.4 font-size=22 color=#102B36}
-- Guida ricerche sulla cifratura navale nella **Hut 8**. {width=21.4 font-size=22 color=#102B36}
-- Collaborano figure come Joan Clarke e Gordon Welchman. {width=21.4 font-size=22 color=#102B36}
+- Dal 1939 fa parte della **Government Code and Cypher School**. {width=15.8 font-size=24 color=#102B36}
+- Guida ricerche sulla cifratura navale nella **Hut 8**. {width=15.8 font-size=24 color=#102B36}
+- Collaborano figure come Joan Clarke e Gordon Welchman. {width=15.8 font-size=24 color=#102B36}
 :::
 
-![bletchley.jpg](assets/bletchley.jpg){#s09-photo-1 at=center:(6.35,9.5) width=9.0 height=5.301}
+![bletchley.jpg](assets/bletchley.jpg){#s09-photo-1 at=center:(5.25,9.65) width=7.6 height=4.4764}
 
-Bletchley Park, 2017. DeFacto, CC BY-SA 4.0. {x=1.85 y=12.32 width=9.0 font-size=13 color=#657B82 anchor=top-left}
+Bletchley Park, 2017. DeFacto, CC BY-SA 4.0. {x=1.45 y=12.05 width=7.6 font-size=13 color=#657B82 anchor=top-left}
 
-![office.jpg](assets/office.jpg){#s09-photo-2 at=center:(17.5,9.5) width=7.1 height=5.324}
+![office.jpg](assets/office.jpg){#s09-photo-2 at=center:(13.15,9.65) width=6.0 height=4.499}
 
-Ufficio di Turing nella Hut 8. Steve Elliott, CC BY 2.0. {x=13.95 y=12.32 width=8.7 font-size=13 color=#657B82 anchor=top-left}
+Ufficio di Turing nella Hut 8. Steve Elliott, CC BY 2.0. {x=10.15 y=12.05 width=7.2 font-size=13 color=#657B82 anchor=top-left}
+
+![Enigma M4 di Mick Jagger](assets/enigma_mick_jagger.jpg){#s09-enigma at=center:(20.35,5.75) width=3.5 height=5.796}
+
+Enigma M4 (1942), di Mick Jagger, cantante dei Rolling Stones. Esposta al Science Museum. Foto: Science Museum Group. {x=18.1 y=8.85 width=4.6 font-size=11 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-24 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+24 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
@@ -1542,12 +1538,12 @@ Provenienza: presentazione biografica, pagina 9. Le immagini originali sono nell
 1940–1945 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-La macchina elettromeccanica restringe rapidamente le possibili configurazioni di Enigma. {width=12 font-size=18 color=#102B36}
+La macchina elettromeccanica restringe rapidamente le possibili configurazioni di Enigma. {width=12 font-size=20 color=#102B36}
 
-- Turing contribuisce al progetto della **Bombe britannica**. {width=12 font-size=18 color=#102B36}
-- Gordon Welchman introduce un importante perfezionamento. {width=12 font-size=18 color=#102B36}
-- **14 marzo 1940:** entra in funzione *Victory*, la prima Bombe britannica. Segue *Agnus Dei* l’8 agosto 1940. {width=12 font-size=18 color=#102B36}
-- È una macchina per la crittanalisi, non un computer moderno a programma memorizzato. {width=12 font-size=18 color=#102B36}
+- Turing contribuisce al progetto della **Bombe britannica**. {width=12 font-size=20 color=#102B36}
+- Gordon Welchman introduce un importante perfezionamento. {width=12 font-size=20 color=#102B36}
+- **14 marzo 1940:** entra in funzione *Victory*, la prima Bombe britannica. Segue *Agnus Dei* l’8 agosto 1940. {width=12 font-size=20 color=#102B36}
+- È una macchina per la crittanalisi, non un computer moderno a programma memorizzato. {width=12 font-size=20 color=#102B36}
 :::
 
 ![Bombe-rebuild.webp](assets/Bombe-rebuild.webp){#s10-photo-3 at=center:(7.3,10.05) width=6.15 height=4.5}
@@ -1565,7 +1561,7 @@ Strumenti esposti al museo. Ank Kumar / Wikimedia Commons. {x=18.4 y=9.85 width=
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-25 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+25 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
@@ -1590,11 +1586,11 @@ Provenienza: presentazione biografica, pagina 10. Le immagini originali sono nel
 1939–1945 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Il successo di Bletchley Park dipende da una cooperazione vasta, segreta e internazionale. {width=12 font-size=24 color=#102B36}
+Il successo di Bletchley Park dipende da una cooperazione vasta, segreta e internazionale. {width=12 font-size=26 color=#102B36}
 
-- I crittanalisti polacchi avevano aperto la strada. {width=12 font-size=24 color=#102B36}
-- Joan Clarke e molte altre donne svolgono ruoli cruciali. {width=12 font-size=24 color=#102B36}
-- Intelligence, organizzazione e collaborazione sono decisive. {width=12 font-size=24 color=#102B36}
+- I crittanalisti polacchi avevano aperto la strada. {width=12 font-size=26 color=#102B36}
+- Joan Clarke e molte altre donne svolgono ruoli cruciali. {width=12 font-size=26 color=#102B36}
+- Intelligence, organizzazione e collaborazione sono decisive. {width=12 font-size=26 color=#102B36}
 :::
 
 ![joan_clarke_ritratto.jpg](assets/joan_clarke_ritratto.jpg){#s11-joan-clarke at=center:(15.1,4.85) width=2.50 height=3.32}
@@ -1623,18 +1619,18 @@ Memoriale ai crittanalisti polacchi. Wikimedia Commons. {x=2.825 y=12.23 width=6
 
 [[rectangle: #s11-clarke-box at=center:(7.3,10.55) width=12 height=3.85 color=#087D78 fill-color=#F4F1E8 fill-opacity=1 stroke-width=1 step=1]]
 
-**Joan Clarke: matematica e crittografa** {x=1.65 y=8.85 width=11.3 font-size=21 color=#087D78 anchor=top-left step=1}
+**Joan Clarke: matematica e crittografa** {x=1.65 y=8.85 width=11.3 font-size=23 color=#087D78 anchor=top-left step=1}
 
-Alan si fidanza con Joan, che conosce il suo orientamento sessuale. Il fidanzamento si interrompe, ma i due restano legati. {x=1.65 y=9.45 width=11.3 font-size=18 color=#102B36 anchor=top-left step=1}
+Alan si fidanza con Joan, che conosce il suo orientamento sessuale. Il fidanzamento si interrompe, ma i due restano legati. {x=1.65 y=9.45 width=11.3 font-size=20 color=#102B36 anchor=top-left step=1}
 
-Pur lavorando come crittografa, Joan è inquadrata come «linguista»: per le donne non era previsto il ruolo di crittografa. {x=1.65 y=10.6 width=11.3 font-size=18 color=#102B36 anchor=top-left step=1}
+Pur lavorando come crittografa, Joan è inquadrata come «linguista»: per le donne non era previsto il ruolo di crittografa. {x=1.65 y=10.6 width=11.3 font-size=20 color=#102B36 anchor=top-left step=1}
 
 M. Davis, prefazione a Sara Turing, *Alan Turing. Un ritratto privato* (2019), pp. 13–14. {x=1.65 y=11.65 width=11.3 font-size=12 color=#657B82 anchor=top-left step=1}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-26 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+26 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
@@ -1658,23 +1654,23 @@ Provenienza: presentazione biografica, pagina 11. Memoriale ai crittanalisti pol
 
 1945–1948 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
-Dopo la guerra, Turing lavora al National Physical Laboratory. {x=1.3 y=3.5 width=12 font-size=24 color=#102B36 anchor=top-left hide=1}
+Dopo la guerra, Turing lavora al National Physical Laboratory. {x=1.3 y=3.5 width=12 font-size=26 color=#102B36 anchor=top-left hide=1}
 
-• **1945–1946:** progetta l’Automatic Computing Engine, ACE. {x=1.3 y=4.7 width=12 font-size=24 color=#102B36 anchor=top-left hide=1}
+• **1945–1946:** progetta l’Automatic Computing Engine, ACE. {x=1.3 y=4.7 width=12 font-size=26 color=#102B36 anchor=top-left hide=1}
 
-• Il **Pilot ACE** sarà realizzato e avviato nel 1950. {x=1.3 y=6.1 width=12 font-size=24 color=#102B36 anchor=top-left hide=1}
+• Il **Pilot ACE** sarà realizzato e avviato nel 1950. {x=1.3 y=6.1 width=12 font-size=26 color=#102B36 anchor=top-left hide=1}
 
-• Il progetto mostra il passaggio dai principi teorici alle macchine reali. {x=1.3 y=7.5 width=12 font-size=24 color=#102B36 anchor=top-left hide=1}
+• Il progetto mostra il passaggio dai principi teorici alle macchine reali. {x=1.3 y=7.5 width=12 font-size=26 color=#102B36 anchor=top-left hide=1}
 
 ![ace.jpg](assets/ace.jpg){#s30-photo-1 at=center:(18.6,6.3) width=7.800 height=4.663 hide=1}
 
 Pilot ACE, Science Museum. Philafrenzy, CC BY 2.0. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left hide=1}
 
-*“The first relatively complete specification of an electronic stored-program general-purpose digital computer.”* {x=1.3 y=3.0 width=21.4 font-size=20 color=#102B36 anchor=top-left step=1 font="Baskerville Old Face"}
+*“The first relatively complete specification of an electronic stored-program general-purpose digital computer.”* {x=1.3 y=3.0 width=21.4 font-size=22 color=#102B36 anchor=top-left step=1 font="Baskerville Old Face"}
 
 — B. J. Copeland, The Modern History of Computing, Stanford Encyclopedia of Philosophy. {x=1.3 y=3.62 width=21.4 font-size=13 color=#102B36 anchor=top-left step=1}
 
-Dalla macchina astratta alle macchine reali {x=1.3 y=4.2 width=21.4 font-size=22 color=#102B36 anchor=top-left step=1}
+Dalla macchina astratta alle macchine reali {x=1.3 y=4.2 width=21.4 font-size=24 color=#102B36 anchor=top-left step=1}
 
 **1936 · Macchina universale** {x=1.3 y=5 width=5.1 font-size=17 color=#102B36 anchor=top-left step=1}
 
@@ -1736,14 +1732,14 @@ Programmazione e ricerca sulla morfogenesi. {x=17.650000000000002 y=8.9 width=5.
 
 ACE privilegia il software rispetto ai circuiti dedicati di EDVAC ed EDSAC. Commentando il progetto EDSAC di Maurice Wilkes, Turing scrive: {x=4.05 y=6.0 width=15.9 font-size=15 color=#102B36 anchor=top-left step=2}
 
-*“… the American tradition of solving one’s difficulties by means of much equipment rather than thought.”* {x=4.05 y=7.12 width=15.9 font-size=23 color=#102B36 anchor=top-left step=2 font="Baskerville Old Face"}
+*“… the American tradition of solving one’s difficulties by means of much equipment rather than thought.”* {x=4.05 y=7.12 width=15.9 font-size=25 color=#102B36 anchor=top-left step=2 font="Baskerville Old Face"}
 
 — A. M. Turing, memorandum a J. Womersley, ca. dicembre 1946 (cit. in B. J. Copeland, The Essential Turing, 2004). {x=4.05 y=8.42 width=15.9 font-size=12 color=#102B36 anchor=top-left step=2}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-27 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+27 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
@@ -1768,11 +1764,11 @@ Provenienza: presentazione biografica, pagina 19. Le immagini originali sono nel
 1948–1950 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-All’Università di Manchester partecipa alla stagione dei primi computer a programma memorizzato. {width=12 font-size=19 color=#102B36}
+All’Università di Manchester partecipa alla stagione dei primi computer a programma memorizzato. {width=12 font-size=21 color=#102B36}
 
-- Lavora su programmazione e progettazione di calcolatori. {width=12 font-size=19 color=#102B36}
-- Sviluppa idee sui sistemi di apprendimento. {width=12 font-size=19 color=#102B36}
-- Il suo interesse si estende al comportamento delle macchine. {width=12 font-size=19 color=#102B36}
+- Lavora su programmazione e progettazione di calcolatori. {width=12 font-size=21 color=#102B36}
+- Sviluppa idee sui sistemi di apprendimento. {width=12 font-size=21 color=#102B36}
+- Il suo interesse si estende al comportamento delle macchine. {width=12 font-size=21 color=#102B36}
 :::
 
 ![manchester.jpg](assets/manchester.jpg){#s31-photo-1 at=center:(18.6,6.3) width=7.800 height=5.198}
@@ -1783,17 +1779,17 @@ Replica del Manchester Baby. Parrot of Doom / Wikimedia Commons. {x=14.7 y=9.85 
 
 New York, Bell Laboratories, 1943. Durante una missione scientifica e crittografica negli Stati Uniti, Turing osserva ironicamente: {#s31-contesto x=1.65 y=7.78 width=11.3 font-size=15 color=#087D78 anchor=top-left step=1}
 
-*“No, I’m not interested in developing a powerful brain. All I’m after is just a mediocre brain, something like the President of the American Telephone and Telegraph Company.”* {#s31-citazione x=1.65 y=8.65 width=11.3 font-size=20 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
+*“No, I’m not interested in developing a powerful brain. All I’m after is just a mediocre brain, something like the President of the American Telephone and Telegraph Company.”* {#s31-citazione x=1.65 y=8.65 width=11.3 font-size=22 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
 
 — A. M. Turing, citato in A. Hodges, *Alan Turing: The Enigma* (1983), p. 251. {#s31-citazione-fonte x=1.65 y=10.65 width=11.3 font-size=12 color=#087D78 anchor=top-left step=1}
 
-… durante quel viaggio Turing incontrò Claude Shannon. {#s31-shannon x=1.65 y=11.65 width=11.3 font-size=17 color=#102B36 anchor=top-left step=2}
+… durante quel viaggio Turing incontrò Claude Shannon. {#s31-shannon x=1.65 y=11.65 width=11.3 font-size=19 color=#102B36 anchor=top-left step=2}
 
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-28 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+28 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s13}
 
@@ -1852,11 +1848,11 @@ La mente
 1950 · Il gioco dell’imitazione {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-L’articolo su *Mind* sostituisce una domanda generale con una situazione osservabile: una conversazione per iscritto. {width=12 font-size=24 color=#102B36}
+L’articolo su *Mind* sostituisce una domanda generale con una situazione osservabile: una conversazione per iscritto. {width=12 font-size=26 color=#102B36}
 
-- Un interrogante pone domande tramite messaggi. {width=12 font-size=24 color=#102B36}
-- Cerca di distinguere una persona da una macchina attraverso le risposte. {width=12 font-size=24 color=#102B36}
-- Il test riguarda il comportamento. Da solo non dimostra la presenza di coscienza. {width=12 font-size=24 color=#102B36}
+- Un interrogante pone domande tramite messaggi. {width=12 font-size=26 color=#102B36}
+- Cerca di distinguere una persona da una macchina attraverso le risposte. {width=12 font-size=26 color=#102B36}
+- Il test riguarda il comportamento. Da solo non dimostra la presenza di coscienza. {width=12 font-size=26 color=#102B36}
 :::
 
 ![articolo_1950.jpg](assets/articolo_1950.jpg){#s32-photo-1 at=center:(18.6,6.3) width=6.342 height=6.200}
@@ -1868,7 +1864,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 
 I figli sono visitati in ordine e poi si riprende il filo principale.
 
-30 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+30 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
@@ -1892,31 +1888,31 @@ Provenienza: presentazione biografica, pagina 21. Le immagini originali sono nel
 
 ## 1948: le macchine possono imparare {x=1.5 y=1.7 width=21 font-size=39 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-Nel rapporto del National Physical Laboratory, Turing discute come una macchina possa modificare il proprio comportamento. {x=1.5 y=3.25 width=21 font-size=23 color=#1C2231 anchor=top-left }
+Nel rapporto del National Physical Laboratory, Turing discute come una macchina possa modificare il proprio comportamento. {x=1.5 y=3.25 width=21 font-size=25 color=#1C2231 anchor=top-left }
 
 [[rectangle: #s34-p0 at=center:(4.85,7.95) width=6.7 height=6.1 color=#DED6C9 fill-color=#FAF8F2 fill-opacity=1 stroke-width=1 ]]
 
 **Reti di elementi semplici** {x=1.9 y=5.4 width=5.9 font-size=22 color=#AA4429 anchor=top-left }
 
-Macchine «non organizzate», composte da unità collegate fra loro, che si possono addestrare. {x=1.9 y=6.6 width=5.9 font-size=23 color=#495568 anchor=top-left }
+Macchine «non organizzate», composte da unità collegate fra loro, che si possono addestrare. {x=1.9 y=6.6 width=5.9 font-size=25 color=#495568 anchor=top-left }
 
 [[rectangle: #s34-p1 at=center:(12.05,7.95) width=6.7 height=6.1 color=#DED6C9 fill-color=#FAF8F2 fill-opacity=1 stroke-width=1 ]]
 
 **Premi e punizioni** {x=9.1 y=5.4 width=5.9 font-size=22 color=#AA4429 anchor=top-left }
 
-Il comportamento della macchina si modifica in base ai risultati dell’addestramento. {x=9.1 y=6.6 width=5.9 font-size=23 color=#495568 anchor=top-left }
+Il comportamento della macchina si modifica in base ai risultati dell’addestramento. {x=9.1 y=6.6 width=5.9 font-size=25 color=#495568 anchor=top-left }
 
 [[rectangle: #s34-p2 at=center:(19.25,7.95) width=6.7 height=6.1 color=#DED6C9 fill-color=#FAF8F2 fill-opacity=1 stroke-width=1 ]]
 
 **Cercare fra le possibilità** {x=16.3 y=5.4 width=5.9 font-size=22 color=#AA4429 anchor=top-left }
 
-Risolvere problemi esplorando alternative, come negli scacchi. {x=16.3 y=6.6 width=5.9 font-size=23 color=#495568 anchor=top-left }
+Risolvere problemi esplorando alternative, come negli scacchi. {x=16.3 y=6.6 width=5.9 font-size=25 color=#495568 anchor=top-left }
 
 Fonte: Turing (1948) {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-31 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+31 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
@@ -1937,9 +1933,9 @@ Provenienza: Macchine, menti e forme, pagina 17. Le immagini originali sono nell
 
 *«Propongo di considerare la domanda: “Le macchine possono pensare?”»* {x=2.5 y=5.1 width=19 font-size=43 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-A. M. Turing, Computing Machinery and Intelligence, Mind, 1950. Prima frase, traduzione italiana. {x=2.5 y=7.65 width=19 font-size=17 color=#1C2231 anchor=top-left }
+A. M. Turing, Computing Machinery and Intelligence, Mind, 1950. Prima frase, traduzione italiana. {x=2.5 y=7.65 width=19 font-size=19 color=#1C2231 anchor=top-left }
 
-32 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+32 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
@@ -1960,13 +1956,13 @@ Provenienza: Macchine, menti e forme, pagina 18. Le immagini originali sono nell
 
 ## Il gioco dell’imitazione {x=1.5 y=1.7 width=21 font-size=39 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-Turing sostituisce una domanda generale con una situazione osservabile: una conversazione per iscritto. {x=1.5 y=3.25 width=21 font-size=23 color=#1C2231 anchor=top-left }
+Turing sostituisce una domanda generale con una situazione osservabile: una conversazione per iscritto. {x=1.5 y=3.25 width=21 font-size=25 color=#1C2231 anchor=top-left }
 
 [[rectangle: #s36-interrogante at=center:(6.1,6.35) width=9 height=3.6 color=#1C2231 fill-color=#1C2231 fill-opacity=1 stroke-width=0 ]]
 
 **Interrogante** {x=2.1 y=5.15 width=8 font-size=25 color=#FFFFFF anchor=top-left }
 
-Fa domande per iscritto e cerca di distinguere la persona dalla macchina. {x=2.1 y=6.2 width=8 font-size=21 color=#FFFFFF anchor=top-left }
+Fa domande per iscritto e cerca di distinguere la persona dalla macchina. {x=2.1 y=6.2 width=8 font-size=23 color=#FFFFFF anchor=top-left }
 
 [[rectangle: #s36-a at=center:(18.25,5.3) width=8.1 height=1.6 color=#DDD5C7 fill-color=#FAF8F2 fill-opacity=1 stroke-width=1 ]]
 
@@ -1982,13 +1978,13 @@ Fa domande per iscritto e cerca di distinguere la persona dalla macchina. {x=2.1
 
 solo testo {x=11.4 y=6.2 width=2.4 font-size=16 color=#657B82 anchor=top-left }
 
-La prova valuta le risposte. Da sola non dimostra coscienza o comprensione. {x=1.5 y=9.75 width=21 font-size=23 color=#1C2231 anchor=top-left }
+La prova valuta le risposte. Da sola non dimostra coscienza o comprensione. {x=1.5 y=9.75 width=21 font-size=25 color=#1C2231 anchor=top-left }
 
 Fonte: Turing (1950) {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-33 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+33 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
@@ -2011,7 +2007,7 @@ Provenienza: Macchine, menti e forme, pagina 20. Le immagini originali sono nell
 2 · LE MACCHINE PENSANTI {x=1.5 y=0.8 width=21 font-size=14 color=#AA4429 anchor=top-left }
 
 ::: group {x=1.5 y=3.55 width=21.2 anchor=top-left}
-Nell’articolo Turing discute nove obiezioni. Quattro esempi mostrano come affronta i dubbi sulle macchine pensanti. {width=21.2 font-size=22 color=#102B36}
+Nell’articolo Turing discute nove obiezioni. Quattro esempi mostrano come affronta i dubbi sulle macchine pensanti. {width=21.2 font-size=24 color=#102B36}
 :::
 
 ::: element {#s37-obiezioni x=1.5 y=5.25 width=21.2 col-width="3.5,7.5,10.4" font-size=21 anchor=top-left rules=rows border-color=#D6DFDC header-color=#087D78 padding=0.16}
@@ -2028,7 +2024,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 
 Fonte: Turing (1948, 1950) {x=1.3 y=12.1 width=21 font-size=12 color=#657B82 anchor=top-left}
 
-34 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+34 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
@@ -2049,7 +2045,7 @@ Provenienza: Macchine, menti e forme, pagina 19. Le immagini originali sono nell
 
 ## Una previsione per l’anno 2000 {x=1.5 y=1.7 width=21 font-size=39 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-Turing prevede che, circa cinquant’anni dopo il 1950, un interrogante medio non avrà più del 70% di probabilità di identificare correttamente la macchina dopo cinque minuti di domande. {x=1.5 y=3.25 width=21 font-size=23 color=#1C2231 anchor=top-left }
+Turing prevede che, circa cinquant’anni dopo il 1950, un interrogante medio non avrà più del 70% di probabilità di identificare correttamente la macchina dopo cinque minuti di domande. {x=1.5 y=3.25 width=21 font-size=25 color=#1C2231 anchor=top-left }
 
 [[polyline: #s38-r0 points="(1.5,6.55) (7.9,6.55)" color=#AA4429 stroke-width=3]]
 
@@ -2067,13 +2063,13 @@ minuti di conversazione {x=8.8 y=9.25 width=6.5 font-size=21 color=#1C2231 ancho
 
 70% {x=16.1 y=6.95 width=6.6 font-size=67 color=#AA4429 anchor=top-left font="Baskerville Old Face" }
 
-al massimo di identificazioni corrette dell’interrogante {x=16.1 y=9.25 width=6.5 font-size=21 color=#1C2231 anchor=top-left }
+al massimo di identificazioni corrette dell’interrogante {x=16.1 y=9.25 width=6.5 font-size=23 color=#1C2231 anchor=top-left }
 
 Fonte: Turing (1950), parafrasi della previsione {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-35 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+35 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
@@ -2096,9 +2092,9 @@ Provenienza: Macchine, menti e forme, pagina 21. Le immagini originali sono nell
 2 · LE MACCHINE PENSANTI {x=1.5 y=0.8 width=21 font-size=14 color=#AA4429 anchor=top-left }
 
 ::: group {x=1.5 y=3.55 width=21.2 anchor=top-left}
-Un interrogante conversa per 5 minuti con una persona e una macchina, poi sceglie chi ritiene umano. {width=21.2 font-size=24 color=#102B36}
+Un interrogante conversa per 5 minuti con una persona e una macchina, poi sceglie chi ritiene umano. {width=21.2 font-size=26 color=#102B36}
 
-Percentuali di **riconoscimento della macchina**. {width=21.2 font-size=24 color=#102B36}
+Percentuali di **riconoscimento della macchina**. {width=21.2 font-size=26 color=#102B36}
 :::
 
 
@@ -2126,7 +2122,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 
 Fonte: Jones e Bergen (2026), PNAS. DOI: 10.1073/pnas.2524472123. Condizione PERSONA per i due LLM. {x=1.3 y=12.1 width=21 font-size=12 color=#657B82 anchor=top-left}
 
-36 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+36 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
@@ -2149,25 +2145,25 @@ Provenienza: Macchine, menti e forme, pagina 22. Le immagini originali sono nell
 
 ## Non programmare un adulto, educare un bambino {x=1.5 y=1.7 width=21 font-size=39 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-*«Invece di cercare di produrre un programma che simuli la mente adulta, perché non provare a produrne uno che simuli quella di un bambino?»* {x=1.5 y=3.25 width=21 font-size=26 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
+*«Invece di cercare di produrre un programma che simuli la mente adulta, perché non provare a produrne uno che simuli quella di un bambino?»* {x=1.5 y=3.25 width=21 font-size=27 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
 [[rectangle: #s40-p0 at=center:(6.5,8.05) width=10 height=5.2 color=#E1D9CC fill-color=#FAF8F2 fill-opacity=1 stroke-width=1 ]]
 
 1950 · L’idea {x=1.85 y=5.75 width=9.3 font-size=18 color=#AA4429 anchor=top-left }
 
-Una macchina bambino semplice, che impara attraverso un’educazione fatta di esempi, premi e correzioni. {x=1.85 y=6.65 width=9.3 font-size=25 color=#1C2231 anchor=top-left }
+Una macchina bambino semplice, che impara attraverso un’educazione fatta di esempi, premi e correzioni. {x=1.85 y=6.65 width=9.3 font-size=26 color=#1C2231 anchor=top-left }
 
 [[rectangle: #s40-p1 at=center:(17.5,8.05) width=10 height=5.2 color=#E1D9CC fill-color=#FAF8F2 fill-opacity=1 stroke-width=1 ]]
 
 Oggi · L’apprendimento automatico {x=12.85 y=5.75 width=9.3 font-size=18 color=#AA4429 anchor=top-left }
 
-Molti sistemi di IA si addestrano su grandi quantità di esempi, invece di scrivere una regola per ogni comportamento. {x=12.85 y=6.65 width=9.3 font-size=25 color=#1C2231 anchor=top-left }
+Molti sistemi di IA si addestrano su grandi quantità di esempi, invece di scrivere una regola per ogni comportamento. {x=12.85 y=6.65 width=9.3 font-size=26 color=#1C2231 anchor=top-left }
 
 Fonte: Turing (1950), traduzione italiana {x=1.5 y=4.65 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-37 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+37 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
@@ -2191,11 +2187,11 @@ Provenienza: Macchine, menti e forme, pagina 23. Le immagini originali sono nell
 2 · LE MACCHINE PENSANTI {x=1.5 y=0.8 width=21 font-size=14 color=#AA4429 anchor=top-left }
 
 ::: group {x=1.3 y=3.5 width=21.2 anchor=top-left}
-**Un esperimento concettuale:** Turing rende discutibile in termini osservabili una domanda generale. {width=21.2 font-size=27 color=#102B36}
+**Un esperimento concettuale:** Turing rende discutibile in termini osservabili una domanda generale. {width=21.2 font-size=28 color=#102B36}
 
-**Le conversazioni con i chatbot:** in alcuni protocolli recenti, molti interroganti non distinguono il sistema da una persona. {width=21.2 font-size=27 color=#102B36}
+**Le conversazioni con i chatbot:** in alcuni protocolli recenti, molti interroganti non distinguono il sistema da una persona. {width=21.2 font-size=28 color=#102B36}
 
-**La domanda filosofica:** imitare un comportamento intelligente basta per attribuire pensiero o comprensione? {width=21.2 font-size=27 color=#102B36}
+**La domanda filosofica:** imitare un comportamento intelligente basta per attribuire pensiero o comprensione? {width=21.2 font-size=28 color=#102B36}
 :::
 
 
@@ -2204,7 +2200,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 
 Fonte: Turing (1948, 1950) {x=1.3 y=12.1 width=21 font-size=12 color=#657B82 anchor=top-left}
 
-38 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+38 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s33}
 
@@ -2278,25 +2274,78 @@ Intelligenza, comprensione e forme della vita.
 
 ## Un criterio funzionale, non una definizione di mente {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-Prestazioni osservabili e teorie della mente {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+Prestazioni osservabili e teorie della mente {x=1.3 y=2.5 width=21.4 font-size=21 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=21.2 anchor=top-left}
-La mossa di Turing è metodologica: riformulare la domanda sulle macchine pensanti in termini di prestazioni osservabili. {width=21.2 font-size=27 color=#102B36}
+La mossa di Turing è metodologica: riformulare la domanda sulle macchine pensanti in termini di prestazioni osservabili. {width=21.2 font-size=28 color=#102B36}
 
-- **Approccio operativo (Bridgman, 1927):** sostituire una domanda astratta con una procedura di verifica. {width=21.2 font-size=25 color=#102B36}
-- **Funzionalismo (Putnam, anni Sessanta):** caratterizzare gli stati mentali attraverso il loro ruolo causale, indipendentemente dal substrato fisico. {width=21.2 font-size=25 color=#102B36}
-- **Turing (1950):** propone un criterio operativo e anticipa alcuni temi del funzionalismo, senza formulare una teoria generale della mente. {width=21.2 font-size=25 color=#102B36}
+- **Approccio operativo (Bridgman, 1927):** sostituire una domanda astratta con una procedura di verifica. {width=21.2 font-size=26 color=#102B36}
+- **Funzionalismo (Putnam, anni Sessanta):** caratterizzare gli stati mentali attraverso il loro ruolo causale, indipendentemente dal substrato fisico. {width=21.2 font-size=26 color=#102B36}
+- **Turing (1950):** propone un criterio operativo e anticipa alcuni temi del funzionalismo, senza formulare una teoria generale della mente. {width=21.2 font-size=26 color=#102B36}
 :::
 
+
+<!-- Approfondimento a comparsa: educazione delle macchine, 1948. -->
+[[rectangle: #s42-training-box at=center:(12,7.85) width=21.4 height=9.0 color=#087D78 fill-color=#F9F7F1 fill-opacity=1 stroke-width=2 step=1]]
+
+**1948 · Dalla programmazione all’apprendimento** {x=12 y=3.65 width=20 font-size=31 color=#102B36 anchor=top font="Baskerville Old Face" step=1}
+
+*“Then by applying appropriate interference, mimicking education, we should hope to modify the machine until it could be relied on to produce definite reactions to certain commands.”* {x=2.0 y=4.65 width=20 font-size=25 color=#102B36 anchor=top-left font="Baskerville Old Face" step=1}
+
+— A. M. Turing, *Intelligent Machinery*, National Physical Laboratory Report (1948), p. 10 del dattiloscritto originale. {x=22 y=6.15 width=20 font-size=15 color=#087D78 anchor=top-right step=1}
+
+**PROGRAMMARE** {x=12 y=7.0 width=20 font-size=22 color=#102B36 anchor=top step=1}
+
+**ADDESTRARE** {x=12 y=9.45 width=20 font-size=22 color=#102B36 anchor=top step=1}
+
+[[line: (2,9.15) -> (22,9.15) color=#657B82 stroke-width=1 step=1]]
+
+[[rectangle: #s42-p1 at=center:(6.2,8.35) width=7.6 height=0.95 color=#087D78 fill-color=#E9F3F9 fill-opacity=1 stroke-width=1.4 corner-radius=0.12 step=1]]
+
+Scrivere le istruzioni {x=6.2 y=8.10 width=7.30 font-size=20 color=#102B36 anchor=top step=1}
+
+[[rectangle: #s42-p2 at=center:(17.8,8.35) width=7.6 height=0.95 color=#087D78 fill-color=#E9F3F9 fill-opacity=1 stroke-width=1.4 corner-radius=0.12 step=1]]
+
+Eseguire le istruzioni {x=17.8 y=8.10 width=7.30 font-size=20 color=#102B36 anchor=top step=1}
+
+[[rectangle: #s42-a1 at=center:(5.0,10.75) width=5.6 height=0.95 color=#087D78 fill-color=#DDECE6 fill-opacity=1 stroke-width=1.4 corner-radius=0.12 step=1]]
+
+Macchina iniziale {x=5.0 y=10.50 width=5.30 font-size=20 color=#102B36 anchor=top step=1}
+
+[[rectangle: #s42-a2 at=center:(12,10.75) width=5.6 height=0.95 color=#087D78 fill-color=#DDECE6 fill-opacity=1 stroke-width=1.4 corner-radius=0.12 step=1]]
+
+Esperienza {x=12 y=10.50 width=5.30 font-size=20 color=#102B36 anchor=top step=1}
+
+[[rectangle: #s42-a3 at=center:(19,10.75) width=5.6 height=0.95 color=#087D78 fill-color=#DDECE6 fill-opacity=1 stroke-width=1.4 corner-radius=0.12 step=1]]
+
+Macchina modificata {x=19 y=10.50 width=5.30 font-size=20 color=#102B36 anchor=top step=1}
+
+[[line: (10.15,8.35) -> (13.55,8.35) color=#087D78 stroke-width=2 step=1]]
+
+[[polygon: #s42-arrow-0 points="(13.5,8.2) (13.8,8.35) (13.5,8.5)" color=#087D78 fill-color=#087D78 fill-opacity=1 stroke-width=0 step=1]]
+
+[[line: (7.9,10.75) -> (8.8,10.75) color=#087D78 stroke-width=2 step=1]]
+
+[[polygon: #s42-arrow-1 points="(8.75,10.6) (9.05,10.75) (8.75,10.9)" color=#087D78 fill-color=#087D78 fill-opacity=1 stroke-width=0 step=1]]
+
+[[line: (14.9,10.75) -> (15.8,10.75) color=#087D78 stroke-width=2 step=1]]
+
+[[polygon: #s42-arrow-2 points="(15.75,10.6) (16.05,10.75) (15.75,10.9)" color=#087D78 fill-color=#087D78 fill-opacity=1 stroke-width=0 step=1]]
+
+[[polyline: #s42-feedback points="(19,11.23) (19,11.85) (12,11.85) (12,11.45)" color=#087D78 stroke-width=1.6 step=1]]
+
+[[polygon: #s42-feedback-tip points="(11.85,11.52) (12,11.23) (12.15,11.52)" color=#087D78 fill-color=#087D78 fill-opacity=1 stroke-width=0 step=1]]
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-40 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+40 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s16}
 
 ::: notes
+Al primo click compare il riquadro sul rapporto Intelligent Machinery (1948), con la citazione in inglese e lo schema didattico programmazione/addestramento. Il riquadro copre temporaneamente il testo iniziale; titolo e navigazione restano visibili. Fonte: A. M. Turing, Intelligent Machinery, National Physical Laboratory Report, 1948, https://intelligentmachinerycourse.com/wp-content/uploads/2018/08/turing-intelligent-machinery-1948.pdf .
+
 Riferimenti: P. W. Bridgman, The Logic of Modern Physics (1927); H. Putnam, Minds and Machines (1960) e Psychological Predicates (1967); A. M. Turing, Computing Machinery and Intelligence (1950). L’approccio operativo indica un’affinità metodologica, non un’adesione dichiarata di Turing all’operativismo. Il test non dimostra da solo la coscienza.
 
 Provenienza: presentazione biografica, pagina 23. Le immagini originali sono nella cartella assets.
@@ -2316,7 +2365,7 @@ Provenienza: presentazione biografica, pagina 23. Le immagini originali sono nel
 
 Sintassi e significato {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
-Una persona che non sa il cinese segue regole minuziose per rispondere a messaggi in cinese. Dall’esterno sembra competente, ma non comprende la lingua. {x=1.3 y=3.25 width=21.4 font-size=23 color=#102B36 anchor=top-left}
+Una persona che non sa il cinese segue regole minuziose per rispondere a messaggi in cinese. Dall’esterno sembra competente, ma non comprende la lingua. {x=1.3 y=3.25 width=21.4 font-size=25 color=#102B36 anchor=top-left}
 
 <!-- Schema didattico della stanza cinese, costruito con forme native ZoomDown. -->
 [[rectangle: #s43-room at=center:(12,7.0) width=10.4 height=4.0 color=#657B82 fill-color=#E9F3F9 fill-opacity=1 stroke-width=1.8 corner-radius=0.15]]
@@ -2362,16 +2411,16 @@ Risposta in cinese {x=18.45 y=6.35 width=3.5 font-size=16 color=#102B36 anchor=t
 Manipolazione sintattica dei simboli {x=7.25 y=8.43 width=9.5 font-size=16 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=9.45 width=21.2 anchor=top-left}
-- Per Searle, manipolare correttamente simboli non garantisce **comprensione**. {width=21.2 font-size=21 color=#102B36}
-- La critica riguarda l’**IA forte**: il programma, da solo, non basterebbe a creare stati mentali. {width=21.2 font-size=21 color=#102B36}
-- L’argomento non esclude che una macchina possa pensare. {width=21.2 font-size=21 color=#102B36}
+- Per Searle, manipolare correttamente simboli non garantisce **comprensione**. {width=21.2 font-size=23 color=#102B36}
+- La critica riguarda l’**IA forte**: il programma, da solo, non basterebbe a creare stati mentali. {width=21.2 font-size=23 color=#102B36}
+- L’argomento non esclude che una macchina possa pensare. {width=21.2 font-size=23 color=#102B36}
 :::
 
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-41 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+41 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s16}
 
@@ -2393,14 +2442,14 @@ Provenienza: presentazione biografica, pagina 24. Le immagini originali sono nel
 
 ## Martin Davis: chi sta davvero pensando? {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-2018 · Gli scacchi e il sistema complessivo {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+2018 · Gli scacchi e il sistema complessivo {x=1.3 y=2.5 width=21.4 font-size=21 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Davis contesta una conclusione tratta dalla stanza cinese: il fatto che l’esecutore non capisca non dimostra che nessuno capisca. {width=12 font-size=24 color=#102B36}
+Davis contesta una conclusione tratta dalla stanza cinese: il fatto che l’esecutore non capisca non dimostra che nessuno capisca. {width=12 font-size=26 color=#102B36}
 
-- Un bambino esegue mosse suggerite da una giocatrice esperta. {width=12 font-size=24 color=#102B36}
-- Lui non sa giocare. Significa che nessuno stia giocando? {width=12 font-size=24 color=#102B36}
-- Searle può replicare che nell’esempio è presente una persona che comprende. Il problema resta aperto. {width=12 font-size=24 color=#102B36}
+- Un bambino esegue mosse suggerite da una giocatrice esperta. {width=12 font-size=26 color=#102B36}
+- Lui non sa giocare. Significa che nessuno stia giocando? {width=12 font-size=26 color=#102B36}
+- Searle può replicare che nell’esempio è presente una persona che comprende. Il problema resta aperto. {width=12 font-size=26 color=#102B36}
 :::
 
 ![Martin_Davis.webp](assets/Martin_Davis.webp){#s44-photo-1 at=center:(18.6,6.6) width=8.000 height=6.000}
@@ -2410,7 +2459,7 @@ Martin Davis. Fotografia fornita per la conferenza. {x=14.6 y=9.85 width=8 font-
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-42 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+42 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s16}
 
@@ -2433,18 +2482,18 @@ Provenienza: presentazione biografica, pagina 25. Le immagini originali sono nel
 Turing, Searle, Davis {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=21.2 anchor=top-left}
-**Turing (1950)** chiede come valutare una prestazione intelligente: propone un criterio operativo. {width=21.2 font-size=27 color=#102B36}
+**Turing (1950)** chiede come valutare una prestazione intelligente: propone un criterio operativo. {width=21.2 font-size=28 color=#102B36}
 
-**Searle (1980)** chiede se manipolare simboli implichi comprensione: formula un’obiezione semantica. {width=21.2 font-size=27 color=#102B36}
+**Searle (1980)** chiede se manipolare simboli implichi comprensione: formula un’obiezione semantica. {width=21.2 font-size=28 color=#102B36}
 
-**Davis (2018)** chiede quale sia il soggetto delle capacità: l’esecutore o il sistema complessivo. {width=21.2 font-size=27 color=#102B36}
+**Davis (2018)** chiede quale sia il soggetto delle capacità: l’esecutore o il sistema complessivo. {width=21.2 font-size=28 color=#102B36}
 
 :::
 
 
 [[rectangle: #s45-raccordo at=center:(12,8.85) width=21.4 height=6.1 color=#087D78 fill-color=#E8F5EC fill-opacity=1 stroke-width=1 step=1]]
 
-Nessuno di questi passaggi, da solo, risolve il problema della coscienza. {x=12 y=7.1 width=19.5 font-size=30 color=#102B36 anchor=center step=1}
+Nessuno di questi passaggi, da solo, risolve il problema della coscienza. {x=12 y=7.1 width=19.5 font-size=31 color=#102B36 anchor=center step=1}
 
 Una domanda sorge però spontanea: {x=12 y=8.65 width=19.5 font-size=27 color=#102B36 anchor=center step=1}
 
@@ -2453,7 +2502,7 @@ Una domanda sorge però spontanea: {x=12 y=8.65 width=19.5 font-size=27 color=#1
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-43 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+43 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s16}
 
@@ -2509,14 +2558,14 @@ La morfogenesi
 
 ## 1952: la base chimica della morfogenesi {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-1952 · Un altro Turing: la vita e le forme {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+1952 · Un altro Turing: la vita e le forme {x=1.3 y=2.5 width=21.4 font-size=21 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-In *The Chemical Basis of Morphogenesis*, Turing propone che sostanze chimiche che reagiscono e diffondono possano generare strutture partendo da condizioni quasi uniformi. {width=12 font-size=24 color=#102B36}
+In *The Chemical Basis of Morphogenesis*, Turing propone che sostanze chimiche che reagiscono e diffondono possano generare strutture partendo da condizioni quasi uniformi. {width=12 font-size=26 color=#102B36}
 
-- Le sostanze sono dette **morfogeni**. {width=12 font-size=24 color=#102B36}
-- In certe condizioni, piccole fluttuazioni si amplificano. {width=12 font-size=24 color=#102B36}
-- Le interazioni locali possono produrre un ordine spaziale. {width=12 font-size=24 color=#102B36}
+- Le sostanze sono dette **morfogeni**. {width=12 font-size=26 color=#102B36}
+- In certe condizioni, piccole fluttuazioni si amplificano. {width=12 font-size=26 color=#102B36}
+- Le interazioni locali possono produrre un ordine spaziale. {width=12 font-size=26 color=#102B36}
 :::
 
 ![articolo_1952.jpg](assets/articolo_1952.jpg){#s46-photo-1 at=center:(18.6,6.3) width=7.800 height=5.850}
@@ -2528,7 +2577,7 @@ ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=
 
 I figli sono visitati in ordine e poi si riprende il filo principale.
 
-45 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+45 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
@@ -2552,7 +2601,7 @@ Provenienza: presentazione biografica, pagina 27. Le immagini originali sono nel
 
 ## Il mistero della forma {x=1.5 y=1.7 width=21 font-size=39 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-Come possono interazioni locali generare strutture in un tessuto inizialmente quasi uniforme? {x=1.5 y=3.25 width=21 font-size=23 color=#1C2231 anchor=top-left }
+Come possono interazioni locali generare strutture in un tessuto inizialmente quasi uniforme? {x=1.5 y=3.25 width=21 font-size=25 color=#1C2231 anchor=top-left }
 
 ![pesce_zebra_approfondimento.png](assets/pesce_zebra_approfondimento.png){#s48-photo0 at=center:(4.9,6.85) width=6.7 height=5.045}
 
@@ -2566,13 +2615,13 @@ Come possono interazioni locali generare strutture in un tessuto inizialmente qu
 
 **Spirali** · girasole {x=15.8 y=10.2 width=6.7 font-size=19 color=#1C2231 anchor=top-left }
 
-Le immagini illustrano l’ordine biologico. La somiglianza dei motivi non dimostra da sola un meccanismo. {x=1.5 y=11.1 width=21 font-size=17 color=#657B82 anchor=top-left }
+Le immagini illustrano l’ordine biologico. La somiglianza dei motivi non dimostra da sola un meccanismo. {x=1.5 y=11.1 width=21 font-size=19 color=#657B82 anchor=top-left }
 
 Fonte: Turing (1952). Foto: Azul; AfricanConservation, CC BY-SA 4.0; L. Shyamal, CC BY-SA 2.5 {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-46 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+46 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
@@ -2593,25 +2642,25 @@ Provenienza: Macchine, menti e forme, pagina 26. Le immagini originali sono nell
 
 ## Due sostanze che si inseguono {x=1.5 y=1.7 width=21 font-size=39 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-*«Si suggerisce che un sistema di sostanze chimiche, chiamate morfogeni, che reagiscono tra loro e diffondono attraverso un tessuto, sia sufficiente a spiegare i principali fenomeni della morfogenesi.»* {x=1.5 y=3.25 width=21 font-size=23 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
+*«Si suggerisce che un sistema di sostanze chimiche, chiamate morfogeni, che reagiscono tra loro e diffondono attraverso un tessuto, sia sufficiente a spiegare i principali fenomeni della morfogenesi.»* {x=1.5 y=3.25 width=21 font-size=25 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
 [[rectangle: #s49-p0 at=center:(6.65,7.85) width=10.3 height=5.9 color=#DED6C9 fill-color=#FAF8F2 fill-opacity=1 stroke-width=1 ]]
 
 **Attivatore** {x=1.9 y=5.5 width=9.5 font-size=24 color=#AA4429 anchor=top-left }
 
-Stimola la propria produzione e quella dell’inibitore. Si diffonde **lentamente**. {x=1.9 y=6.4 width=9.5 font-size=23 color=#495568 anchor=top-left }
+Stimola la propria produzione e quella dell’inibitore. Si diffonde **lentamente**. {x=1.9 y=6.4 width=9.5 font-size=25 color=#495568 anchor=top-left }
 
 [[rectangle: #s49-p1 at=center:(17.45,7.85) width=10.3 height=5.9 color=#DED6C9 fill-color=#FAF8F2 fill-opacity=1 stroke-width=1 ]]
 
 **Inibitore** {x=12.7 y=5.5 width=9.5 font-size=24 color=#2F6C8B anchor=top-left }
 
-Frena l’attivatore. Si diffonde **rapidamente**, più lontano. {x=12.7 y=6.4 width=9.5 font-size=23 color=#495568 anchor=top-left }
+Frena l’attivatore. Si diffonde **rapidamente**, più lontano. {x=12.7 y=6.4 width=9.5 font-size=25 color=#495568 anchor=top-left }
 
 Fonte: Turing (1952); Gierer e Meinhardt (1972); Murray (2003) {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-47 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+47 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
@@ -2638,25 +2687,25 @@ Provenienza: Macchine, menti e forme, pagina 27. Le immagini originali sono nell
 
 **Il fuoco: l’attivatore** {#s62-fuoco x=14.3 y=4.55 width=8.2 font-size=22 color=#AA4429 anchor=top-left }
 
-Si accende qua e là, a caso, e si allarga lentamente. {#s62-fuoco-testo x=14.3 y=5.25 width=8.2 font-size=20 color=#1C2231 anchor=top-left }
+Si accende qua e là, a caso, e si allarga lentamente. {#s62-fuoco-testo x=14.3 y=5.25 width=8.2 font-size=22 color=#1C2231 anchor=top-left }
 
 [[polyline: #s62-r1 points="(14.3,6.75) (22.5,6.75)" color=#2F6C8B stroke-width=3]]
 
 **I pompieri: l’inibitore** {#s62-pompieri x=14.3 y=7 width=8.2 font-size=22 color=#2F6C8B anchor=top-left }
 
-Corrono molto più veloci del fuoco e lo circondano con un anello d’erba bagnata: il fuoco si spegne. {#s62-pompieri-testo x=14.3 y=7.7 width=8.2 font-size=20 color=#1C2231 anchor=top-left }
+Corrono molto più veloci del fuoco e lo circondano con un anello d’erba bagnata: il fuoco si spegne. {#s62-pompieri-testo x=14.3 y=7.7 width=8.2 font-size=22 color=#1C2231 anchor=top-left }
 
 [[polyline: #s62-r2 points="(14.3,9.6) (22.5,9.6)" color=#1C2231 stroke-width=3]]
 
 **Il risultato** {#s62-risultato x=14.3 y=9.85 width=8.2 font-size=22 color=#1C2231 anchor=top-left }
 
-Macchie bruciate separate, su un prato verde: un disegno. {#s62-risultato-testo x=14.3 y=10.55 width=8.2 font-size=20 color=#1C2231 anchor=top-left }
+Macchie bruciate separate, su un prato verde: un disegno. {#s62-risultato-testo x=14.3 y=10.55 width=8.2 font-size=22 color=#1C2231 anchor=top-left }
 
 Fonte: analogia di Murray (2003) · animazione schematica {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-48 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+48 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
@@ -2687,7 +2736,7 @@ $\displaystyle \textcolor[HTML]{AA4429}{\frac{\partial v}{\partial t}}=\textcolo
 
 **Quanto cambia** {x=1.5 y=7.6 width=6.5 font-size=22 color=#AA4429 anchor=top-left }
 
-La concentrazione di ciascuna sostanza nel tempo. {x=1.5 y=8.35 width=6.5 font-size=21 color=#1C2231 anchor=top-left }
+La concentrazione di ciascuna sostanza nel tempo. {x=1.5 y=8.35 width=6.5 font-size=23 color=#1C2231 anchor=top-left }
 
 [[polyline: #s50-r1 points="(8.7,7.3) (15.2,7.3)" color=#1F5FAD stroke-width=3]]
 
@@ -2699,15 +2748,15 @@ Chi produce chi, chi frena chi. {x=8.7 y=8.35 width=6.5 font-size=21 color=#1C22
 
 **La diffusione** {x=15.9 y=7.6 width=6.5 font-size=22 color=#2E7D32 anchor=top-left }
 
-Ogni sostanza tende a spargersi verso dove ce n’è meno. {x=15.9 y=8.35 width=6.5 font-size=21 color=#1C2231 anchor=top-left }
+Ogni sostanza tende a spargersi verso dove ce n’è meno. {x=15.9 y=8.35 width=6.5 font-size=23 color=#1C2231 anchor=top-left }
 
-In condizioni appropriate, reazioni e diffusione possono destabilizzare l’uniformità e produrre un disegno. {x=1.5 y=10.45 width=21 font-size=22 color=#1C2231 anchor=top-left }
+In condizioni appropriate, reazioni e diffusione possono destabilizzare l’uniformità e produrre un disegno. {x=1.5 y=10.45 width=21 font-size=24 color=#1C2231 anchor=top-left }
 
 Fonte: Turing (1952) {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-49 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+49 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
@@ -2728,9 +2777,9 @@ Provenienza: Macchine, menti e forme, pagina 28. Le immagini originali sono nell
 
 ## Il disegno emerge da solo {x=1.5 y=3.95 width=8.6 font-size=42 color=#FFFFFF anchor=top-left font="Baskerville Old Face" }
 
-Due sostanze, regole locali semplici, una partenza quasi uniforme con piccole perturbazioni. {x=1.5 y=6.45 width=8.5 font-size=24 color=#FFFFFF anchor=top-left }
+Due sostanze, regole locali semplici, una partenza quasi uniforme con piccole perturbazioni. {x=1.5 y=6.45 width=8.5 font-size=26 color=#FFFFFF anchor=top-left }
 
-Una simulazione del modello Gray–Scott: le macchie nascono, si dividono e riempiono lo spazio. Cambiando i parametri possono emergere strisce o macchie. {x=1.5 y=8.75 width=8.5 font-size=21 color=#FFFFFF anchor=top-left }
+Una simulazione del modello Gray–Scott: le macchie nascono, si dividono e riempiono lo spazio. Cambiando i parametri possono emergere strisce o macchie. {x=1.5 y=8.75 width=8.5 font-size=23 color=#FFFFFF anchor=top-left }
 
 ![Simulazione del modello Gray–Scott](assets/gray_scott.webm){#s51-video at=center:(17.6,6.75) width=11.09 height=9.7 play=once}
 
@@ -2738,7 +2787,7 @@ Una simulazione del modello Gray–Scott: le macchie nascono, si dividono e riem
 
 Fonte: Pearson (1993). Simulazione del modello Gray–Scott (F = 0,0367, k = 0,0649). {x=1.5 y=12.4 width=21 font-size=12 color=#FFFFFF anchor=top-left }
 
-50 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#FFFFFF anchor=top-left }
+50 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#FFFFFF anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#FFFFFF anchor=top-left href=#slide=s47}
 
@@ -2763,13 +2812,13 @@ Fonte: Pearson (1993).
 1952 · Modelli e osservazione {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Le geometrie naturali si possono confrontare con i modelli di Turing. {width=12 font-size=24 color=#102B36}
+Le geometrie naturali si possono confrontare con i modelli di Turing. {width=12 font-size=26 color=#102B36}
 
-- Strisce e motivi sono esempi di ordine biologico. {width=12 font-size=24 color=#102B36}
-- Le equazioni possono produrre motivi simili. {width=12 font-size=24 color=#102B36}
-- La verifica del meccanismo richiede dati sperimentali. {width=12 font-size=24 color=#102B36}
+- Strisce e motivi sono esempi di ordine biologico. {width=12 font-size=26 color=#102B36}
+- Le equazioni possono produrre motivi simili. {width=12 font-size=26 color=#102B36}
+- La verifica del meccanismo richiede dati sperimentali. {width=12 font-size=26 color=#102B36}
 
-Le fotografie illustrano i fenomeni. Da sole non dimostrano che quel modello spieghi il meccanismo di una particolare specie. {width=12 font-size=24 color=#102B36}
+Le fotografie illustrano i fenomeni. Da sole non dimostrano che quel modello spieghi il meccanismo di una particolare specie. {width=12 font-size=26 color=#102B36}
 :::
 
 ![angelfish.jpg](assets/angelfish.jpg){#s53-photo-1 at=center:(15.8,6.3) width=4.350 height=2.893}
@@ -2783,7 +2832,7 @@ Conchiglia. MerlinCharon, pubblico dominio. {x=18.4 y=9.85 width=4.6 font-size=1
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-51 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+51 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
@@ -2804,7 +2853,7 @@ Provenienza: presentazione biografica, pagina 30. Le immagini originali sono nel
 
 ## Dalla teoria alle prove {x=1.5 y=1.7 width=21 font-size=39 color=#1C2231 anchor=top-left font="Baskerville Old Face" }
 
-Il modello apre una linea di ricerca che collega descrizioni matematiche e meccanismi biologici. {x=1.5 y=3.25 width=21 font-size=24 color=#1C2231 anchor=top-left }
+Il modello apre una linea di ricerca che collega descrizioni matematiche e meccanismi biologici. {x=1.5 y=3.25 width=21 font-size=26 color=#1C2231 anchor=top-left }
 
 [[polyline: #s52-r0 points="(1.5,4.95) (6.3,4.95)" color=#AA4429 stroke-width=3]]
 
@@ -2812,7 +2861,7 @@ Il modello apre una linea di ricerca che collega descrizioni matematiche e mecca
 
 **Il modello** {x=1.5 y=6.85 width=4.8 font-size=22 color=#1C2231 anchor=top-left }
 
-Gierer e Meinhardt formulano lo schema attivatore–inibitore. {x=1.5 y=7.75 width=4.8 font-size=21 color=#495568 anchor=top-left }
+Gierer e Meinhardt formulano lo schema attivatore–inibitore. {x=1.5 y=7.75 width=4.8 font-size=23 color=#495568 anchor=top-left }
 
 [[polyline: #s52-r1 points="(7,4.95) (11.8,4.95)" color=#AA4429 stroke-width=3]]
 
@@ -2820,7 +2869,7 @@ Gierer e Meinhardt formulano lo schema attivatore–inibitore. {x=1.5 y=7.75 wid
 
 **Il pesce angelo** {x=7 y=6.85 width=4.8 font-size=22 color=#1C2231 anchor=top-left }
 
-Kondo e Asai studiano il movimento e la riorganizzazione delle strisce. {x=7 y=7.75 width=4.8 font-size=21 color=#495568 anchor=top-left }
+Kondo e Asai studiano il movimento e la riorganizzazione delle strisce. {x=7 y=7.75 width=4.8 font-size=23 color=#495568 anchor=top-left }
 
 [[polyline: #s52-r2 points="(12.5,4.95) (17.3,4.95)" color=#AA4429 stroke-width=3]]
 
@@ -2828,7 +2877,7 @@ Kondo e Asai studiano il movimento e la riorganizzazione delle strisce. {x=7 y=7
 
 **I follicoli piliferi** {x=12.5 y=6.85 width=4.8 font-size=22 color=#1C2231 anchor=top-left }
 
-Nel topo, WNT e DKK contribuiscono alla disposizione dei follicoli. {x=12.5 y=7.75 width=4.8 font-size=21 color=#495568 anchor=top-left }
+Nel topo, WNT e DKK contribuiscono alla disposizione dei follicoli. {x=12.5 y=7.75 width=4.8 font-size=23 color=#495568 anchor=top-left }
 
 [[polyline: #s52-r3 points="(18,4.95) (22.8,4.95)" color=#AA4429 stroke-width=3]]
 
@@ -2836,13 +2885,13 @@ Nel topo, WNT e DKK contribuiscono alla disposizione dei follicoli. {x=12.5 y=7.
 
 **Le dita** {x=18 y=6.85 width=4.8 font-size=22 color=#1C2231 anchor=top-left }
 
-Sheth e collaboratori studiano un meccanismo di tipo Turing nella formazione delle dita. {x=18 y=7.75 width=4.8 font-size=21 color=#495568 anchor=top-left }
+Sheth e collaboratori studiano un meccanismo di tipo Turing nella formazione delle dita. {x=18 y=7.75 width=4.8 font-size=23 color=#495568 anchor=top-left }
 
 Fonte: Gierer e Meinhardt (1972); Kondo e Asai (1995); Sick et al. (2006); Sheth et al. (2012) {x=1.5 y=12.4 width=21 font-size=12 color=#657B82 anchor=top-left }
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.5 y=12.9 width=18 font-size=12 color=#657B82 anchor=top-left }
 
-52 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+52 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s47}
 
@@ -2862,16 +2911,16 @@ Provenienza: Macchine, menti e forme, pagina 30. Le immagini originali sono nell
 
 ## Un pensiero aperto: dai simboli alle forme {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-1936–1952 · Un filo attraverso discipline diverse {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+1936–1952 · Un filo attraverso discipline diverse {x=1.3 y=2.5 width=21.4 font-size=21 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Turing non lascia un unico sistema filosofico. Ricorrono però domande precise sui processi e sui modelli. {width=12 font-size=24 color=#102B36}
+Turing non lascia un unico sistema filosofico. Ricorrono però domande precise sui processi e sui modelli. {width=12 font-size=26 color=#102B36}
 
-- **Calcolo:** che cosa può fare una procedura? {width=12 font-size=24 color=#102B36}
-- **Mente:** come riconosciamo una prestazione intelligente? {width=12 font-size=24 color=#102B36}
-- **Vita:** come emergono forme complesse da interazioni semplici? {width=12 font-size=24 color=#102B36}
+- **Calcolo:** che cosa può fare una procedura? {width=12 font-size=26 color=#102B36}
+- **Mente:** come riconosciamo una prestazione intelligente? {width=12 font-size=26 color=#102B36}
+- **Vita:** come emergono forme complesse da interazioni semplici? {width=12 font-size=26 color=#102B36}
 
-Un metodo: formulare ipotesi precise e metterle alla prova. {width=12 font-size=24 color=#102B36}
+Un metodo: formulare ipotesi precise e metterle alla prova. {width=12 font-size=26 color=#102B36}
 :::
 
 ![zebrafish.jpg](assets/zebrafish.jpg){#s54-photo-1 at=center:(18.6,6.3) width=7.800 height=3.547}
@@ -2881,7 +2930,7 @@ Pesce zebra. Oregon State University, CC BY-SA 2.0. {x=14.7 y=9.85 width=7.8 fon
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-53 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+53 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s16}
 
@@ -2902,59 +2951,47 @@ Provenienza: presentazione biografica, pagina 31. Le immagini originali sono nel
 
 La persecuzione, la morte e la memoria pubblica. {x=3 y=4.075 width=54 font-size=35 color=#087D78 anchor=top-left }
 
-La persecuzione {x=4.6 y=6.275 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s56}
+La persecuzione {x=4.600 y=6.275 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s56}
 
 [[include: #s56 at=center:(11,10.875) width=12.8 preview=true skip-return transition=zoom]]
 
 [[rectangle: #s55-link-s56 at=center:(11,10.875) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s56]]
 
-La morte {x=23.6 y=6.275 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s57}
+La morte e il racconto {x=23.600 y=6.275 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s57}
 
 [[include: #s57 at=center:(30,10.875) width=12.8 preview=true skip-return transition=zoom]]
 
 [[rectangle: #s55-link-s57 at=center:(30,10.875) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s57]]
 
-Il silenzio e il racconto {x=42.6 y=6.275 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s12}
+Teatro, cinema, musica {x=42.600 y=6.275 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s15}
 
-[[include: #s12 at=center:(49,10.875) width=12.8 preview=true skip-return transition=zoom]]
+[[include: #s15 at=center:(49,10.875) width=12.8 preview=true skip-return transition=zoom]]
 
-[[rectangle: #s55-link-s12 at=center:(49,10.875) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s12]]
+[[rectangle: #s55-link-s15 at=center:(49,10.875) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s15]]
 
-Andrew Hodges {x=4.6 y=15.875 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s14}
+La memoria {x=14.100 y=15.875 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s58}
 
-[[include: #s14 at=center:(11,20.475) width=12.8 preview=true skip-return transition=zoom]]
+[[include: #s58 at=center:(20.5,20.475) width=12.8 preview=true skip-return transition=zoom]]
 
-[[rectangle: #s55-link-s14 at=center:(11,20.475) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s14]]
+[[rectangle: #s55-link-s58 at=center:(20.5,20.475) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s58]]
 
-Teatro, cinema, musica {x=23.6 y=15.875 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s15}
+Gli scritti di Turing {x=33.100 y=15.875 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s60}
 
-[[include: #s15 at=center:(30,20.475) width=12.8 preview=true skip-return transition=zoom]]
+[[include: #s60 at=center:(39.5,20.475) width=12.8 preview=true skip-return transition=zoom]]
 
-[[rectangle: #s55-link-s15 at=center:(30,20.475) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s15]]
+[[rectangle: #s55-link-s60 at=center:(39.5,20.475) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s60]]
 
-La memoria {x=42.6 y=15.875 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s58}
+Riferimenti {x=14.100 y=25.475 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s61}
 
-[[include: #s58 at=center:(49,20.475) width=12.8 preview=true skip-return transition=zoom]]
+[[include: #s61 at=center:(20.5,30.075) width=12.8 preview=true skip-return transition=zoom]]
 
-[[rectangle: #s55-link-s58 at=center:(49,20.475) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s58]]
+[[rectangle: #s55-link-s61 at=center:(20.5,30.075) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s61]]
 
-Gli scritti di Turing {x=4.6 y=25.475 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s60}
+Una vita interrotta {x=33.100 y=25.475 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s59}
 
-[[include: #s60 at=center:(11,30.075) width=12.8 preview=true skip-return transition=zoom]]
+[[include: #s59 at=center:(39.5,30.075) width=12.8 preview=true skip-return transition=zoom]]
 
-[[rectangle: #s55-link-s60 at=center:(11,30.075) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s60]]
-
-Riferimenti {x=23.6 y=25.475 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s61}
-
-[[include: #s61 at=center:(30,30.075) width=12.8 preview=true skip-return transition=zoom]]
-
-[[rectangle: #s55-link-s61 at=center:(30,30.075) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s61]]
-
-Una vita interrotta {x=42.6 y=25.475 width=12.8 font-size=40 color=#102B36 anchor=top-left href=#slide=s59}
-
-[[include: #s59 at=center:(49,30.075) width=12.8 preview=true skip-return transition=zoom]]
-
-[[rectangle: #s55-link-s59 at=center:(49,30.075) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s59]]
+[[rectangle: #s55-link-s59 at=center:(39.5,30.075) width=12.8 height=7.2 color=#000000 fill-opacity=0 stroke-width=0 opacity=0 href=#slide=s59]]
 
 ::: notes
 La persecuzione, la morte e la memoria pubblica.
@@ -2972,153 +3009,87 @@ La persecuzione, la morte e la memoria pubblica.
 
 ## La persecuzione e l’ingiustizia {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-1952–1954 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+1952 · Da vittima di un furto a imputato {x=1.3 y=2.5 width=21.4 font-size=24 color=#087D78 anchor=top-left}
 
-::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Nel Regno Unito dell’epoca i rapporti omosessuali fra uomini erano perseguibili penalmente. {width=12 font-size=24 color=#102B36}
-
-- Nel 1952 Turing viene condannato per atti omosessuali. {width=12 font-size=24 color=#102B36}
-- Subisce un trattamento ormonale imposto come alternativa alla detenzione. {width=12 font-size=24 color=#102B36}
-- La vicenda mostra la distanza fra il suo contributo e il trattamento ricevuto. {width=12 font-size=24 color=#102B36}
+::: group {x=1.3 y=3.45 width=16.1 anchor=top-left}
+- **Dicembre 1951:** Alan, 39 anni, conosce Arnold Murray, 19 anni, con cui intreccia una relazione. {width=16.1 font-size=29 color=#102B36}
+- **23 gennaio 1952:** la casa di Wilmslow viene svaligiata. Murray rivela di conoscere il responsabile. {width=16.1 font-size=29 color=#102B36}
+- Durante le indagini Alan ammette di avere avuto rapporti sessuali con Murray. {width=16.1 font-size=29 color=#102B36}
+- Entrambi sono incriminati per *gross indecency* (grave indecenza), in base alla legge del 1885. {width=16.1 font-size=29 color=#102B36}
+- **31 marzo 1952:** Turing viene condannato e accetta un trattamento ormonale per evitare il carcere. {width=16.1 font-size=29 color=#102B36}
 :::
 
-![turinghome.jpg](assets/turinghome.jpg){#s56-photo-1 at=center:(18.6,6.3) width=6.200 height=6.200}
+![turinghome.jpg](assets/turinghome.jpg){#s56-photo-1 at=center:(20.15,5.75) width=4.5 height=4.5}
 
-Casa di Turing a Wilmslow. Wikimedia Commons, CC BY 4.0. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
+Casa di Turing a Wilmslow. Wikimedia Commons, CC BY 4.0. {x=17.9 y=8.15 width=4.5 font-size=13 color=#657B82 anchor=top-left}
+
+[[rectangle: #s56-box at=center:(12,11.05) width=21.4 height=2.5 color=#087D78 fill-color=#E9F3F9 fill-opacity=1 stroke-width=1 step=1]]
+
+**Si era rivolto alla polizia per chiedere giustizia. Fu invece perseguito per la sua relazione con un altro uomo.** {x=12 y=10.05 width=20 font-size=31 color=#102B36 anchor=top step=1}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
-
-55 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+55 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left}
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 33. Le immagini originali sono nella cartella assets.
+Al primo click compare il riquadro conclusivo. Fonte: Andrew Hodges, Alan Turing: The Enigma, Princeton University Press, 2014, cap. 8; Criminal Law Amendment Act (1885), section 11.
 :::
 
 :::
 
 <!-- LUCIDO 55 · s57 -->
-::: slide {#s57 title="La morte e le domande rimaste" width=24 height=13.5}
+::: slide {#s57 title="La morte, il silenzio e il racconto" width=24 height=13.5}
 
 [[rectangle: #s57-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
 
 [[rectangle: #s57-sfondo at=center:(12,6.75) width=24 height=13.5 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 ]]
 
 
-## La morte e le domande rimaste {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
+## La morte, il silenzio e il racconto {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-1954 {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+1954 · Dalla storia segreta alla memoria pubblica {x=1.3 y=2.5 width=21.4 font-size=24 color=#087D78 anchor=top-left}
 
-::: group {x=1.3 y=3.5 width=21.2 anchor=top-left}
-Turing muore il **7 giugno 1954**, a 41 anni, per avvelenamento da cianuro. {width=21.2 font-size=27 color=#102B36}
+::: group {x=1.3 y=3.25 width=16.0 anchor=top-left}
+Turing muore il **7 giugno 1954**, a 41 anni, per avvelenamento da cianuro. {width=16.0 font-size=28 color=#102B36}
 
-- La conclusione ufficiale fu suicidio. {width=21.2 font-size=27 color=#102B36}
-- Il dettaglio della mela è spesso raccontato, ma non costituisce una prova definitiva. {width=21.2 font-size=27 color=#102B36}
+- La conclusione ufficiale fu suicidio. {width=16.0 font-size=27 color=#102B36}
+- Il lavoro di Bletchley Park rimane a lungo coperto dal segreto. Archivi e testimonianze permettono poi di ricostruire il contributo di Turing. {width=16.0 font-size=27 color=#102B36}
+- **Andrew Hodges**, in *Alan Turing: The Enigma* (1983), ricostruisce la vicenda della morte: il dettaglio della mela non costituisce una prova definitiva. {width=16.0 font-size=27 color=#102B36}
 
-La fine di una vita, non di una storia. {width=21.2 font-size=27 color=#102B36}
+La fine di una vita, non di una storia. {width=16.0 font-size=27 color=#087D78}
 :::
 
+![obe.jpg](assets/obe.jpg){#s57-obe at=center:(20.2,5.55) width=4.10 height=4.20}
+
+Medaglia OBE di Turing (Officer of the Order of the British Empire – Ufficiale dell’Ordine dell’Impero britannico), conferita nel 1946 per il contributo allo sforzo bellico. Foto: Elektrik Fanne, Sherborne School. {x=17.7 y=7.85 width=5.0 font-size=12 color=#657B82 anchor=top-left}
+
+![hodges.jpg](assets/hodges.jpg){#s57-hodges-photo-1 at=center:(3.5,10.45) width=3.0 height=3.0}
+
+Andrew Hodges. Wadham College, Oxford. {x=1.5 y=12.12 width=4.0 font-size=12 color=#657B82 anchor=top-left}
+
+![hodges_book.jpg](assets/hodges_book.jpg){#s57-hodges-photo-2 at=center:(8.5,10.45) width=2.33 height=3.4}
+
+Edizione italiana. Bollati Boringhieri. {x=6.5 y=12.3 width=4.0 font-size=12 color=#657B82 anchor=top-left}
+
+![Hodges-Book.webp](assets/Hodges-Book.webp){#s57-hodges-photo-3 at=center:(13.5,10.45) width=2.25 height=3.4}
+
+Edizione in lingua inglese. {x=11.5 y=12.3 width=4.0 font-size=12 color=#657B82 anchor=top-left}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
-
-56 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+56 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left}
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
 ::: notes
-Provenienza: presentazione biografica, pagina 34. Le immagini originali sono nella cartella assets.
+Fonte: Andrew Hodges, Alan Turing: The Enigma (1983; Princeton University Press, 2014), cap. 8, On the Beach. La mela ritrovata accanto al letto non fu analizzata per stabilire se contenesse cianuro. La biografia ricostruisce insieme vita privata, lavoro scientifico e storia segreta della guerra, diventando anche fonte di successive rappresentazioni artistiche.
 :::
 
 :::
 
-<!-- LUCIDO 56 · s12 -->
-::: slide {#s12 title="Dopo il 1945: il silenzio e il racconto" width=24 height=13.5}
-
-[[rectangle: #s12-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
-
-[[rectangle: #s12-sfondo at=center:(12,6.75) width=24 height=13.5 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 ]]
-
-
-## Dopo il 1945: il silenzio e il racconto {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
-
-Dalla storia segreta alla memoria pubblica {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
-
-::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-Il lavoro di Bletchley Park rimane a lungo protetto dal segreto. Archivi e testimonianze permettono poi di raccontare Turing in una prospettiva nuova. {width=12 font-size=24 color=#102B36}
-
-- **Il segreto:** le scelte individuali dentro uno sforzo collettivo di guerra. {width=12 font-size=24 color=#102B36}
-- **La biografia:** Hodges restituisce le connessioni fra scienza e vita. {width=12 font-size=24 color=#102B36}
-- **La scena:** libri, film e teatro trasformano i fatti in racconto. {width=12 font-size=24 color=#102B36}
-:::
-
-![obe.jpg](assets/obe.jpg){#s12-photo-1 at=center:(18.6,6.3) width=6.053 height=6.200}
-
-Medaglia OBE di Turing (Officer of the Order of the British Empire – Ufficiale dell’Ordine dell’Impero britannico), conferita nel 1946 per il contributo allo sforzo bellico. Foto: Elektrik Fanne, Sherborne School. {x=14.7 y=9.85 width=7.8 font-size=13 color=#657B82 anchor=top-left}
-
-ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
-
-
-57 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
-
-Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
-
-::: notes
-Provenienza: presentazione biografica, pagina 12. Le immagini originali sono nella cartella assets.
-:::
-
-:::
-
-<!-- LUCIDO 57 · s14 -->
-::: slide {#s14 title="Andrew Hodges: l’uomo dietro l’enigma" width=24 height=13.5}
-
-[[rectangle: #s14-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
-
-[[rectangle: #s14-sfondo at=center:(12,6.75) width=24 height=13.5 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 ]]
-
-
-## Andrew Hodges: l’uomo dietro l’enigma {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
-
-1983 · Una biografia che cambia lo sguardo {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
-
-::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-*Alan Turing: The Enigma* ricostruisce insieme vita privata, avventura scientifica e storia segreta della guerra. {width=12 font-size=24 color=#102B36}
-
-- **Le fonti:** documenti e interviste restituiscono la persona. {width=12 font-size=24 color=#102B36}
-- **L’intreccio:** scienza, guerra e vita privata sono narrate insieme. {width=12 font-size=24 color=#102B36}
-- **L’influenza:** il libro ispira teatro, cinema e musica. {width=12 font-size=24 color=#102B36}
-
-Prima edizione nel 1983, poi ripubblicata e tradotta. {width=12 font-size=24 color=#102B36}
-:::
-
-![hodges.jpg](assets/hodges.jpg){#s14-photo-1 at=center:(18.1,4.7) width=3.6 height=3.6}
-
-Andrew Hodges. Wadham College, Oxford. {x=14.1 y=6.65 width=8 font-size=12 color=#657B82 anchor=top-left}
-
-![hodges_book.jpg](assets/hodges_book.jpg){#s14-photo-2 at=center:(15.8,9.5) width=3.08 height=4.5}
-
-Edizione italiana. Bollati Boringhieri. {x=13.65 y=11.95 width=4.3 font-size=12 color=#657B82 anchor=top-left}
-
-![Hodges-Book.webp](assets/Hodges-Book.webp){#s14-photo-3 at=center:(20.4,9.5) width=2.98 height=4.5}
-
-Edizione in lingua inglese. {x=18.3 y=11.95 width=4.3 font-size=12 color=#657B82 anchor=top-left}
-
-ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
-
-
-58 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
-
-Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
-
-::: notes
-Provenienza: presentazione biografica, pagina 14. Le immagini originali sono nella cartella assets.
-:::
-
-:::
-
-<!-- LUCIDO 58 · s15 -->
+<!-- LUCIDO 56 · s15 -->
 ::: slide {#s15 title="Una biografia, molti linguaggi" width=24 height=13.5}
 
 [[rectangle: #s15-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
@@ -3131,11 +3102,11 @@ Provenienza: presentazione biografica, pagina 14. Le immagini originali sono nel
 Teatro, cinema e musica {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=12 anchor=top-left}
-- **1986, teatro:** *Breaking the Code* di Hugh Whitemore intreccia il segreto militare e quello personale. {width=12 font-size=24 color=#102B36}
-- **2014, cinema:** *The Imitation Game* dà grande diffusione alla vicenda, con semplificazioni storiche. {width=12 font-size=24 color=#102B36}
-- **2026, musica:** *A Man from the Future* dei Pet Shop Boys cambia il linguaggio del racconto biografico. {width=12 font-size=24 color=#102B36}
+- **1986, teatro:** *Breaking the Code* di Hugh Whitemore intreccia il segreto militare e quello personale. {width=12 font-size=26 color=#102B36}
+- **2014, cinema:** *The Imitation Game* dà grande diffusione alla vicenda, con semplificazioni storiche. {width=12 font-size=26 color=#102B36}
+- **2026, musica:** *A Man from the Future* dei Pet Shop Boys cambia il linguaggio del racconto biografico. {width=12 font-size=26 color=#102B36}
 
-La biografia di Hodges è il principale ponte fra storia e rappresentazioni artistiche. {width=12 font-size=24 color=#102B36}
+La biografia di Hodges è il principale ponte fra storia e rappresentazioni artistiche. {width=12 font-size=26 color=#102B36}
 :::
 
 ![breakingthecode.webp](assets/breakingthecode.webp){#s15-breaking at=center:(15.8,5.75) width=4.5 height=4.5}
@@ -3153,7 +3124,7 @@ A Man from the Future · Pet Shop Boys (2026). {x=14.2 y=12.25 width=8 font-size
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-59 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+57 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
@@ -3163,7 +3134,7 @@ Provenienza: presentazione biografica, pagina 15. Le immagini originali sono nel
 
 :::
 
-<!-- LUCIDO 59 · s58 -->
+<!-- LUCIDO 57 · s58 -->
 ::: slide {#s58 title="Da Turing alla Turing Law" width=24 height=13.5}
 
 [[rectangle: #s58-margini at=center:(12,6.75) width=36 height=20.25 color=#F9F7F1 fill-color=#F9F7F1 fill-opacity=1 stroke-width=0 focus-only=true]]
@@ -3173,30 +3144,30 @@ Provenienza: presentazione biografica, pagina 15. Le immagini originali sono nel
 
 ## Da Turing alla Turing Law {x=1.3 y=1.05 width=21.4 font-size=36 color=#102B36 anchor=top-left font="Baskerville Old Face"}
 
-2009–2017 · Una lunga battaglia per la giustizia {x=1.3 y=2.5 width=21.4 font-size=19 color=#087D78 anchor=top-left}
+2009–2017 · Una lunga battaglia per la giustizia {x=1.3 y=2.5 width=21.4 font-size=21 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=3.5 width=21.4 anchor=top-left}
-- **2009:** John Graham-Cumming promuove una petizione che raccoglie oltre 30.000 firme. Il primo ministro Gordon Brown presenta le scuse ufficiali del governo britannico. {width=21.4 font-size=23 color=#102B36}
-- **2011–2012:** William Jones promuove una petizione per la grazia postuma. Il governo Cameron la nega il 2 febbraio 2012: la condanna era conforme alla legge dell’epoca. {width=21.4 font-size=21 color=#102B36}
-- **2013:** dopo ulteriori pressioni pubbliche e parlamentari, sostenute anche da Stephen Hawking, il governo cambia posizione. Il 24 dicembre Elisabetta II concede la grazia postuma. {width=21.4 font-size=21 color=#102B36}
-- **2015:** una petizione con oltre 600.000 firme chiede di estendere il provvedimento agli altri uomini condannati per rapporti omosessuali consensuali. {width=21.4 font-size=23 color=#102B36}
-- **2017:** la cosiddetta *Alan Turing Law* estende la grazia a migliaia di persone condannate in base alle precedenti leggi discriminatorie. {width=21.4 font-size=23 color=#102B36}
+- **2009:** John Graham-Cumming promuove una petizione che raccoglie oltre 30.000 firme. Il primo ministro Gordon Brown presenta le scuse ufficiali del governo britannico. {width=21.4 font-size=25 color=#102B36}
+- **2011–2012:** William Jones promuove una petizione per la grazia postuma. Il governo Cameron la nega il 2 febbraio 2012: la condanna era conforme alla legge dell’epoca. {width=21.4 font-size=23 color=#102B36}
+- **2013:** dopo ulteriori pressioni pubbliche e parlamentari, sostenute anche da Stephen Hawking, il governo cambia posizione. Il 24 dicembre Elisabetta II concede la grazia postuma. {width=21.4 font-size=23 color=#102B36}
+- **2015:** una petizione con oltre 600.000 firme chiede di estendere il provvedimento agli altri uomini condannati per rapporti omosessuali consensuali. {width=21.4 font-size=25 color=#102B36}
+- **2017:** la cosiddetta *Alan Turing Law* estende la grazia a migliaia di persone condannate in base alle precedenti leggi discriminatorie. {width=21.4 font-size=25 color=#102B36}
 :::
 
 [[rectangle: #s58-brown-box at=center:(12,7.0) width=19 height=4.2 color=#087D78 fill-color=#E9F3F9 fill-opacity=1 stroke-width=1 step=1]]
 
-*«[...] Così, per conto del governo britannico, e di tutti coloro che vivono liberi grazie al lavoro di Alan, sono orgoglioso di dire: ci dispiace, avresti meritato di meglio.»* {#s58-brown x=12 y=5.35 width=17.2 font-size=29 color=#102B36 anchor=top font="Baskerville Old Face" step=1}
+*«[...] Così, per conto del governo britannico, e di tutti coloro che vivono liberi grazie al lavoro di Alan, sono orgoglioso di dire: ci dispiace, avresti meritato di meglio.»* {#s58-brown x=12 y=5.35 width=17.2 font-size=30 color=#102B36 anchor=top font="Baskerville Old Face" step=1}
 
 — Gordon Brown, 10 settembre 2009. {x=20.7 y=8.05 width=17.8 font-size=15 color=#657B82 anchor=top-right step=1}
 
 [[rectangle: #s58-conclusione-box at=center:(12,10.65) width=21.4 height=2.5 color=#087D78 fill-color=#F9F7F1 fill-opacity=1 stroke-width=1 step=2]]
 
-**La battaglia per rendere giustizia ad Alan Turing ha contribuito a rendere giustizia a migliaia di altre persone.** {x=12 y=9.85 width=19.8 font-size=26 color=#102B36 anchor=top step=2}
+**La battaglia per rendere giustizia ad Alan Turing ha contribuito a rendere giustizia a migliaia di altre persone.** {x=12 y=9.85 width=19.8 font-size=27 color=#102B36 anchor=top step=2}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-60 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+58 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
@@ -3206,7 +3177,7 @@ Il 2 febbraio 2012 Lord McNally, ministro della Giustizia, respinse la richiesta
 
 :::
 
-<!-- LUCIDO 60 · s60 -->
+<!-- LUCIDO 58 · s60 -->
 ::: slide {#s60 title="Gli scritti di Turing e il contesto" width=24 height=13.5}
 
 [[rectangle: #s60-margini at=center:(12,6.75) width=36 height=20.25 color=#F4F1E8 fill-color=#F4F1E8 fill-opacity=1 stroke-width=0 focus-only=true]]
@@ -3221,38 +3192,38 @@ RIFERIMENTI BIBLIOGRAFICI {x=1.5 y=0.8 width=21 font-size=14 color=#AA4429 ancho
 **Gli scritti di Turing** {x=1.3 y=3.65 width=10.3 font-size=22 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=4.5 width=10.3 anchor=top-left}
-Turing (1936–1937). *On Computable Numbers, with an Application to the Entscheidungsproblem*. Proceedings of the LMS, s2-42, 230–265. {width=10.3 font-size=17 color=#102B36}
+Turing (1936–1937). *On Computable Numbers, with an Application to the Entscheidungsproblem*. Proceedings of the LMS, s2-42, 230–265. {width=10.3 font-size=19 color=#102B36}
 
-Turing (1948). *Intelligent Machinery*. National Physical Laboratory. Pubblicato nel 1968. {width=10.3 font-size=17 color=#102B36}
+Turing (1948). *Intelligent Machinery*. National Physical Laboratory. Pubblicato nel 1968. {width=10.3 font-size=19 color=#102B36}
 
-Turing (1950). *Computing Machinery and Intelligence*. Mind, 59(236), 433–460. {width=10.3 font-size=17 color=#102B36}
+Turing (1950). *Computing Machinery and Intelligence*. Mind, 59(236), 433–460. {width=10.3 font-size=19 color=#102B36}
 
-Turing (1952). *The Chemical Basis of Morphogenesis*. Philosophical Transactions B, 237, 37–72. {width=10.3 font-size=17 color=#102B36}
+Turing (1952). *The Chemical Basis of Morphogenesis*. Philosophical Transactions B, 237, 37–72. {width=10.3 font-size=19 color=#102B36}
 
-Copeland, a cura di (2004). *The Essential Turing*. Oxford University Press. {width=10.3 font-size=17 color=#102B36}
+Copeland, a cura di (2004). *The Essential Turing*. Oxford University Press. {width=10.3 font-size=19 color=#102B36}
 :::
 
 **Il contesto e il dibattito** {x=12.4 y=3.65 width=10.3 font-size=22 color=#087D78 anchor=top-left}
 
 ::: group {x=12.4 y=4.5 width=10.3 anchor=top-left}
-Hilbert e Ackermann (1928). *Grundzüge der theoretischen Logik*. Springer. {width=10.3 font-size=17 color=#102B36}
+Hilbert e Ackermann (1928). *Grundzüge der theoretischen Logik*. Springer. {width=10.3 font-size=19 color=#102B36}
 
-Church (1936). *A Note on the Entscheidungsproblem*. JSL, 1(1), 40–41. {width=10.3 font-size=17 color=#102B36}
+Church (1936). *A Note on the Entscheidungsproblem*. JSL, 1(1), 40–41. {width=10.3 font-size=19 color=#102B36}
 
-Lovelace (1843). Note a Menabrea, *Sketch of the Analytical Engine*. Scientific Memoirs, 3, 666–731. {width=10.3 font-size=17 color=#102B36}
+Lovelace (1843). Note a Menabrea, *Sketch of the Analytical Engine*. Scientific Memoirs, 3, 666–731. {width=10.3 font-size=19 color=#102B36}
 
-Rice (1953). *Classes of Recursively Enumerable Sets and Their Decision Problems*. Transactions AMS, 74, 358–366. {width=10.3 font-size=17 color=#102B36}
+Rice (1953). *Classes of Recursively Enumerable Sets and Their Decision Problems*. Transactions AMS, 74, 358–366. {width=10.3 font-size=19 color=#102B36}
 
-Searle (1980). *Minds, Brains, and Programs*. BBS, 3(3), 417–457. {width=10.3 font-size=17 color=#102B36}
+Searle (1980). *Minds, Brains, and Programs*. BBS, 3(3), 417–457. {width=10.3 font-size=19 color=#102B36}
 
-Jones e Bergen (2026). *Large language models pass a standard three-party Turing test*. PNAS, 123(21), e2524472123. {width=10.3 font-size=17 color=#102B36}
+Jones e Bergen (2026). *Large language models pass a standard three-party Turing test*. PNAS, 123(21), e2524472123. {width=10.3 font-size=19 color=#102B36}
 :::
 
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-61 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+59 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
@@ -3262,7 +3233,7 @@ Provenienza: Macchine, menti e forme, pagina 31. Le immagini originali sono nell
 
 :::
 
-<!-- LUCIDO 61 · s61 -->
+<!-- LUCIDO 59 · s61 -->
 ::: slide {#s61 title="Dopo Turing e per approfondire" width=24 height=13.5}
 
 [[rectangle: #s61-margini at=center:(12,6.75) width=36 height=20.25 color=#F4F1E8 fill-color=#F4F1E8 fill-opacity=1 stroke-width=0 focus-only=true]]
@@ -3277,27 +3248,27 @@ RIFERIMENTI BIBLIOGRAFICI {x=1.5 y=0.8 width=21 font-size=14 color=#AA4429 ancho
 **Morfogenesi dopo Turing** {x=1.3 y=3.65 width=10.3 font-size=22 color=#087D78 anchor=top-left}
 
 ::: group {x=1.3 y=4.5 width=10.3 anchor=top-left}
-Gierer e Meinhardt (1972). *A Theory of Biological Pattern Formation*. Kybernetik, 12, 30–39. {width=10.3 font-size=17 color=#102B36}
+Gierer e Meinhardt (1972). *A Theory of Biological Pattern Formation*. Kybernetik, 12, 30–39. {width=10.3 font-size=19 color=#102B36}
 
-Pearson (1993). *Complex Patterns in a Simple System*. Science, 261, 189–192. {width=10.3 font-size=17 color=#102B36}
+Pearson (1993). *Complex Patterns in a Simple System*. Science, 261, 189–192. {width=10.3 font-size=19 color=#102B36}
 
-Kondo e Asai (1995). *A Reaction–Diffusion Wave on the Skin of the Marine Angelfish Pomacanthus*. Nature, 376, 765–768. {width=10.3 font-size=17 color=#102B36}
+Kondo e Asai (1995). *A Reaction–Diffusion Wave on the Skin of the Marine Angelfish Pomacanthus*. Nature, 376, 765–768. {width=10.3 font-size=19 color=#102B36}
 
-Sick et al. (2006). *WNT and DKK Determine Hair Follicle Spacing Through a Reaction-Diffusion Mechanism*. Science, 314, 1447–1450. {width=10.3 font-size=17 color=#102B36}
+Sick et al. (2006). *WNT and DKK Determine Hair Follicle Spacing Through a Reaction-Diffusion Mechanism*. Science, 314, 1447–1450. {width=10.3 font-size=19 color=#102B36}
 
-Sheth et al. (2012). *Hox Genes Regulate Digit Patterning by Controlling the Wavelength of a Turing-Type Mechanism*. Science, 338, 1476–1480. {width=10.3 font-size=17 color=#102B36}
+Sheth et al. (2012). *Hox Genes Regulate Digit Patterning by Controlling the Wavelength of a Turing-Type Mechanism*. Science, 338, 1476–1480. {width=10.3 font-size=19 color=#102B36}
 :::
 
 **Per approfondire** {x=12.4 y=3.65 width=10.3 font-size=22 color=#087D78 anchor=top-left}
 
 ::: group {x=12.4 y=4.5 width=10.3 anchor=top-left}
-Hodges (1983). *Alan Turing: The Enigma*. Burnett Books. Traduzione italiana: Bollati Boringhieri. {width=10.3 font-size=17 color=#102B36}
+Hodges (1983). *Alan Turing: The Enigma*. Burnett Books. Traduzione italiana: Bollati Boringhieri. {width=10.3 font-size=19 color=#102B36}
 
-Petzold (2008). *The Annotated Turing*. Wiley. {width=10.3 font-size=17 color=#102B36}
+Petzold (2008). *The Annotated Turing*. Wiley. {width=10.3 font-size=19 color=#102B36}
 
-Murray (2003). *Mathematical Biology II*, 3ª edizione. Springer. {width=10.3 font-size=17 color=#102B36}
+Murray (2003). *Mathematical Biology II*, 3ª edizione. Springer. {width=10.3 font-size=19 color=#102B36}
 
-Davis (2018). *Turing’s Vision and Deep Learning*. LNCS 10936, 146–155. {width=10.3 font-size=17 color=#102B36}
+Davis (2018). *Turing’s Vision and Deep Learning*. LNCS 10936, 146–155. {width=10.3 font-size=19 color=#102B36}
 
 :::
 
@@ -3305,7 +3276,7 @@ Davis (2018). *Turing’s Vision and Deep Learning*. LNCS 10936, 146–155. {wid
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#657B82 anchor=top-left}
 
 
-62 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
+60 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#657B82 anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#657B82 anchor=top-left href=#slide=s55}
 
@@ -3315,7 +3286,7 @@ Provenienza: Macchine, menti e forme, pagina 32. Le immagini originali sono nell
 
 :::
 
-<!-- LUCIDO 62 · s59 -->
+<!-- LUCIDO 60 · s59 -->
 ::: slide {#s59 title="7 giugno 1954" width=24 height=13.5}
 
 [[rectangle: #s59-margini at=center:(12,6.75) width=36 height=20.25 color=#0F5C86 fill-color=#0F5C86 fill-opacity=1 stroke-width=0 focus-only=true]]
@@ -3329,14 +3300,14 @@ Provenienza: Macchine, menti e forme, pagina 32. Le immagini originali sono nell
 
 *«Ci dispiace, meritavi molto di più.»* {x=1.4 y=8.3 width=12 font-size=32 color=#FFFFFF anchor=top-left font="Baskerville Old Face"}
 
-Gordon Brown · 10 settembre 2009 · Scuse ufficiali del governo britannico per la persecuzione di Alan Turing. {x=1.4 y=9.45 width=12 font-size=16 color=#D2A962 anchor=top-left}
+Gordon Brown · 10 settembre 2009 · Scuse ufficiali del governo britannico per la persecuzione di Alan Turing. {x=1.4 y=9.45 width=12 font-size=18 color=#D2A962 anchor=top-left}
 
 ![turing-race.webp](assets/turing-race.webp){#s59-ritratto at=center:(18.3,6.75) width=10.4 height=5.848}
 
 ALAN TURING · UNA VITA, TRE DOMANDE {x=1.3 y=12.85 width=18 font-size=12 color=#FFFFFF anchor=top-left}
 
 
-63 / 63 {x=21.2 y=12.9 width=1.8 font-size=12 color=#FFFFFF anchor=top-left }
+61 / 61 {x=21.2 y=12.9 width=1.8 font-size=12 color=#FFFFFF anchor=top-left }
 
 Mappa {x=20.6 y=0.45 width=2.4 font-size=13 color=#FFFFFF anchor=top-left href=#slide=s55}
 
